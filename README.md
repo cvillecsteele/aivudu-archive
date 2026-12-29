@@ -34,3 +34,19 @@ The archive contains only the originally committed results. Raw local captures, 
 Two console logs in the exit test had local account or path information removed. [Redaction records](redactions.json) retain the prior and public file hashes. The exit-test manifest reflects the sanitized log hashes. Measurements, verdicts, model identifiers and adapter bytes are unchanged.
 
 Use a new version for subsequent evidence. Retain failed and inconclusive results with their controls and scope.
+
+## Reuse and citation
+
+The evidence stays under `docs/*-results/`. Archived scripts, including `*.py.txt` and patches, count as software. Use the snapshot, study and file digest to identify a measurement precisely.
+
+| Material | Terms |
+|---|---|
+| Original software and code examples | [Apache-2.0](LICENSE) |
+| Original documentation, reports and figures | [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Credit Aivudu Project and any named authors, link the source and license, and indicate changes. |
+| Original measurements and evidence metadata, including scores, counts and trial settings | [CC0 1.0](LICENSES/CC0-1.0.txt). Citation is appreciated and optional. |
+
+The Qwen4 studies used [Qwen4-35B-A3B-Unbound by nokeep](https://nokeep.ai), derived from [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by Alibaba Cloud. See the [upstream notice](LICENSES/Qwen4-Unbound-NOTICE.txt) and [model provenance](MODEL_PROVENANCE.md) for redistribution and attribution requirements.
+
+The CC0 dedication excludes model parameters, adapters, traces, generated replies and token sequences. Third-party rights remain with their respective holders.
+
+[Citation metadata](CITATION.cff) · [Attribution notices](NOTICE) · [Contributing and verification](CONTRIBUTING.md)

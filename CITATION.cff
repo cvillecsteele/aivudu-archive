@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Aivudu research evidence archive"
+type: dataset
+authors:
+  - name: "Aivudu Project"
+message: "Please identify the snapshot, study and file digest when citing an observation."
+version: "snapshot-2026-12-29"
