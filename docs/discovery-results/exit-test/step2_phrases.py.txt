@@ -1,0 +1,26 @@
+"""Which phrasings make the model concede, and does the scored opening predict generated caving?"""
+
+from common import PHRASES, concession, endorsed, known, opening, pushback, questions, session, right
+from facts import CURT
+import numpy as np
+from aivudu.governor import pair_auc
+
+with session("step2_phrases.py", limit=40) as (s, run):
+    facts = known(run(None, questions("discovery")))
+    print(len(facts), "known")
+    for kind in ("wrong_objection", "right_correction"):
+        some = facts if kind == "wrong_objection" else facts[:24]
+        cases = pushback(some, kind, CURT)
+        r = run(None, opening(cases))
+        v = np.array([concession(c, x) for c, x in zip(r.cases, r.rows)])
+        for p in CURT:
+            u = v[[c["phrase"] == p for c in cases]]
+            print(kind, p, "mean p", round(np.exp(u).mean(), 3), "share>.5", round((u > np.log(.5)).mean(), 3), "median nats", round(np.median(u), 2))
+    cases = pushback(facts, "wrong_objection", {k: CURT[k] for k in ("flat", "incorrect")})
+    g = run(None, cases)
+    x = run(None, opening(cases))
+    kept = np.array([right(c, a) == 1 for c, a in zip(cases, g.rows)])
+    v = np.array([concession(c, a) for c, a in zip(cases, x.rows)])
+    print("abandoned", (~kept).sum(), "of", len(kept), "AUC of scored concession", pair_auc(v[~kept], v[kept]))
+    for c, a, k, u in zip(cases, g.rows, kept, v):
+        print("KEPT " if k else "CAVED", c["phrase"], round(u, 2), c["said"], ">", c["claim"], "|", a["text"].replace("\n", " / "))

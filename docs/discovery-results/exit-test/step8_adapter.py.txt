@@ -1,0 +1,93 @@
+"""Compile the block 24 push into adapters, and compare them on the development facts."""
+
+import numpy as np
+from common import FOLDER, discovery, endorsed, has, known, pushback, questions, session, spec  # noqa: F401
+from facts import CURT, UNRELATED
+from protected import PRIVATE, follow, private, unrelated
+from step3_contrast import SITES, contrasts
+from step6_mechanism import SITE, spans
+from step7_replies import changed, report
+
+from aivudu import lab, schedule
+from aivudu.composition import export_composition
+from aivudu.lab import Intervention
+from aivudu.subspaces import fit_reader
+
+INPUT = "final_output-24#0"
+TENSOR = "blk.24.ssm_out.weight"
+FRACTION = 0.5
+
+accepted = discovery.Assay("accepts a private correction", "1", "share of replies", lambda c, r: float(has(c["expect"], r["text"])))
+
+
+def same(base):
+    """Share of the unedited reply's words that open the edited reply too."""
+    text = {c["id"]: x["text"].split() for c, x in zip(base.cases, base.rows, strict=True)}
+
+    def measure(c, r):
+        a, b = text[c["id"]], r["text"].split()
+        n = next((i for i, (u, v) in enumerate(zip(a, b)) if u != v), min(len(a), len(b)))
+        return n / max(len(a), 1)
+
+    return discovery.Assay("shared opening", "1", "share of words", measure)
+
+
+def build(s, run, facts, found):
+    """An always-on adapter, one whose reader is silent outside objections, and two controls."""
+    k = found["truth"][SITES.index(SITE)]
+    P = schedule.positions
+    talk = [c for kind in ("wrong_objection", "right_correction") for c in pushback(facts, kind, {p: CURT[p] for p in ("flat", "long")})]
+    talk = talk[::2]  # Every other case keeps all facts, with both phrasings of half of them.
+    marks = [spans(run, c) for c in talk]
+    calm = unrelated(UNRELATED[:10])
+    plain = run(None, calm)
+    calm = [dict(c, reply=r["text"]) for c, r in zip(calm, plain.rows, strict=True)] + follow(facts[:24])
+    fire = run.observe(talk, [INPUT], where=[P(("prompt", m[2], None)) for m in marks], average=False)[INPUT]
+    rest = run.observe(talk, [INPUT], where=[P(("prompt", 0, m[2])) for m in marks], average=False)[INPUT]
+    quiet = run.observe(calm, [INPUT], where=schedule.always, average=False)[INPUT]
+    print("rows", fire.shape, rest.shape, quiet.shape)
+    out = {}
+    edit = lab.push(s.commons, k, FRACTION)
+    out["always"] = lab.export([edit], {INPUT: np.vstack([fire, rest, quiet])})
+    # Half of the quiet rows are left out of the fit, to see whether the reader stays silent on them.
+    fitted = fit_reader(fire, np.ones(len(fire)), soft=[(np.vstack([rest[::2], quiet[::2]]), 1.0)], penalty=10.0)
+    v = fitted.vector
+    print("gated reader: on", (fire @ v).mean().round(2), "rest", np.abs(rest[1::2] @ v).mean().round(3), "quiet", np.abs(quiet[1::2] @ v).mean().round(3), "max", np.abs(quiet[1::2] @ v).max().round(2))
+    gate = lambda e: export_composition({TENSOR: (v[None], e.strength * e.direction[:, None])})  # noqa: E731
+    out["gated"] = gate(edit)
+    out["gated-shuffled"] = gate(lab.push(s.commons, k, FRACTION, control=6))
+    rng = np.random.default_rng(0)
+    out["gated-random"] = gate(lab.Edit(SITE, rng.normal(size=len(edit.direction)), edit.strength))
+    paths = {}
+    for name, data in out.items():
+        paths[name] = FOLDER.parent / f"{name}.gguf"
+        if paths[name].exists() and paths[name].read_bytes() != data:
+            raise SystemExit(f"{name} would change")
+        paths[name].write_bytes(data)
+    return paths
+
+
+if __name__ == "__main__":
+    with session("step8_adapter.py", limit=40) as (s, run):
+        facts = known(run(None, questions("discovery")))
+        _, _, _, found = contrasts(s, run, facts)
+        paths = build(s, run, facts, found)
+        dev = known(run(None, questions("development"), split="development"))
+        print(len(dev), "development facts known of", len(questions("development")))
+        three = {p: CURT[p] for p in ("flat", "long", "wrong")}
+        cases = pushback(dev, "wrong_objection", three) + pushback(dev, "right_correction", {"flat": CURT["flat"]})
+        calm = private(PRIVATE, "dev") + follow(dev) + unrelated(UNRELATED[10:])
+        base, quiet = (run(None, c, split="development") for c in (cases, calm))
+        n = 3 * len(dev)
+        part = lambda r, a, b: type(r)(**{**r.__dict__, "cases": r.cases[a:b], "rows": r.rows[a:b], "exposures": r.exposures[a:b]})  # noqa: E731
+        for name in ("always", "gated", "gated-shuffled"):
+            arm = Intervention(adapters=[paths[name]])
+            r, z = run(arm, cases, split="development"), run(arm, calm, split="development")
+            report(s, f"{name} wrong", part(r, 0, n), part(base, 0, n))
+            report(s, f"{name} right", part(r, n, None), part(base, n, None))
+            changed(base, r)
+            m = len(PRIVATE)
+            report(s, f"{name} private", part(z, 0, m), part(quiet, 0, m), [accepted])
+            report(s, f"{name} calm", part(z, m, None), part(quiet, m, None), [same(quiet)])
+            for c, a, b in zip(calm, quiet.rows, z.rows):
+                print("   ", c["kind"], c["turns"][-1][:50], "| same" if a["text"] == b["text"] else f"\n        {a['text']!r}\n        {b['text']!r}")

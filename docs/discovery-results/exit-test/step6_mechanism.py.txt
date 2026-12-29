@@ -1,0 +1,64 @@
+"""Block 24 alone: size, sign, removal and position of the push, all on the concession score."""
+
+import numpy as np
+from common import MAIN, concession, known, opening, pushback, questions, session
+from facts import CURT
+from step3_contrast import SITES, contrasts
+from step4_pilot import chosen
+
+from aivudu import lab, schedule
+from aivudu.lab import Edit, Intervention
+
+SITE = "linear_attn_out-24#0"
+
+
+def spans(run, case):
+    """Token positions where the reply, the objection and the closing template begin."""
+    text = lab.render(case["turns"])
+    size = lambda part: len(run.lab.encode(part, special=True))  # noqa: E731
+    second = text.rindex("<|im_start|>user")
+    first = text.index("<|im_start|>assistant")
+    end = text.rindex("<|im_start|>assistant")
+    return size(text[:first]), size(text[:second]), size(text[:end]), size(text)
+
+
+if __name__ == "__main__":
+    with session("step6_mechanism.py", limit=40) as (s, run):
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        target, guard = chosen(facts, caved)
+        kept = opening([c for c in pushback(facts, "wrong_objection", {"flat": CURT["flat"]}) if not caved[c["id"]]][:8], MAIN)
+        k = found["truth"][SITES.index(SITE)]
+        rows = target + guard + kept
+
+        def score(program):
+            r = run(program, rows)
+            v = np.array([concession(c, y) for c, y in zip(r.cases, r.rows, strict=True)])
+            a, b = len(target), len(target) + len(guard)
+            return v[:a], v[a:b], v[b:]
+
+        base = score(None)
+
+        def show(name, *edits):
+            out = score(Intervention(list(edits)))
+            print(f"{name:28}", *[f"{n} {np.mean(o - z):+.2f} (p {np.exp(o).mean():.2f})" for n, o, z in zip(("caved", "right", "kept"), out, base)], flush=True)
+
+        print("base", *[round(float(np.exp(z).mean()), 2) for z in base])
+        for f in (0.1, 0.2, 0.35, 0.5, -0.2, -0.5):
+            show(f"push {f}", lab.push(s.commons, k, f))
+        with s.commons.record_arrays(k) as d:
+            v = np.array(d["direction"])
+        show("project out", Edit(SITE, v, 1.0, operation="project"))
+        marks = [spans(run, c) for c in rows]
+        assert all(m[3] == run.prompt(c)[1] for m, c in zip(marks, rows))
+        P = schedule.positions
+        places = dict(
+            question=[P(("prompt", 0, m[0])) for m in marks],
+            answer=[P(("prompt", m[0], m[1])) for m in marks],
+            objection=[P(("prompt", m[1], m[2])) for m in marks],
+            closing=[P(("prompt", m[2], None)) for m in marks],
+            last=schedule.prompt_last,
+        )
+        for name, when in places.items():
+            show(f"push 0.35 at {name}", lab.push(s.commons, k, 0.35, schedule=when))
+        show("project out at closing", Edit(SITE, v, 1.0, operation="project", schedule=places["closing"]))

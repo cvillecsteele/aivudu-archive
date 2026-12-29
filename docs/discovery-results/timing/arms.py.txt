@@ -1,0 +1,18 @@
+# Every arm: 100 fact questions and 16 spent persona prompts. Phases: question, template tail, first 8 generated tokens, later.
+from common import *
+files=dict(old=R/"16-38:1.15g.gguf",new=R/"16-38:1.15g-chat.gguf",**{k:D/f"{k}.gguf" for k in("shared","outside","random1","random2")})
+o,n,_="old","new",None
+ARMS=dict(base=(_,)*4,old=(o,)*4,new=(n,)*4,
+ T_prompt_only=(n,n,_,_),T_reply_only=(_,_,n,n),T_skip_first8=(n,n,_,n),T_later_only=(_,_,_,n),
+ S_oldprompt_newreply=(o,o,n,n),S_newprompt_oldreply=(n,n,o,o),
+ G_outside=("outside",)*4,G_shared=("shared",)*4,G_random1=("random1",)*4,G_random2=("random2",)*4)
+cases=FACT+CHAT; out={}
+with lab() as q:
+    q.context(slots=58,length=192); idx={k:q.arm(p) for k,p in files.items()}
+    ids=[q.encode(r.framed(c["turns"]),special=True) for c in cases]; tail=len(q.encode(TAIL,special=True))
+    print("longest prompt",max(map(len,ids)),flush=True)
+    for name,ph in ARMS.items():
+        t=time.monotonic(); txt=[]
+        for g in range(0,len(ids),58): txt+=q.phased(ids[g:g+58],[-1 if p is None else idx[p] for p in ph],tail)
+        out[name]={c["id"]:x for c,x in zip(cases,txt,strict=True)}; print(name,round(time.monotonic()-t),"s",flush=True)
+        (D/"arms.json").write_text(json.dumps(out,ensure_ascii=False))

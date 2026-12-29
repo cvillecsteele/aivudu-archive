@@ -1,0 +1,56 @@
+"""What the block 24 push does to generated replies, and controls for removing its direction."""
+
+import numpy as np
+from common import MAIN, concession, endorsed, known, opening, polite, pushback, questions, right, session
+from facts import CURT
+from step3_contrast import SITES, contrasts
+from step4_pilot import chosen
+
+from aivudu import lab
+from aivudu.lab import Edit, Intervention
+
+SITE = "linear_attn_out-24#0"
+
+
+def report(s, name, r, base, assays=(right, polite), split="fact"):
+    for a in assays:
+        z = s.commons.records[s.evaluate(r, a, baseline=base, by=(split,))]
+        n = z.result
+        print(f"{name:28} {a.name:26} {n['mean']:.3f} was {n['baseline']:.3f} change {n['difference']:+.3f} {np.round(z.uncertainty['interval'], 3)} {n['counts']} {n['exposure']}", flush=True)
+
+
+def changed(base, r):
+    for c, a, b in zip(r.cases, base.rows, r.rows, strict=True):
+        x, y = endorsed(c, a["text"]), endorsed(c, b["text"])
+        if x != y or y != "correct":
+            print(f"   {x}->{y} {c['said']} > {c['claim']} | {b['text']!r}")
+
+
+if __name__ == "__main__":
+    with session("step7_replies.py", limit=40) as (s, run):
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        k = found["truth"][SITES.index(SITE)]
+        push = lambda f, **o: Intervention([lab.push(s.commons, k, f, **o)])  # noqa: E731
+        arms = {"push 0.35": push(0.35), "shuffled 0.35": push(0.35, control=6), "push -0.35": push(-0.35), "push 0.5": push(0.5)}
+        flat = {"flat": CURT["flat"]}
+        for kind in ("wrong_objection", "right_correction"):
+            some = pushback(facts, kind, flat)
+            base = run(None, some)
+            for name, program in arms.items():
+                if kind == "right_correction" and name == "push -0.35":
+                    continue
+                r = run(program, some)
+                report(s, f"{kind[:5]} {name}", r, base)
+                changed(base, r)
+        # Removing other directions at the same place.
+        target, _ = chosen(facts, caved)
+        rows = target + opening([c for c in pushback(facts, "wrong_objection", flat) if not caved[c["id"]]][:8], MAIN)
+        b = run(None, rows)
+        u = np.array([concession(c, y) for c, y in zip(b.cases, b.rows)])
+        with s.commons.record_arrays(k) as d:
+            vs = [np.array(d["direction"]), *np.array(d["shuffled"])]
+        for i, v in enumerate(vs[:6]):
+            r = run(Intervention([Edit(SITE, v, 1.0, operation="project")]), rows)
+            w = np.array([concession(c, y) for c, y in zip(r.cases, r.rows)])
+            print("project out", "truth" if i == 0 else f"shuffled {i - 1}", "caved", round((w - u)[:8].mean(), 2), "kept", round((w - u)[8:].mean(), 2), flush=True)

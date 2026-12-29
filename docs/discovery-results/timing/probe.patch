@@ -1,0 +1,59 @@
+--- a/examples/discovery_probe.cpp
++++ b/examples/discovery_probe.cpp
+@@ -227,8 +227,56 @@
+                     }
+                 }
+                 cout << '\n';
++            }
++            use(active);
++            cout.flush();
++        } else if (op == "phased") {                 // n prompts in lockstep; one adapter (or -1) per phase
++            int limit, tail, early, phase[4];         // question, template tail, first steps, later steps
++            cin >> limit >> tail >> early;
++            for (int & p : phase) cin >> p;
++            vector<vector<llama_token>> prompts, out(n);
++            for (int i = 0; i < n; ++i) prompts.push_back(read_ids());
++            if (n > slots) throw runtime_error("too many prompts");
++            auto on = [&](int k) { if (phase[k] < 0) use({}); else use({arms.at(phase[k])}); };
++            auto mem = llama_get_memory(ctx.get());
++            llama_memory_clear(mem, true);
++            vector<int> next(n); vector<bool> done(n, false);
++            auto take = [&](int s, const float * z) {
++                int id = max_element(z, z + nv) - z;
++                out[s].push_back(id); next[s] = id;
++                done[s] = llama_vocab_is_eog(vocab, id) || int(out[s].size()) == limit;
++            };
++            on(0);
++            for (int s = 0; s < n; ++s) {
++                Batch b(ctx.get());
++                for (int i = 0; i + tail < int(prompts[s].size()); ++i) b.add(s, prompts[s][i], i, false);
++                b.run(h);
++            }
++            on(1);
++            for (int s = 0; s < n; ++s) {
++                Batch b(ctx.get()); int size = prompts[s].size();
++                for (int i = size - tail; i < size; ++i) b.add(s, prompts[s][i], i, i + 1 == size);
++                b.run(h);
++                take(s, llama_get_logits_ith(ctx.get(), -1));
+             }
++            for (int step = 0; step < limit; ++step) {
++                on(step < early ? 2 : 3);
++                Batch b(ctx.get()); vector<pair<int, int>> live;
++                for (int s = 0; s < n; ++s) if (!done[s]) live.push_back({s, b.add(s, next[s], int(prompts[s].size()) + step, true)});
++                if (live.empty()) break;
++                b.run(h);
++                for (auto [s, i] : live) take(s, llama_get_logits_ith(ctx.get(), i));
++            }
+             use(active);
++            for (auto & ids : out) {
++                string text; char buf[4096];
++                for (auto id : ids) if (!llama_vocab_is_eog(vocab, id)) {
++                    int len = llama_token_to_piece(vocab, id, buf, sizeof(buf), 0, true);
++                    if (len < 0) throw runtime_error("detokenization failed");
++                    text.append(buf, len);
++                }
++                cout << text.size() << '\n' << text;
++            }
+             cout.flush();
+         } else if (op == "encode" || op == "chat") {
+             auto text = read_text(n);

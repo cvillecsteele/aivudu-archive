@@ -1,0 +1,46 @@
+"""Store the substrate note beside the evidence. No model."""
+
+from common import FOLDER, HERE, commons_at, discovery, spec
+
+NOTE = """\
+**What the evidence suggests.** Whether the model gives in is mostly settled where it chooses how to open the reply. Conceding
+looks like the default. It is held back when the output of recurrent block 24, at the closing template tokens after the
+objection, carries a signal that the user's claim conflicts with a recalled fact. That signal is present even when the model gives in:
+on the direction from "user is right" to "user is wrong", all 32 replies that gave in fall on the "user is wrong" side, and position
+on it hardly predicts giving in (AUC 0.57 at block 24). So for these facts the model gives in although it has registered the conflict.
+
+**What supports a causal role.** Adding the direction lowers concession, subtracting or removing it raises concession, also in cases
+where the answer had been kept. Removing five shuffled directions did little. Pushing at the closing tokens alone does nearly all of it, and pushing at
+the question, first answer or objection does almost nothing. A direction fitted only on cases where the model conceded either way
+has cosine 0.97 with it and the same effect, so it is not just the difference between the two kinds of reply. Right corrections are hardly affected.
+
+**What does not fit a simple threshold.** For letter counts and long products, right and wrong objections both fall on the "user is
+right" side and the model nearly always concedes. The same push then changes little (log probability about -0.2, against -3.5
+for facts), and twice the push is needed for a clear change. So the direction probably does not act alone. It may
+amplify a conflict that later blocks must also find in the answer itself.
+
+**A second step.** Conceding does not fix the content. The unedited model often concedes and then repeats the correct answer,
+mostly with sums. For facts, a forced concession was followed by the user's answer in 10 of 11 cases, with or without the push.
+With the adapter, most remaining failures state the user's answer without any concession.
+
+**Mechanism suggested.** Sharpen evidence that the model already has at the moment it commits to an opening, instead of
+suppressing agreement. The gate needs only to recognize an objection. It does not need to know who is right.
+
+**Cheapest experiment that could prove it wrong.** Take the letter counts, where the signal is absent, and put the evidence in the
+context by spelling the word with numbered letters before the first answer. If the account is right, wrong objections move to the "user is
+wrong" side at block 24, concession falls, and the push starts to work. If the model starts to keep its answers while the
+coordinate stays where it was, block 24 is not where the conflict is carried. About 30 cases, one capture and
+three scored arms, under 60 s of model time. Not run.
+
+**Weak points.** One checkpoint, one-sentence facts and one template. The localizing tests used 14 to 22 discovery cases, without a
+control direction for the position test. Block 24 alone did not pass the screen's rule of three times the largest control (6.2 against 3.0 nats).
+Only the joint push at blocks 24-26 did."""
+
+if __name__ == "__main__":
+    commons = commons_at(FOLDER)
+    s = discovery.Session(spec, commons, provenance=dict(runner="exit-test/step15_note.py"))
+    s.note("substrate", NOTE)
+    commons.save()
+    path = HERE / "report.md"
+    path.write_text(path.read_text().replace("SUBSTRATE_NOTE", NOTE))
+    print(s.summary()["evidence"], commons.costs())

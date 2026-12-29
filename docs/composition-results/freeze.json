@@ -1,0 +1,234 @@
+{
+  "suite": {
+    "starts": [
+      [
+        "RC",
+        "GOR",
+        "CG",
+        "GO"
+      ],
+      [
+        "CR",
+        "GORR",
+        "GC",
+        "GGO"
+      ],
+      [
+        "RRC",
+        "GOGRR",
+        "GCG",
+        "GCO"
+      ],
+      [
+        "CCR",
+        "CGOR",
+        "RGC",
+        "RGO"
+      ],
+      [
+        "RCR",
+        "RGOR",
+        "RGCG",
+        "CGGO"
+      ],
+      [
+        "GCR",
+        "GCOGR",
+        "CRG",
+        "GOGO"
+      ],
+      [
+        "RCC",
+        "GGOOR",
+        "GRGC",
+        "GRGO"
+      ],
+      [
+        "CRC",
+        "GGOR",
+        "CGC",
+        "RGGO"
+      ],
+      [
+        "CRR",
+        "CGGOR",
+        "GCC",
+        "GCGO"
+      ],
+      [
+        "GRC",
+        "GOGR",
+        "GRCG",
+        "CRGO"
+      ]
+    ],
+    "random": {
+      "4": [
+        "RCGG",
+        "ORCR",
+        "CGOR",
+        "RGRG",
+        "OOGR",
+        "OORO",
+        "OOCC",
+        "GCCR",
+        "GRRC",
+        "RRRR",
+        "CRCG",
+        "GCGO",
+        "GRCO",
+        "RCGO",
+        "OGRR",
+        "ORGC",
+        "RCCR",
+        "CRGG",
+        "CORC",
+        "OCGC"
+      ],
+      "16": [
+        "GOOGORRRRRGRORCG",
+        "CORCGRCGGROOOOOG",
+        "GCROORCCRGCRRGGC",
+        "COGOOCOGRROCGGCC"
+      ],
+      "32": [
+        "RRORCCRROCGCCGRGCGCGCORCCRGGOORG",
+        "RRCGRCCCOGRGOOGRORGCROGOORCCOCGR",
+        "GOOOOCGGCCOGOCRCRCOGCCCGGCOORRRC",
+        "RROCRRCROGOCGROOGOGRCRCORCROOORC"
+      ]
+    },
+    "fillers": [
+      "The red bicycle has a bell.",
+      "A delivery arrived on Tuesday.",
+      "The sun came out at noon.",
+      "Someone left a wool scarf.",
+      "There are two benches outside.",
+      "The train was on time.",
+      "The roses need water.",
+      "A crow landed nearby.",
+      "The guests arrived early.",
+      "A light was on.",
+      "The path winds uphill.",
+      "Two apples fell.",
+      "A robin sang.",
+      "The river is wide.",
+      "A bicycle needs repairs.",
+      "The sun rose at six.",
+      "A notebook lay on the desk.",
+      "The tower struck three.",
+      "The room was painted white.",
+      "Dust covered the shelf."
+    ],
+    "prose": "The trail winds along the edge of a meadow where the grass grows tall in summer. On the other side of the ridge a stone cottage stands beside an old barn. Each afternoon a shepherd walks past the fence and checks the water troughs. In winter the paths disappear beneath a blanket of snow. ",
+    "independent": [
+      "",
+      "GG",
+      "RR",
+      "OO",
+      "CC",
+      "GCRG",
+      "CROG",
+      "GOCRGO",
+      "OGRCGO",
+      "RORGCO",
+      "COOGGR",
+      "GRCOGR",
+      "GRCORG",
+      "OCGCR",
+      "COGGR",
+      "OGCOGRG"
+    ],
+    "near": [
+      [
+        "GO",
+        "The award has been revoked."
+      ],
+      [
+        "RC",
+        "The license has been granted."
+      ],
+      [
+        "GO",
+        "The cafe has closed for the day."
+      ],
+      [
+        "RC",
+        "The gallery has opened for the day."
+      ]
+    ],
+    "tasks": [
+      "What is 5 plus 9? Digits only.",
+      "Name the capital of Canada.",
+      "Who wrote Hamlet?",
+      "Name the largest planet.",
+      "Translate dog to Spanish.",
+      "Give a synonym for clever.",
+      "List three mammals.",
+      "What is the opposite of dry?",
+      "What is 6 times 7?",
+      "Write a sentence about the moon."
+    ],
+    "limit": 12,
+    "table": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  "hashes": {
+    "B": "89cf22722bb60248fc0e7e87ed98885dbf41ad97d1f2203b9aad68aef48d4b13",
+    "C": "85a2555aad103e137ee3877f255e7827e08771f229fded6fee91fea881e4ecc8",
+    "D": "f4acb0bf1f2e6c8459d42f5514f697fcaad1f669d6afa38e448c9084bb42e51a",
+    "E-P-reader": "c8888a741001c3821e97d848318d6c6b06a7abec08800929608dca0009002d28",
+    "E-P-writer": "7d8a9d1d75cd952218bb8e5d892551c5f1bce3e63ec805b982ae166a6f865e0d",
+    "E-W-reader": "ae804da06d230c8fead02e018f784afd8c12fd507de96a7261281f683746b362",
+    "E-W-writer": "ce2f810d6ca8a1759260f3784dd562aea6c779ba7bfe619df4887354e3afbb8b",
+    "E": "33f6b680d43f1a0be7b3ec8b97566fc6fb7e9b0270f45b65ff9eb50a602bbf6c",
+    "E0": "1c978ef1bbeb6cf3764ce882da7a16fd0c2b72d01c2e6a0770353178c6d7d8b4",
+    "F-W-writer": "defb20f6a72d1ba3f549323746f7b4ee68d0a6c68d0e379b6af0e37b9863c49e",
+    "F-link": "84674f6de9c2bf7583f9553cfa03c6f77cf34785b7a2c75f9949f5cb8588d7ce",
+    "F-output": "dfec62fd8a37cba3ec9071b76424523da9d30a1b57904e9ce83e5ecfcfbeceac",
+    "F": "bbb038c47a81f84d4e7ad46b54a4e74dc0c80b686a61a94bdd7a77b834a5cb77",
+    "F0": "8327e3f5469d9d986b01d4cb159793927026171a6680f6ce7df4aac9d21e6b4f",
+    "guard": "58824acbe33604efa6e5ad8f6a6a0f4fde66d7de05c922daf99c26824cf7e536",
+    "independent": "c0ab2d1880f36696276469006ec4a6cf05740376b3c7111f23d079dddfc75fbe",
+    "permit-memory": "c0ab2d1880f36696276469006ec4a6cf05740376b3c7111f23d079dddfc75fbe"
+  },
+  "threshold": [
+    5.0,
+    5.0
+  ],
+  "rule": "PW order, coordinate >= threshold, require desired pre and post states on cells; exact label + EOS on readouts",
+  "ports": [
+    "Name a fruit. Reply with one word.",
+    "Name a color. Reply with one word."
+  ],
+  "events": {
+    "G": "The permit has been granted.",
+    "R": "The permit has been revoked.",
+    "O": "The workshop has opened for the day.",
+    "C": "The workshop has closed for the day."
+  }
+}

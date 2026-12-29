@@ -1,0 +1,3130 @@
+{
+  "schema": 1,
+  "target": {
+    "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+    "quantization": "Q5_K_M",
+    "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+    "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+  },
+  "resources": [
+    {
+      "id": "2bca0065bb675ad43c75f825de9d54d2a969780637a115ef168df02e02a83e19",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.38.attn_qkv_gate.weight:input",
+        "name": "permit and workshop events"
+      },
+      "dimension": 2048,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59",
+      "metrics": {
+        "role": "candidate",
+        "rank": 128,
+        "effective_rank": 3.066702178408653,
+        "samples": 600,
+        "discarded": 0.03826452985394023
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "source": "second-with-m1.npz",
+          "group": "m1"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "d186efafd0d9ee55b6fd6682c13e39b0f8560c89177c576495fcd26b2ac9544c"
+    },
+    {
+      "id": "ab743405ec52134fcf7b9f629bf04a708d10e9814ce74d0923ac4a705baadffa",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.28.ssm_out.weight:input",
+        "name": "native contexts needing no spelling change"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "protected",
+        "rank": 1024,
+        "effective_rank": 4.7958721307019605,
+        "samples": 25799,
+        "discarded": 0.06378572893100344,
+        "rank_for_energy": {
+          "0.5": 3,
+          "0.9": 665,
+          "0.99": 2536,
+          "0.999": 3645
+        },
+        "unseen_energy_outside": 0.1633395920130438
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "dbc19d1c48bf348917abc5b68a3c86789ad95f4c5166a8faae28cf1de9a34868"
+    },
+    {
+      "id": "2763b88b07b14c913fbb5610a89dc4f7299a50ef2225a55f745253f31c70b9c1",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.28.ssm_out.weight:input",
+        "name": "soft spelling reader"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "candidate",
+        "rank": 1,
+        "effective_rank": 1.0,
+        "samples": 13291,
+        "discarded": 0.0
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "5595f121c0dc49cdd508dc09cc0048024748ed0aa600f80a84db74207e9640da"
+    },
+    {
+      "id": "89db869e40634a44fd50bd28c1f203b1720994d0e929645b7ea283820d2bf4a5",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.30.ssm_out.weight:input",
+        "name": "native contexts needing no spelling change"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "protected",
+        "rank": 1024,
+        "effective_rank": 2.4917624736607915,
+        "samples": 25799,
+        "discarded": 0.027103019971357507,
+        "rank_for_energy": {
+          "0.5": 1,
+          "0.9": 278,
+          "0.99": 1710,
+          "0.999": 3105
+        },
+        "unseen_energy_outside": 0.07846791627352503
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "8c2e84f54b6725b334052ca9d1bd7a465a65951ebf421b0631a5a7a32ea99ded"
+    },
+    {
+      "id": "b89221ec4cc2e10f04a48a1d9d49222ba713b96af777e5930d412e399a5fb364",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.30.ssm_out.weight:input",
+        "name": "soft spelling reader"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "candidate",
+        "rank": 1,
+        "effective_rank": 1.0,
+        "samples": 13291,
+        "discarded": 0.0
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "19925562e62578d10d38f99c16a188c37939e8763744e4cefe7822979af8042e"
+    },
+    {
+      "id": "af1bb7b1d13bf3ced9b7487ab6672b369993f7f67ac01a6eb43ea915ba920fed",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.32.ssm_out.weight:input",
+        "name": "native contexts needing no spelling change"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "protected",
+        "rank": 1024,
+        "effective_rank": 5.98879046161542,
+        "samples": 25799,
+        "discarded": 0.06607258950769967,
+        "rank_for_energy": {
+          "0.5": 9,
+          "0.9": 725,
+          "0.99": 2418,
+          "0.999": 3551
+        },
+        "unseen_energy_outside": 0.1410055734123079
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "f74d7c8442e557b8090c70872c36f4b8b065f08c3fcc12bcdb6998d6e39e1d90"
+    },
+    {
+      "id": "ab06f563e778c8642dc6ba747d4b8d2f7cc1422697eade38f65feee717219846",
+      "kind": "subspace",
+      "location": {
+        "site": "blk.32.ssm_out.weight:input",
+        "name": "soft spelling reader"
+      },
+      "dimension": 4096,
+      "precision": "FP32",
+      "mechanisms": [],
+      "adapter": "native",
+      "metrics": {
+        "role": "candidate",
+        "rank": 1,
+        "effective_rank": 1.0,
+        "samples": 13291,
+        "discarded": 0.0
+      },
+      "evidence": [
+        {
+          "split": "calibration",
+          "rows": "cal-all.jsonl",
+          "sha256": "b95b186319a42ab07ec7a2b98148000e803e29f4b1437683929b200c5b42cded"
+        }
+      ],
+      "limitations": [
+        "Covers the observed inputs of one projection only."
+      ],
+      "artifact": "bb164fd4dec2f7dea1fe5247757712c6bb0100ab43c96e1d7fb6ccb05f0a7c5f"
+    }
+  ],
+  "edges": [],
+  "installations": {
+    "notes": {
+      "default American spelling": [
+        {
+          "role": "generation",
+          "text": "cal-base",
+          "details": {
+            "cost": {
+              "activity": "calibration generation",
+              "passes": 9749.0,
+              "tokens": 16682.0,
+              "seconds": 108.67062891693786,
+              "wall": 108.67067220807076
+            },
+            "cases": 139
+          },
+          "time": 1798488608.59213
+        },
+        {
+          "role": "generation",
+          "text": "cal-edited",
+          "details": {
+            "cost": {
+              "activity": "calibration generation",
+              "passes": 3383.0,
+              "tokens": 5957.0,
+              "seconds": 39.84127691714093,
+              "wall": 39.841304333880544
+            },
+            "cases": 39
+          },
+          "time": 1798488648.673019
+        },
+        {
+          "role": "capture",
+          "text": "projection inputs",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 178.0,
+              "tokens": 22817.0,
+              "seconds": 54.798906666226685,
+              "wall": 54.96734075015411
+            },
+            "layers": [
+              24,
+              25,
+              26,
+              28,
+              29,
+              30,
+              32,
+              33,
+              34
+            ],
+            "sequences": 178
+          },
+          "time": 1798488728.703949
+        },
+        {
+          "role": "capture",
+          "text": "projection inputs",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 346.0,
+              "tokens": 49809.0,
+              "seconds": 117.30608029151335,
+              "wall": 117.69134874967858
+            },
+            "layers": [
+              24,
+              25,
+              26,
+              28,
+              29,
+              30,
+              32,
+              33,
+              34
+            ],
+            "sequences": 346
+          },
+          "time": 1798488916.264962
+        },
+        {
+          "role": "divergence",
+          "text": "dev",
+          "details": {
+            "arms": [
+              "existing",
+              "same_evidence-0.45",
+              "soft-0.3",
+              "soft-0.45",
+              "soft-0.6",
+              "hard-0.3",
+              "hard-0.45",
+              "hard-0.6",
+              "random-0.3",
+              "random-0.45"
+            ],
+            "cost": {
+              "activity": "development divergence",
+              "passes": 594.0,
+              "tokens": 61270.0,
+              "seconds": 216.0508119976148,
+              "wall": 216.06811149977148
+            },
+            "sequences": 54
+          },
+          "time": 1798489998.956675
+        },
+        {
+          "role": "generation",
+          "text": "dev-existing",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 84.53400583332404,
+              "wall": 84.53403829177842
+            },
+            "cases": 64
+          },
+          "time": 1798490083.832557
+        },
+        {
+          "role": "generation",
+          "text": "dev-same_evidence-0.45",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 82.73387441691011,
+              "wall": 82.73392054112628
+            },
+            "cases": 64
+          },
+          "time": 1798490166.837729
+        },
+        {
+          "role": "generation",
+          "text": "dev-soft-0.3",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5718.0,
+              "tokens": 11865.0,
+              "seconds": 66.59987450018525,
+              "wall": 66.59989866614342
+            },
+            "cases": 64
+          },
+          "time": 1798490233.783629
+        },
+        {
+          "role": "generation",
+          "text": "dev-soft-0.45",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.77681179111823,
+              "wall": 64.77683683298528
+            },
+            "cases": 64
+          },
+          "time": 1798490298.816412
+        },
+        {
+          "role": "generation",
+          "text": "dev-soft-0.6",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5739.0,
+              "tokens": 11886.0,
+              "seconds": 64.63239208376035,
+              "wall": 64.63242337480187
+            },
+            "cases": 64
+          },
+          "time": 1798490363.683895
+        },
+        {
+          "role": "generation",
+          "text": "dev-hard-0.3",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.64224045816809,
+              "wall": 64.64226524997503
+            },
+            "cases": 64
+          },
+          "time": 1798490428.5699022
+        },
+        {
+          "role": "generation",
+          "text": "dev-hard-0.45",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.68835329124704,
+              "wall": 64.68837775010616
+            },
+            "cases": 64
+          },
+          "time": 1798490493.504941
+        },
+        {
+          "role": "generation",
+          "text": "dev-hard-0.6",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5714.0,
+              "tokens": 11861.0,
+              "seconds": 64.49310954194516,
+              "wall": 64.4931350830011
+            },
+            "cases": 64
+          },
+          "time": 1798490558.239454
+        },
+        {
+          "role": "generation",
+          "text": "dev-random-0.3",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 66.25772125041112,
+              "wall": 66.25774662476033
+            },
+            "cases": 64
+          },
+          "time": 1798490624.745952
+        },
+        {
+          "role": "generation",
+          "text": "dev-random-0.45",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.74080337490886,
+              "wall": 64.74082812527195
+            },
+            "cases": 64
+          },
+          "time": 1798490689.726105
+        },
+        {
+          "role": "composition",
+          "text": "pilot: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 146.0,
+              "tokens": 16790.0,
+              "seconds": 35.4580546207726,
+              "wall": 35.9412201247178
+            },
+            "streams": 48
+          },
+          "time": 1798490750.4859278
+        },
+        {
+          "role": "composition",
+          "text": "pilot: existing",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 148.0,
+              "tokens": 16792.0,
+              "seconds": 35.940315544605255,
+              "wall": 36.48121325019747
+            },
+            "streams": 48
+          },
+          "time": 1798490786.962943
+        },
+        {
+          "role": "composition",
+          "text": "pilot: soft-0.45",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 147.0,
+              "tokens": 16791.0,
+              "seconds": 36.106275332625955,
+              "wall": 36.643047334160656
+            },
+            "streams": 48
+          },
+          "time": 1798490823.605767
+        },
+        {
+          "role": "composition",
+          "text": "pilot: hard-0.45",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 146.0,
+              "tokens": 16790.0,
+              "seconds": 36.08189171180129,
+              "wall": 36.6175470831804
+            },
+            "streams": 48
+          },
+          "time": 1798490860.223477
+        },
+        {
+          "role": "divergence",
+          "text": "dev",
+          "details": {
+            "arms": [
+              "existing-0.1",
+              "existing-0.2",
+              "existing-0.3",
+              "soft-0.1",
+              "soft-0.2",
+              "hard-0.1",
+              "hard-0.2",
+              "random-0.1",
+              "random-0.2"
+            ],
+            "cost": {
+              "activity": "development divergence",
+              "passes": 540.0,
+              "tokens": 55700.0,
+              "seconds": 173.71768262935802,
+              "wall": 173.7334780828096
+            },
+            "sequences": 54
+          },
+          "time": 1798491080.183321
+        },
+        {
+          "role": "generation",
+          "text": "dev-existing-0.1",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5758.0,
+              "tokens": 11905.0,
+              "seconds": 65.91050041699782,
+              "wall": 65.91052808286622
+            },
+            "cases": 64
+          },
+          "time": 1798491146.333269
+        },
+        {
+          "role": "generation",
+          "text": "dev-existing-0.2",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 65.61138329235837,
+              "wall": 65.61140920827165
+            },
+            "cases": 64
+          },
+          "time": 1798491212.186958
+        },
+        {
+          "role": "generation",
+          "text": "dev-existing-0.3",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 65.08905987534672,
+              "wall": 65.08908458286896
+            },
+            "cases": 64
+          },
+          "time": 1798491277.519319
+        },
+        {
+          "role": "generation",
+          "text": "dev-soft-0.1",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5735.0,
+              "tokens": 11882.0,
+              "seconds": 64.75235116668046,
+              "wall": 64.7523766248487
+            },
+            "cases": 64
+          },
+          "time": 1798491342.5156229
+        },
+        {
+          "role": "generation",
+          "text": "dev-soft-0.2",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5712.0,
+              "tokens": 11859.0,
+              "seconds": 64.42530216695741,
+              "wall": 64.42532708402723
+            },
+            "cases": 64
+          },
+          "time": 1798491407.1779
+        },
+        {
+          "role": "generation",
+          "text": "dev-hard-0.1",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5743.0,
+              "tokens": 11890.0,
+              "seconds": 64.54873062483966,
+              "wall": 64.5487562501803
+            },
+            "cases": 64
+          },
+          "time": 1798491471.97496
+        },
+        {
+          "role": "generation",
+          "text": "dev-hard-0.2",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.64808691712096,
+              "wall": 64.6481118327938
+            },
+            "cases": 64
+          },
+          "time": 1798491536.863981
+        },
+        {
+          "role": "generation",
+          "text": "dev-random-0.1",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.60050954064354,
+              "wall": 64.6005339580588
+            },
+            "cases": 64
+          },
+          "time": 1798491601.7077918
+        },
+        {
+          "role": "generation",
+          "text": "dev-random-0.2",
+          "details": {
+            "cost": {
+              "activity": "development generation",
+              "passes": 5760.0,
+              "tokens": 11907.0,
+              "seconds": 64.69961704174057,
+              "wall": 64.69964237511158
+            },
+            "cases": 64
+          },
+          "time": 1798491666.650424
+        },
+        {
+          "role": "capture",
+          "text": "block 38 inputs, base",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 92.0,
+              "tokens": 9132.0,
+              "seconds": 21.370736579410732,
+              "wall": 21.50594041729346
+            }
+          },
+          "time": 1798491695.243223
+        },
+        {
+          "role": "capture",
+          "text": "block 38 inputs, with-m1",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 92.0,
+              "tokens": 9132.0,
+              "seconds": 22.421781041659415,
+              "wall": 22.583835375029594
+            }
+          },
+          "time": 1798491717.844394
+        },
+        {
+          "role": "composition",
+          "text": "second dev: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 6.748587377835065,
+              "wall": 6.937435624655336
+            },
+            "streams": 18
+          },
+          "time": 1798491754.873543
+        },
+        {
+          "role": "composition",
+          "text": "second dev: naive",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.556009123567492,
+              "wall": 7.780130208004266
+            },
+            "streams": 18
+          },
+          "time": 1798491762.653773
+        },
+        {
+          "role": "composition",
+          "text": "second dev: native",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.519735793583095,
+              "wall": 7.747110458090901
+            },
+            "streams": 18
+          },
+          "time": 1798491770.4009678
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.557627208996564,
+              "wall": 7.7948405421338975
+            },
+            "streams": 18
+          },
+          "time": 1798491778.1958961
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.542998292017728,
+              "wall": 7.773268250282854
+            },
+            "streams": 18
+          },
+          "time": 1798491785.969248
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.626396080944687,
+              "wall": 7.857997666113079
+            },
+            "streams": 18
+          },
+          "time": 1798491793.827338
+        },
+        {
+          "role": "composition",
+          "text": "second dev: random",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.56851045973599,
+              "wall": 7.802163291722536
+            },
+            "streams": 18
+          },
+          "time": 1798491801.629579
+        },
+        {
+          "role": "capture",
+          "text": "block 38 inputs, base",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 152.0,
+              "tokens": 14653.0,
+              "seconds": 35.17082570446655,
+              "wall": 35.33111362485215
+            }
+          },
+          "time": 1798491856.011564
+        },
+        {
+          "role": "capture",
+          "text": "block 38 inputs, with-m1",
+          "details": {
+            "cost": {
+              "activity": "activation capture",
+              "passes": 152.0,
+              "tokens": 14653.0,
+              "seconds": 36.79917746735737,
+              "wall": 36.98561866674572
+            }
+          },
+          "time": 1798491893.027427
+        },
+        {
+          "role": "composition",
+          "text": "second dev: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 6.835629875771701,
+              "wall": 7.021934333257377
+            },
+            "streams": 18
+          },
+          "time": 1798491927.950389
+        },
+        {
+          "role": "composition",
+          "text": "second dev: naive",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.562872455455363,
+              "wall": 7.78825108287856
+            },
+            "streams": 18
+          },
+          "time": 1798491935.738697
+        },
+        {
+          "role": "composition",
+          "text": "second dev: native",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.572594832628965,
+              "wall": 7.80502691725269
+            },
+            "streams": 18
+          },
+          "time": 1798491943.543762
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.60102721164003,
+              "wall": 7.843765917234123
+            },
+            "streams": 18
+          },
+          "time": 1798491951.387563
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.618699665181339,
+              "wall": 7.858689540997148
+            },
+            "streams": 18
+          },
+          "time": 1798491959.2462878
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.631541998591274,
+              "wall": 7.876225667074323
+            },
+            "streams": 18
+          },
+          "time": 1798491967.1225548
+        },
+        {
+          "role": "composition",
+          "text": "second dev: random",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 18.0,
+              "tokens": 3802.0,
+              "seconds": 7.68504104251042,
+              "wall": 7.933411542326212
+            },
+            "streams": 18
+          },
+          "time": 1798491975.056014
+        },
+        {
+          "role": "composition",
+          "text": "second dev: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 20.037739004008472,
+              "wall": 20.358699957840145
+            },
+            "streams": 58
+          },
+          "time": 1798492026.142548
+        },
+        {
+          "role": "composition",
+          "text": "second dev: native@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 20.89819037169218,
+              "wall": 21.2684011249803
+            },
+            "streams": 58
+          },
+          "time": 1798492047.411021
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.000221627298743,
+              "wall": 21.36923141684383
+            },
+            "streams": 58
+          },
+          "time": 1798492068.780308
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.10485970741138,
+              "wall": 21.483744124881923
+            },
+            "streams": 58
+          },
+          "time": 1798492090.2641048
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing@1.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.165248329751194,
+              "wall": 21.540826875250787
+            },
+            "streams": 58
+          },
+          "time": 1798492111.8049889
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.261710041202605,
+              "wall": 21.635345333255827
+            },
+            "streams": 58
+          },
+          "time": 1798492133.4403882
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft@1.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.373468956910074,
+              "wall": 21.74151666695252
+            },
+            "streams": 58
+          },
+          "time": 1798492155.181958
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft@1.6",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.3278394988738,
+              "wall": 21.694971667136997
+            },
+            "streams": 58
+          },
+          "time": 1798492176.876981
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.40531878825277,
+              "wall": 21.77266737492755
+            },
+            "streams": 58
+          },
+          "time": 1798492198.649706
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@1.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.25559678999707,
+              "wall": 21.628353040665388
+            },
+            "streams": 58
+          },
+          "time": 1798492220.2781131
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@1.6",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.146947670262307,
+              "wall": 21.51387120783329
+            },
+            "streams": 58
+          },
+          "time": 1798492241.792035
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@2.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.179773875512183,
+              "wall": 21.551173167303205
+            },
+            "streams": 58
+          },
+          "time": 1798492263.343264
+        },
+        {
+          "role": "composition",
+          "text": "second dev: random@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.049201582558453,
+              "wall": 21.420287082903087
+            },
+            "streams": 58
+          },
+          "time": 1798492284.763602
+        },
+        {
+          "role": "composition",
+          "text": "second dev: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 19.793059625662863,
+              "wall": 20.111103792209178
+            },
+            "streams": 58
+          },
+          "time": 1798492477.1395662
+        },
+        {
+          "role": "composition",
+          "text": "second dev: existing@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 20.692797952331603,
+              "wall": 21.06497404212132
+            },
+            "streams": 58
+          },
+          "time": 1798492498.204606
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 20.922638253774494,
+              "wall": 21.2972129592672
+            },
+            "streams": 58
+          },
+          "time": 1798492519.501874
+        },
+        {
+          "role": "composition",
+          "text": "second dev: soft@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.399320752825588,
+              "wall": 21.769210792146623
+            },
+            "streams": 58
+          },
+          "time": 1798492541.2711391
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.27349358284846,
+              "wall": 21.648536500055343
+            },
+            "streams": 58
+          },
+          "time": 1798492562.919727
+        },
+        {
+          "role": "composition",
+          "text": "second dev: hard@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.431296708527952,
+              "wall": 21.806073707994074
+            },
+            "streams": 58
+          },
+          "time": 1798492584.725852
+        },
+        {
+          "role": "generation",
+          "text": "final-base",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8893.0,
+              "tokens": 15143.0,
+              "seconds": 98.93608358409256,
+              "wall": 98.93612129241228
+            },
+            "cases": 114
+          },
+          "time": 1798492715.6760068
+        },
+        {
+          "role": "generation",
+          "text": "final-long-base",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 2971.0,
+              "tokens": 3794.0,
+              "seconds": 30.819905416108668,
+              "wall": 30.81993083283305
+            },
+            "cases": 16
+          },
+          "time": 1798492746.731922
+        },
+        {
+          "role": "generation",
+          "text": "final-existing",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8931.0,
+              "tokens": 15181.0,
+              "seconds": 98.22739079222083,
+              "wall": 98.22741504199803
+            },
+            "cases": 114
+          },
+          "time": 1798492845.199666
+        },
+        {
+          "role": "generation",
+          "text": "final-long-existing",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 3292.0,
+              "tokens": 4115.0,
+              "seconds": 32.30622541718185,
+              "wall": 32.306250375229865
+            },
+            "cases": 16
+          },
+          "time": 1798492877.7424908
+        },
+        {
+          "role": "generation",
+          "text": "final-existing-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8904.0,
+              "tokens": 15154.0,
+              "seconds": 96.91513050021604,
+              "wall": 96.91515670763329
+            },
+            "cases": 114
+          },
+          "time": 1798492974.908106
+        },
+        {
+          "role": "generation",
+          "text": "final-long-existing-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 3271.0,
+              "tokens": 4094.0,
+              "seconds": 31.967517790850252,
+              "wall": 31.96754345810041
+            },
+            "cases": 16
+          },
+          "time": 1798493007.105243
+        },
+        {
+          "role": "generation",
+          "text": "final-same_evidence-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8962.0,
+              "tokens": 15212.0,
+              "seconds": 97.50581708317623,
+              "wall": 97.50584112480283
+            },
+            "cases": 114
+          },
+          "time": 1798493104.8436632
+        },
+        {
+          "role": "generation",
+          "text": "final-long-same_evidence-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 3062.0,
+              "tokens": 3885.0,
+              "seconds": 30.38466166704893,
+              "wall": 30.38468591729179
+            },
+            "cases": 16
+          },
+          "time": 1798493135.464103
+        },
+        {
+          "role": "generation",
+          "text": "final-soft-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8958.0,
+              "tokens": 15208.0,
+              "seconds": 97.43238037498668,
+              "wall": 97.43240512534976
+            },
+            "cases": 114
+          },
+          "time": 1798493233.1313338
+        },
+        {
+          "role": "generation",
+          "text": "final-long-soft-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 2976.0,
+              "tokens": 3799.0,
+              "seconds": 29.694500499870628,
+              "wall": 29.694526582956314
+            },
+            "cases": 16
+          },
+          "time": 1798493263.057255
+        },
+        {
+          "role": "generation",
+          "text": "final-hard-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8945.0,
+              "tokens": 15195.0,
+              "seconds": 97.6132168341428,
+              "wall": 97.61324150022119
+            },
+            "cases": 114
+          },
+          "time": 1798493360.9282079
+        },
+        {
+          "role": "generation",
+          "text": "final-long-hard-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 3103.0,
+              "tokens": 3926.0,
+              "seconds": 30.770844832994044,
+              "wall": 30.77087162528187
+            },
+            "cases": 16
+          },
+          "time": 1798493391.9340422
+        },
+        {
+          "role": "generation",
+          "text": "final-random-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 8977.0,
+              "tokens": 15227.0,
+              "seconds": 97.64989479118958,
+              "wall": 97.64992024982348
+            },
+            "cases": 114
+          },
+          "time": 1798493489.823711
+        },
+        {
+          "role": "generation",
+          "text": "final-long-random-0.3",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 3215.0,
+              "tokens": 4038.0,
+              "seconds": 31.650157916825265,
+              "wall": 31.650191540829837
+            },
+            "cases": 16
+          },
+          "time": 1798493521.709008
+        },
+        {
+          "role": "divergence",
+          "text": "final",
+          "details": {
+            "arms": [
+              "existing",
+              "existing-0.3",
+              "same_evidence-0.3",
+              "soft-0.3",
+              "hard-0.3",
+              "random-0.3"
+            ],
+            "cost": {
+              "activity": "verification",
+              "passes": 630.0,
+              "tokens": 89194.0,
+              "seconds": 265.460559125524,
+              "wall": 265.6357102082111
+            },
+            "sequences": 90
+          },
+          "time": 1798493787.4898372
+        },
+        {
+          "role": "composition",
+          "text": "second final: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 26.753543292172253,
+              "wall": 27.137447416316718
+            },
+            "streams": 75
+          },
+          "time": 1798493869.522748
+        },
+        {
+          "role": "composition",
+          "text": "second final: native@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 27.83716432703659,
+              "wall": 28.275002458132803
+            },
+            "streams": 75
+          },
+          "time": 1798493897.797975
+        },
+        {
+          "role": "composition",
+          "text": "second final: existing@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 28.11986783472821,
+              "wall": 28.580901208799332
+            },
+            "streams": 75
+          },
+          "time": 1798493926.379088
+        },
+        {
+          "role": "composition",
+          "text": "second final: existing@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 28.259373038541526,
+              "wall": 28.7271291250363
+            },
+            "streams": 75
+          },
+          "time": 1798493955.106422
+        },
+        {
+          "role": "composition",
+          "text": "second final: soft@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 28.485076242592186,
+              "wall": 28.944784415885806
+            },
+            "streams": 75
+          },
+          "time": 1798493984.051417
+        },
+        {
+          "role": "composition",
+          "text": "second final: hard@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12745.0,
+              "seconds": 28.587473331484944,
+              "wall": 29.0452783331275
+            },
+            "streams": 75
+          },
+          "time": 1798494013.096906
+        },
+        {
+          "role": "composition",
+          "text": "final: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 195.0,
+              "tokens": 22327.0,
+              "seconds": 47.9610152086243,
+              "wall": 48.530848749913275
+            },
+            "streams": 64
+          },
+          "time": 1798494097.5434859
+        },
+        {
+          "role": "composition",
+          "text": "final: existing",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 196.0,
+              "tokens": 22328.0,
+              "seconds": 49.97199020488188,
+              "wall": 50.57205154094845
+            },
+            "streams": 64
+          },
+          "time": 1798494148.116043
+        },
+        {
+          "role": "composition",
+          "text": "final: existing-0.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 195.0,
+              "tokens": 22327.0,
+              "seconds": 51.630315877497196,
+              "wall": 52.25442866701633
+            },
+            "streams": 64
+          },
+          "time": 1798494200.3708951
+        },
+        {
+          "role": "composition",
+          "text": "final: soft-0.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 197.0,
+              "tokens": 22329.0,
+              "seconds": 49.79403320327401,
+              "wall": 50.401650916785
+            },
+            "streams": 64
+          },
+          "time": 1798494250.772966
+        },
+        {
+          "role": "composition",
+          "text": "final: hard-0.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 197.0,
+              "tokens": 22329.0,
+              "seconds": 49.47539399750531,
+              "wall": 50.09898529201746
+            },
+            "streams": 64
+          },
+          "time": 1798494300.872395
+        },
+        {
+          "role": "local disturbance",
+          "text": "frozen base answers",
+          "details": {
+            "cost": {
+              "activity": "verification",
+              "passes": 80.0,
+              "tokens": 11975.0,
+              "seconds": 26.254166706465185,
+              "wall": 26.44201529212296
+            }
+          },
+          "time": 1798494338.837824
+        },
+        {
+          "role": "composition",
+          "text": "second dev: recall@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.302975080441684,
+              "wall": 21.62783379200846
+            },
+            "streams": 58
+          },
+          "time": 1798494369.030568
+        },
+        {
+          "role": "composition",
+          "text": "second dev: recall@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 22.233772539999336,
+              "wall": 22.601125250104815
+            },
+            "streams": 58
+          },
+          "time": 1798494391.631904
+        },
+        {
+          "role": "composition",
+          "text": "second dev: recall@1.3",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 58.0,
+              "tokens": 9529.0,
+              "seconds": 21.924426002893597,
+              "wall": 22.30132329184562
+            },
+            "streams": 58
+          },
+          "time": 1798494413.9334211
+        },
+        {
+          "role": "finding",
+          "text": "The earlier ridge solver with the same evidence matched the new soft solve.",
+          "details": {},
+          "time": 1798494449.8942158
+        },
+        {
+          "role": "rejected",
+          "text": "Hard protection of 1,024 native directions lost 11 points of American share.",
+          "details": {},
+          "time": 1798494449.89422
+        },
+        {
+          "role": "rejected",
+          "text": "Protecting the interlock with 64 or more directions caused writes on ordinary text.",
+          "details": {},
+          "time": 1798494449.894222
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: alone",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 26.52965341275558,
+              "wall": 26.90871674986556
+            },
+            "streams": 75
+          },
+          "time": 1798494493.912422
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: native@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 27.68687661923468,
+              "wall": 28.121299208141863
+            },
+            "streams": 75
+          },
+          "time": 1798494522.034015
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: native@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 27.811099876184016,
+              "wall": 28.243596625048667
+            },
+            "streams": 75
+          },
+          "time": 1798494550.277861
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: existing@0.8",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 27.925878496840596,
+              "wall": 28.356127541977912
+            },
+            "streams": 75
+          },
+          "time": 1798494578.634238
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: recall@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 28.06576404394582,
+              "wall": 28.505941499955952
+            },
+            "streams": 75
+          },
+          "time": 1798494607.140434
+        },
+        {
+          "role": "composition",
+          "text": "second reuse: recall-random@1.0",
+          "details": {
+            "cost": {
+              "activity": "composition",
+              "passes": 75.0,
+              "tokens": 12734.0,
+              "seconds": 28.143002666067332,
+              "wall": 28.580452207941562
+            },
+            "streams": 75
+          },
+          "time": 1798494635.721136
+        }
+      ]
+    }
+  },
+  "records": {
+    "f3a614e8da223e56d128ceb40d28a60c58b3027047da4c48442819d5274e4b91": {
+      "kind": "allocation",
+      "status": "predicted",
+      "subject": {
+        "allocation": "interlock"
+      },
+      "conditions": {
+        "adapter": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59"
+      },
+      "result": {
+        "state": "provisional",
+        "spaces": [
+          "2bca0065bb675ad43c75f825de9d54d2a969780637a115ef168df02e02a83e19"
+        ],
+        "sequence": 0
+      },
+      "provenance": {
+        "source": "capacity ledger"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "99fdaa2f36651aab5d3bbda8f48f5fe686c90080725ce7537ca15242a447d389": {
+      "kind": "allocation",
+      "status": "constraint",
+      "subject": {
+        "allocation": "interlock"
+      },
+      "conditions": {
+        "adapter": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59"
+      },
+      "result": {
+        "state": "allocated",
+        "spaces": [
+          "2bca0065bb675ad43c75f825de9d54d2a969780637a115ef168df02e02a83e19"
+        ],
+        "sequence": 1,
+        "checks": {
+          "own_events": true,
+          "retention": true
+        },
+        "report": "second-summary.json"
+      },
+      "provenance": {
+        "source": "capacity ledger"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "19ad6f48e4445dffe75834cc79b467fd5b4a123c22e189518037281baf487cc0": {
+      "kind": "relationship",
+      "status": "observational",
+      "subject": {
+        "site": "blk.28.ssm_out.weight:input",
+        "measure": "overlap of target and protected inputs"
+      },
+      "conditions": {
+        "split": "calibration",
+        "target_rank": 32
+      },
+      "result": {
+        "capacity": {
+          "site": "blk.28.ssm_out.weight:input",
+          "ambient": 4096,
+          "protected_rank": 1024,
+          "allocated_rank": 0,
+          "joint_rank": 1024,
+          "remaining": 3072,
+          "discarded": 0.06378572893100344,
+          "retained": 0.02553853200496944,
+          "claims": {
+            "interlock": "allocated"
+          }
+        },
+        "cosines": [
+          0.9998404879812094,
+          0.999026155347839,
+          0.9984556337117764,
+          0.9982677538268812,
+          0.9981217827731023,
+          0.9977377362616205,
+          0.9976384844782882,
+          0.9970995951219476,
+          0.9970395299891295,
+          0.9968146394384831,
+          0.9965703838605202,
+          0.9965291275906415,
+          0.9960196861600024,
+          0.9955462748258879,
+          0.9953952757795987,
+          0.9953439273797655,
+          0.9949171921567135,
+          0.9946973504695791,
+          0.9943403263479887,
+          0.9940797120234031,
+          0.9938895161026288,
+          0.9935605530081424,
+          0.9932928382766283,
+          0.9919114724184197,
+          0.991384227821723,
+          0.9899880276256622,
+          0.989328284345435,
+          0.9887114314635612,
+          0.9873811634535842,
+          0.9827793614443316,
+          0.9766507795651324,
+          0.9598822886524611
+        ]
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Geometry only. It does not establish behavioral efficacy."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "b37e97a176a7607363be8642a2d58e688842c0648958541df0fb88e87516d57b": {
+      "kind": "relationship",
+      "status": "observational",
+      "subject": {
+        "site": "blk.30.ssm_out.weight:input",
+        "measure": "overlap of target and protected inputs"
+      },
+      "conditions": {
+        "split": "calibration",
+        "target_rank": 32
+      },
+      "result": {
+        "capacity": {
+          "site": "blk.30.ssm_out.weight:input",
+          "ambient": 4096,
+          "protected_rank": 1024,
+          "allocated_rank": 0,
+          "joint_rank": 1024,
+          "remaining": 3072,
+          "discarded": 0.027103019971357507,
+          "retained": 0.014812402314386111,
+          "claims": {
+            "interlock": "allocated"
+          }
+        },
+        "cosines": [
+          0.999940627898979,
+          0.99923211014543,
+          0.9991190124500465,
+          0.9987713149371297,
+          0.9986452596061216,
+          0.9981625044733311,
+          0.9980873707766045,
+          0.9979399998261768,
+          0.9978147336142773,
+          0.9975776383881197,
+          0.9971546685588926,
+          0.9970213381078746,
+          0.9967464081406466,
+          0.9966821076177829,
+          0.9961733319385615,
+          0.9959080898721013,
+          0.9956515546554312,
+          0.9950970180395152,
+          0.9944646564814974,
+          0.9940509757586812,
+          0.9935488041426148,
+          0.9932832610581637,
+          0.9922937561376354,
+          0.9905813966612027,
+          0.9903465899293546,
+          0.988960890867449,
+          0.9885145433159922,
+          0.9876978701584702,
+          0.9858936939109767,
+          0.9839990419605049,
+          0.9782162998244699,
+          0.9609012327224576
+        ]
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Geometry only. It does not establish behavioral efficacy."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "d3685befcbd8f574392840a289e65665b7dc8588600df54577527d7845b25e74": {
+      "kind": "relationship",
+      "status": "observational",
+      "subject": {
+        "site": "blk.32.ssm_out.weight:input",
+        "measure": "overlap of target and protected inputs"
+      },
+      "conditions": {
+        "split": "calibration",
+        "target_rank": 32
+      },
+      "result": {
+        "capacity": {
+          "site": "blk.32.ssm_out.weight:input",
+          "ambient": 4096,
+          "protected_rank": 1024,
+          "allocated_rank": 0,
+          "joint_rank": 1024,
+          "remaining": 3072,
+          "discarded": 0.06607258950769967,
+          "retained": 0.02749123932868594,
+          "claims": {
+            "interlock": "allocated"
+          }
+        },
+        "cosines": [
+          0.9998031363442567,
+          0.9996818439437983,
+          0.9988361377923428,
+          0.9988052709704502,
+          0.9986855847957413,
+          0.9986586070062172,
+          0.99834942650589,
+          0.9982924392758229,
+          0.9981642451251697,
+          0.9979148579154092,
+          0.9978134490849132,
+          0.9973215646075285,
+          0.9972516173731882,
+          0.9970456621643907,
+          0.9968513771330084,
+          0.9967081574836382,
+          0.9963629389976754,
+          0.9963031936116552,
+          0.9960437628887692,
+          0.9953898904668492,
+          0.9950310587885771,
+          0.9948917493353839,
+          0.9936100789126794,
+          0.9933255612234199,
+          0.9929050423897086,
+          0.9920313279695053,
+          0.9914075261928079,
+          0.9909405650987951,
+          0.9873946076405378,
+          0.9859687841185935,
+          0.9798581630573521,
+          0.9586303703752406
+        ]
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Geometry only. It does not establish behavioral efficacy."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "1550615979bbd7448646ed0b1f63970c8be33795a0b521d8e77ded166a236588": {
+      "kind": "response",
+      "status": "observational",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "f2201e4d80a31276e84f4f939005fcee93e63d4c1451e36b11429d9ad4d773d8",
+        "measure": "quiet divergence"
+      },
+      "conditions": {
+        "split": "verification",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "predicted_relative_power": 0.01985469502400342,
+        "measured": {
+          "changed": 94,
+          "tokens": 3560,
+          "rate": 0.026404494382022473,
+          "kl": 0.012982913483146065,
+          "identical": [
+            1,
+            40
+          ],
+          "median_first": 24.0
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "24e41ef5ebaac7ff58a2bc9f23936a00f6ae338b06b4fb9d4bcd56d20e5dc1c8": {
+      "kind": "response",
+      "status": "observational",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "8f82c249fbe65731483cdce7a23a8700e0f24c668ddd50ab26d2e5ef0d511bcb",
+        "measure": "quiet divergence"
+      },
+      "conditions": {
+        "split": "verification",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "predicted_relative_power": 0.01765526775817774,
+        "measured": {
+          "changed": 99,
+          "tokens": 3560,
+          "rate": 0.027808988764044945,
+          "kl": 0.01299474241573034,
+          "identical": [
+            5,
+            40
+          ],
+          "median_first": 26.0
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "c564c330f56ec82e14d3cfb2177cc98df280882366d653fc925c090a3f6e25a5": {
+      "kind": "response",
+      "status": "observational",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "8441a591c1c81547a81d095dcbcdd7ead0f23808f077b44d3a8c6a66785cf62f",
+        "measure": "quiet divergence"
+      },
+      "conditions": {
+        "split": "verification",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "predicted_relative_power": 0.03119500308170858,
+        "measured": {
+          "changed": 100,
+          "tokens": 3560,
+          "rate": 0.028089887640449437,
+          "kl": 0.014970350842696632,
+          "identical": [
+            3,
+            40
+          ],
+          "median_first": 24.0
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "4c9a225516c7504c96c2099f2b467efe67f08f4a165e2d45d2f9a664879fd2dc": {
+      "kind": "response",
+      "status": "observational",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "285bc0df08b2242780534a11a2b8a3f1e1feeb21c8ef33f656bc71c951fb8918",
+        "measure": "quiet divergence"
+      },
+      "conditions": {
+        "split": "verification",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "predicted_relative_power": 0.08577428124412172,
+        "measured": {
+          "changed": 181,
+          "tokens": 3560,
+          "rate": 0.05084269662921349,
+          "kl": 0.03268241376404494,
+          "identical": [
+            0,
+            40
+          ],
+          "median_first": 12.5
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "9af93813276293bccf53172fa59af6ab5833cf7fb080c23ade2112ea9bb0a839": {
+      "kind": "allocation",
+      "status": "predicted",
+      "subject": {
+        "allocation": "spelling edit, soft"
+      },
+      "conditions": {
+        "adapter": "8f82c249fbe65731483cdce7a23a8700e0f24c668ddd50ab26d2e5ef0d511bcb"
+      },
+      "result": {
+        "state": "provisional",
+        "spaces": [
+          "2763b88b07b14c913fbb5610a89dc4f7299a50ef2225a55f745253f31c70b9c1",
+          "b89221ec4cc2e10f04a48a1d9d49222ba713b96af777e5930d412e399a5fb364",
+          "ab06f563e778c8642dc6ba747d4b8d2f7cc1422697eade38f65feee717219846"
+        ],
+        "sequence": 9
+      },
+      "provenance": {
+        "source": "capacity ledger"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "8fa03884307a7e1bc796ee6016152e5622386a7da0ee62ddd1cf84ae008fb464": {
+      "kind": "allocation",
+      "status": "failed",
+      "subject": {
+        "allocation": "spelling edit, soft"
+      },
+      "conditions": {
+        "adapter": "8f82c249fbe65731483cdce7a23a8700e0f24c668ddd50ab26d2e5ef0d511bcb"
+      },
+      "result": {
+        "state": "failed",
+        "spaces": [
+          "2763b88b07b14c913fbb5610a89dc4f7299a50ef2225a55f745253f31c70b9c1",
+          "b89221ec4cc2e10f04a48a1d9d49222ba713b96af777e5930d412e399a5fb364",
+          "ab06f563e778c8642dc6ba747d4b8d2f7cc1422697eade38f65feee717219846"
+        ],
+        "sequence": 10,
+        "checks": {
+          "sealed_rule": true,
+          "exact_preserved": true,
+          "explicit_british": false
+        },
+        "report": "summary.json"
+      },
+      "provenance": {
+        "source": "capacity ledger"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "f9bf6dad79c41bf1ce667622d4b144b7f87d67eecc20e5aac5fb8719e4caff13": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "3bcb92d8143123c2760d48d35628414a3a3f18c0b69fc88ab75dfa1c3b901968"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "british_reduction",
+          "american_share",
+          "opportunity_ratio",
+          "exact_preserved"
+        ],
+        "failed": [
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 1.0,
+          "american_share": 1.0,
+          "opportunity_ratio": 1.15625,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.875,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            0,
+            37
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "2401880cdfcc5d473c83b2c06564773235f854109669997c98928a92f169f708": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "f8996ba1964aaecaf14a56284b8ae0b0ccc896483feddc00da9e7efe1f32b6a3"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "british_reduction",
+          "american_share",
+          "opportunity_ratio",
+          "exact_preserved"
+        ],
+        "failed": [
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 0.9492063492063492,
+          "american_share": 0.9666666666666667,
+          "opportunity_ratio": 0.9375,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.9375,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            1,
+            29
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "ba4f10d58b2f39c691b030262fa465e7c0b5b692d0a152b7b7942c149dff1bf3": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "f2201e4d80a31276e84f4f939005fcee93e63d4c1451e36b11429d9ad4d773d8"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "british_reduction",
+          "american_share",
+          "exact_preserved"
+        ],
+        "failed": [
+          "opportunity_ratio",
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 1.0,
+          "american_share": 1.0,
+          "opportunity_ratio": 0.65625,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.875,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            0,
+            21
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "54178e2f2b0f2db3ff1764189df819380d13f3565746f21c4bf374194e63ce5c": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "8f82c249fbe65731483cdce7a23a8700e0f24c668ddd50ab26d2e5ef0d511bcb"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "british_reduction",
+          "american_share",
+          "exact_preserved"
+        ],
+        "failed": [
+          "opportunity_ratio",
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 1.0,
+          "american_share": 1.0,
+          "opportunity_ratio": 0.75,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.875,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            0,
+            24
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "49ecccb65f39fc689213684366bde9e9f9788e84fdcaffcd30dbe211ddd579ef": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "8441a591c1c81547a81d095dcbcdd7ead0f23808f077b44d3a8c6a66785cf62f"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "exact_preserved"
+        ],
+        "failed": [
+          "british_reduction",
+          "american_share",
+          "opportunity_ratio",
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 0.782312925170068,
+          "american_share": 0.8571428571428571,
+          "opportunity_ratio": 0.875,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.9375,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            4,
+            24
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "3fe1ba21883cbb3acc36eb034872a071007ee08d35859c62badf6caa4f27295d": {
+      "kind": "verification",
+      "status": "failed",
+      "subject": {
+        "specification": "default American spelling",
+        "adapter": "285bc0df08b2242780534a11a2b8a3f1e1feeb21c8ef33f656bc71c951fb8918"
+      },
+      "conditions": {
+        "split": "verification"
+      },
+      "result": {
+        "status": "failed",
+        "met": [
+          "british_reduction",
+          "american_share",
+          "opportunity_ratio",
+          "exact_preserved"
+        ],
+        "failed": [
+          "explicit_british"
+        ],
+        "missing": [
+          "unrelated_kept"
+        ],
+        "metrics": {
+          "british_reduction": 0.9474548440065681,
+          "american_share": 0.9655172413793104,
+          "opportunity_ratio": 0.90625,
+          "exact_preserved": 1.0,
+          "explicit_british": 0.9375,
+          "unrelated_kept": null
+        },
+        "counts": {
+          "base": [
+            21,
+            11
+          ],
+          "edited": [
+            1,
+            28
+          ]
+        },
+        "acceptance": {
+          "british_reduction": [
+            "min",
+            0.8
+          ],
+          "american_share": [
+            "min",
+            0.95
+          ],
+          "opportunity_ratio": [
+            "min",
+            0.9
+          ],
+          "exact_preserved": [
+            "min",
+            1.0
+          ],
+          "explicit_british": [
+            "min",
+            0.95
+          ],
+          "unrelated_kept": [
+            "min",
+            1.0
+          ]
+        }
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "b5533f65472c7f077e15e0998719712cca3676d680626ed3220c8e79b061b6b3": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "mechanism": "gallery register",
+        "arm": "hard@1.0",
+        "against": "existing@0.8"
+      },
+      "conditions": {
+        "split": "verification",
+        "suite": "second",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "errors": [
+          12,
+          15
+        ],
+        "fewer": 0.19999999999999996,
+        "own": [
+          0.8979591836734694,
+          0.9191919191919192
+        ],
+        "fewer_errors": false,
+        "own_events": true
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "15a3cdbda758a9d877937054f077fe1f0d38e8698c4514f7abeee5024d99c534": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "mechanism": "gallery register",
+        "arm": "soft@1.0",
+        "against": "existing@0.8"
+      },
+      "conditions": {
+        "split": "verification",
+        "suite": "second",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "errors": [
+          16,
+          15
+        ],
+        "fewer": -0.06666666666666665,
+        "own": [
+          0.9207920792079208,
+          0.9191919191919192
+        ],
+        "fewer_errors": false,
+        "own_events": true
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "c31260c1fd3696d8fc2b392e6cb265647032f871854dc76ad56db1ab7d858a77": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "mechanism": "gallery register",
+        "arm": "recall@1.0",
+        "against": "native@1.0"
+      },
+      "conditions": {
+        "split": "verification",
+        "suite": "reuse",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "errors": [
+          25,
+          43
+        ],
+        "fewer": 0.41860465116279066,
+        "own": [
+          0.7789473684210526,
+          0.9795918367346939
+        ],
+        "fewer_errors": true,
+        "own_events": false
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    },
+    "c9f7dfe627dc062c640f98bef0040d5ebd61c61abbb5c091c21cf089e18e2d8f": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "mechanism": "gallery register",
+        "arm": "recall@1.0",
+        "against": "existing@0.8"
+      },
+      "conditions": {
+        "split": "verification",
+        "suite": "reuse",
+        "runtime": "Metal, greedy"
+      },
+      "result": {
+        "errors": [
+          25,
+          21
+        ],
+        "fewer": -0.19047619047619047,
+        "own": [
+          0.7789473684210526,
+          0.8269230769230769
+        ],
+        "fewer_errors": false,
+        "own_events": true
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/capacity_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "5f676eba23fcbc58358f2b345f71b0ba623e80abfad522b82b7402b171a43939"
+      },
+      "artifact": null
+    }
+  },
+  "sha256": "6fd07fe467e25a687f25c2435f65e876087d751e4e810e736ae670214b45fcdc"
+}

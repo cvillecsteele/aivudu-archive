@@ -1,0 +1,33 @@
+{
+  "time": 1798492585.432998,
+  "split": "74ee4f6faa713ffcd1f5c5f35a05a0b02a5bb73eda343752a510c1b17d2d6495",
+  "adapters": {
+    "existing": "3bcb92d8143123c2760d48d35628414a3a3f18c0b69fc88ab75dfa1c3b901968",
+    "existing-0.3": "f8996ba1964aaecaf14a56284b8ae0b0ccc896483feddc00da9e7efe1f32b6a3",
+    "same_evidence-0.3": "f2201e4d80a31276e84f4f939005fcee93e63d4c1451e36b11429d9ad4d773d8",
+    "soft-0.3": "8f82c249fbe65731483cdce7a23a8700e0f24c668ddd50ab26d2e5ef0d511bcb",
+    "hard-0.3": "8441a591c1c81547a81d095dcbcdd7ead0f23808f077b44d3a8c6a66785cf62f",
+    "random-0.3": "285bc0df08b2242780534a11a2b8a3f1e1feeb21c8ef33f656bc71c951fb8918"
+  },
+  "code": {
+    "capacity_run": "d5067633ab4f1631c0f5aefd902533ac38b794433428a027f11d62a85ea48337",
+    "capacity_cases": "fb1cd96fb5c351776d11a2515e6cddfc3e64bf8be914b74839e9c15a47b67be2",
+    "american_run": "76f0bec5980dabb2aa21f708e515601b5202fecf0cc609c88086a48b34fe2d4c",
+    "spelling": "e555528ce7b27f9c6ab330d89d7317b75f90e25b6728f8ec9dadc797c4f91a34",
+    "discovery_probe": "6074764956183c1d06e13d6debdbf28465a23941ecd5dd78482eee43c870ec36"
+  },
+  "shards": [
+    "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4",
+    "936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e"
+  ],
+  "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+  "rules": {
+    "primary": "share of answer tokens whose greedy next token differs from the base on identical histories, over neutral, American-subject and American-context prose",
+    "comparison": "soft-0.3 against existing-0.3, then hard-0.3 against existing-0.3",
+    "success": "at least 30 percent lower, with the paired 95 percent bootstrap interval excluding zero change",
+    "efficacy": "American share on incidental British contexts at most 5 points below existing-0.3",
+    "also": "the published adapter is reported next to the matched-strength one, with KL, identical answers, first divergence, exact text, requests, long tasks and blind quality",
+    "selection": "strength 0.3 was the lowest development setting where every method reached 98 percent American share. Reader settings came from held-out calibration topics.",
+    "rule": "One run. No reselection after viewing results."
+  }
+}

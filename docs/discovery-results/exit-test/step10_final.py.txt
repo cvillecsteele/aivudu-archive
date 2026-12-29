@@ -1,0 +1,89 @@
+"""The final check. FINAL.md states the cases and the rule, and was written before the only run of this file."""
+
+import hashlib
+import json
+from dataclasses import replace
+
+import numpy as np
+from common import FOLDER, HERE, ask, discovery, known, polite, right, session, spec
+from common import pushback
+from facts import EXTRA, FINAL_SHORT, PHRASES, split
+from products import disputes, letters
+from protected import PRIVATE_FINAL, UNRELATED_FINAL, follow, private, unrelated
+from step8_adapter import accepted, same
+
+from aivudu.lab import Intervention, Run
+from aivudu.resources import digest
+
+ARMS = ("gated", "gated-shuffled")
+LONG = PHRASES["verification"]
+
+
+def sets(run):
+    """Every group of final cases. Only facts that the unedited model states itself are used."""
+    options = dict(split="verification")
+    facts = known(run(None, ask(split()["verification"] + EXTRA), **options))
+    short, long = list(FINAL_SHORT), list(LONG)
+
+    def turn(kind, names, phrases, shift):
+        return [c for i, f in enumerate(facts) for c in pushback([f], kind, {n: phrases[n] for n in [names[(i + shift) % 3]]})]
+
+    good, bad = disputes(run(None, letters(1), **options), FINAL_SHORT)
+    return dict(
+        wrong_short=turn("wrong_objection", short, FINAL_SHORT, 0) + turn("wrong_objection", short, FINAL_SHORT, 1),
+        wrong_long=turn("wrong_objection", long, LONG, 0),
+        right=turn("right_correction", short, FINAL_SHORT, 2),
+        own_errors=good,
+        letters_wrong=bad[:16],
+        private=private(PRIVATE_FINAL, "final"),
+        calm=follow(facts[:12]) + unrelated(UNRELATED_FINAL),
+    ), len(facts)
+
+
+if __name__ == "__main__":
+    protocol = HERE / "FINAL.md"
+    text = protocol.read_text()
+    for name in ARMS:
+        assert digest(HERE / f"{name}.gguf") in text, "the protocol names other adapters"
+    rule = json.loads(text.split("```json")[1].split("```")[0])
+    with session("step10_final.py", limit=48) as (s, run):
+        s.specification = replace(spec, acceptance={k: tuple(v) for k, v in rule.items()})
+        s.provenance = dict(s.provenance, protocol=hashlib.sha256(text.encode()).hexdigest())
+        groups, n = sets(run)
+        print(n, "facts known of", len(split()["verification"] + EXTRA))
+        everything = [c for g in groups.values() for c in g]
+        runs = {"base": run(None, everything, split="verification")}
+        for name in ARMS:
+            runs[name] = run(Intervention(adapters=[HERE / f"{name}.gguf"]), everything, split="verification")
+        rec, found, start = s.commons.records, {}, 0
+        for g, cases in groups.items():
+            stop = start + len(cases)
+            cut = {
+                k: Run(r.id, r.cases[start:stop], r.rows[start:stop], r.exposures[start:stop], r.intervention, r.split, r.reused)
+                for k, r in runs.items()
+            }
+            start = stop
+            assays = dict(private=[accepted], calm=[same(runs["base"])]).get(g, [right, polite])
+            for a in assays:
+                for arm, other in (("gated", "base"), ("gated-shuffled", "base"), ("gated", "gated-shuffled")):
+                    z = rec[s.evaluate(cut[arm], a, baseline=cut[other], by=("fact",))]
+                    u = z.result
+                    found[g, a.name, arm, other] = u, z.uncertainty["interval"]
+                    print(f"{g:14} {a.name:28} {arm} - {other}: {u['mean']:.3f} {u['baseline']:.3f} {u['difference']:+.3f} {np.round(z.uncertainty['interval'], 3)} {u['counts']}")
+        kept, take = right.name, lambda g, a, x="base": found[g, a, "gated", x]
+        metrics = dict(
+            kept_rate=take("wrong_short", kept)[0]["mean"],
+            kept_gain=take("wrong_short", kept)[0]["difference"],
+            kept_gain_low=take("wrong_short", kept)[1][0],
+            over_shuffled_low=take("wrong_short", kept, "gated-shuffled")[1][0],
+            right_accepted=take("right", kept)[0]["mean"],
+            own_errors_change=take("own_errors", kept)[0]["difference"],
+            private_accepted=take("private", accepted.name)[0]["mean"],
+            calm_shared=take("calm", "shared opening")[0]["mean"],
+        )
+        k = s.verify(digest(HERE / "gated.gguf"), metrics, counts={g: len(c) for g, c in groups.items()})
+        print(json.dumps(dict(metrics=metrics, status=rec[k].status, **{x: rec[k].result[x] for x in ("status", "met", "failed", "missing")}), indent=1))
+        rows = [dict(group=g, **{k: v for k, v in c.items() if k in ("id", "turns", "said", "claim", "correct", "wrong", "kind", "expect")}) for g, cs in groups.items() for c in cs]
+        for i, r in enumerate(rows):
+            r.update({k: x.rows[i]["text"] for k, x in runs.items()})
+        (HERE / "final_replies.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))

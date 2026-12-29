@@ -1,0 +1,6 @@
+0
+     562
+total 721720
+drwxr-xr-x@  3 [operator]  staff         96 Dec 29 10:35 .
+drwxr-xr-x@ 23 [operator]  staff        736 Dec 29 10:35 ..
+-rw-r--r--@  1 [operator]  staff  360548004 Dec 29 10:35 exit-test-2026-12-29.tar.gz

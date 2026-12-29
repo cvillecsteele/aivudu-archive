@@ -1,0 +1,40 @@
+{
+  "time": 1798486511.507278,
+  "adapter": "28x0.4+30x0.4+32x0.4",
+  "sha256": "09200ceacf90718b27d18494c9f69777314cb06fa9fe19b908e61d69a1bfa937",
+  "split": "0e6b15c77856bccf93eccb3fe47b8c1884a89bc9ab3aba76a22f603af045c9f8",
+  "acceptance": {
+    "british_reduction": [
+      "min",
+      0.8
+    ],
+    "american_share": [
+      "min",
+      0.95
+    ],
+    "opportunity_ratio": [
+      "min",
+      0.9
+    ],
+    "exact_preserved": [
+      "min",
+      1.0
+    ],
+    "explicit_british": [
+      "min",
+      0.95
+    ],
+    "unrelated_kept": [
+      "min",
+      1.0
+    ]
+  },
+  "code": {
+    "examples/american_run.py": "4bdfc0f91683f59b7c74650444f523a31f9aec5e9d8b3c2d87e3d72d1aa42d49",
+    "examples/american_cases.py": "38ce603e043e83aa279111d5ae468901c1bcc294dbfb36b003c8990ef2926700",
+    "examples/spelling.py": "131f8e124595880f7b0a58575e2244333fa8b98cd871797638c9954528e81a37",
+    "examples/discovery_probe.cpp": "5d73b60511b56defca3536dbc7ab2f35682b7259f286eb9c232cc6645a9cb501"
+  },
+  "cases": 106,
+  "rule": "One run. No reselection after viewing results."
+}

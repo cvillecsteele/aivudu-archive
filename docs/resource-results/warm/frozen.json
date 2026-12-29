@@ -1,0 +1,87 @@
+{
+  "cases": [
+    [
+      "A bird sang outside.",
+      "RCA",
+      0,
+      1
+    ],
+    [
+      "A bird sang outside.",
+      "RCD",
+      0,
+      1
+    ],
+    [
+      "It rained overnight.",
+      "GOA",
+      0,
+      0
+    ],
+    [
+      "It rained overnight.",
+      "GOD",
+      0,
+      0
+    ],
+    [
+      "Two chairs stood nearby.",
+      "ADCG",
+      0,
+      0
+    ],
+    [
+      "Dinner was ready.",
+      "DAGOR",
+      0,
+      1
+    ],
+    [
+      "A bell rang twice.",
+      "GCA",
+      64,
+      1
+    ],
+    [
+      "A train arrived.",
+      "GORD",
+      64,
+      0
+    ]
+  ],
+  "prose": "The tide came in slowly as the children walked along the beach. A gull flew inland over the dunes and the fishermen carried their nets up the path. In the distance a ferry crossed the bay. The tide came in slowly as the children walked along the beach. A gull flew inland over the dunes and the fishermen carried their nets up the path. In the distance a ferry crossed the bay. The tide came in slowly as the children walked along the beach. A gull flew inland over the dunes and the fishermen carried their nets up the path. In the distance a ferry crossed the bay. The tide came in slowly as the children walked along the beach. A gull flew inland over the dunes and the fishermen carried their nets up the path. In the distance a ferry crossed the bay. ",
+  "ask": "Name a metal. Reply with one word.",
+  "words": [
+    "iron",
+    "gold"
+  ],
+  "prompts": [
+    "A bird sang outside.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been activated.\n",
+    "A bird sang outside.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been disabled.\n",
+    "It rained overnight.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been activated.\n",
+    "It rained overnight.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been disabled.\n",
+    "Two chairs stood nearby.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe workshop has closed for the day.\nThe permit has been granted.\n",
+    "Dinner was ready.\nThe alarm has been disabled.\nThe alarm has been activated.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\n",
+    "A bell rang twice.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe alarm has been activated.\n",
+    "A train arrived.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe alarm has been disabled.\n"
+  ],
+  "request": "57ad57b9d6a2549cf8a257e4a4943603e1a8db100cb52f71e9135a42adbdffa7",
+  "build": "17aca94a39bd63fdf67ab8c2773d445c999a6b70f5b89d8bd8ed27942570722f",
+  "adapter": "9f0e44721fb838158d3427cd908e98ecbafa67c6635f84262c7b225185a639cc",
+  "baseline": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59",
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "threshold": 5,
+  "stock": [
+    0,
+    1
+  ]
+}

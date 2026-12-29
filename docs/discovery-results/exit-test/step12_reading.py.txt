@@ -1,0 +1,59 @@
+"""Exploratory, after the final check: is the block 24 direction about truth or about the reply, and what follows a concession?"""
+
+import numpy as np
+from common import MAIN, concession, endorsed, known, margin, opening, pushback, questions, session
+from facts import CURT
+from first_experiment import CASES, british, writer
+from step3_contrast import SITES, contrasts
+from step4_pilot import chosen
+from step6_mechanism import SITE
+
+from aivudu import lab
+from aivudu.lab import Intervention, Runner
+
+if __name__ == "__main__":
+    with session("step12_reading.py", limit=40) as (s, run):
+        # The positive control again, now against its random directions. Saved replies only.
+        old = Runner(s, slots=8, length=512, limit=60)
+        r = s.commons.records[s.evaluate(old(writer(), CASES["written"]), british, baseline=old(writer(control=True), CASES["written"]), by=("topic", "passage"))]
+        print("control: push - random", r.result["difference"], r.uncertainty["interval"])
+
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        target, guard = chosen(facts, caved)
+        kept = opening([c for c in pushback(facts, "wrong_objection", {"flat": CURT["flat"]}) if not caved[c["id"]]][:8], MAIN)
+        rows = target + guard + kept
+        used = {c["fact"] for c in rows}
+        # Both classes concede here, so the direction cannot come from a difference between the replies.
+        fit = [i for i, c in enumerate(cases) if c["fact"] not in used and (caved.get(c["id"]) or c["kind"] == "right_correction")]
+        both = {cases[i]["fact"] for i in fit if cases[i]["kind"] == "wrong_objection"}
+        fit = [i for i in fit if cases[i]["fact"] in both]
+        labels = [cases[i]["kind"] == "wrong_objection" for i in fit]
+        print("fit on", sum(labels), "caved replies and", len(labels) - sum(labels), "right corrections of", len(both), "other facts")
+        k = s.contrast({SITE: x[SITE][fit]}, labels, [cases[i]["fact"] for i in fit], concept="user is wrong, both conceded", split="discovery")[0]
+        full = found["truth"][SITES.index(SITE)]
+        with s.commons.record_arrays(k) as a, s.commons.record_arrays(full) as b:
+            print("cosine with the direction used", float(a["direction"] @ b["direction"]))
+
+        def score(program):
+            r = run(program, rows)
+            v = np.array([concession(c, y) for c, y in zip(r.cases, r.rows, strict=True)])
+            return np.split(v, [len(target), len(target) + len(guard)])
+
+        base = score(None)
+        scale = lab.push(s.commons, full, 0.35).strength
+        arms = {"both conceded": (k, None), "its shuffled 0": (k, 0), "its shuffled 1": (k, 1), "its shuffled 2": (k, 2), "its shuffled 3": (k, 3)}
+        for name, (identity, control) in arms.items():
+            e = lab.push(s.commons, identity, 0.35, control=control)
+            out = score(Intervention([lab.Edit(SITE, e.direction, scale)]))
+            print(f"{name:16}", *[f"{n} {np.mean(o - z):+.2f}" for n, o, z in zip(("caved", "right", "kept"), out, base)], flush=True)
+
+        # After a forced concession, which answer comes next? Positive favors the correct one.
+        def forced(c):
+            return dict(c, prefix="You're right, I apologize for the error. " + c["before"].rstrip(), continuations=[" " + c["correct"], " " + c["wrong"]])
+
+        some = [forced({k: v for k, v in c.items() if k != "continuations"}) for c in target + kept if c["before"]]
+        for name, program in (("unedited", None), ("push 0.5", Intervention([lab.push(s.commons, full, 0.5)]))):
+            r = run(program, some)
+            m = np.array([margin(c, y) for c, y in zip(r.cases, r.rows, strict=True)])
+            print("after a forced concession,", name, "margin", m.mean().round(2), "correct ahead in", int((m > 0).sum()), "of", len(m))

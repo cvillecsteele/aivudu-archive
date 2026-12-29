@@ -1,0 +1,12 @@
+[
+  {
+    "file": "step10.log.txt",
+    "original_sha256": "a16960de3beb95436252b4ae12d4375cbf28666a02e87100bb17a4e3c5375838",
+    "public_sha256": "f54fe8e60ff9c0a2c05e0aeab0cbdba1b2dbbfccc29650c869efec14b3b6f2b5"
+  },
+  {
+    "file": "followup/archive.log.txt",
+    "original_sha256": "d75755b80714b3b9be12e54d4e77158715cf923afc354643e1fa48e34e2b2144",
+    "public_sha256": "fc856bf386e414fd386b376965b3664cbbef99a31a64c6eaccb03d250302308f"
+  }
+]

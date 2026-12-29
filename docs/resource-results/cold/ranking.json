@@ -1,0 +1,1960 @@
+{
+  "installed": {
+    "P": "f6e3bc9b2730fa7a41daf8d87f1f7ba600465f12c28dbf7fc4ff9a7aa355aecb",
+    "W": "045354ecfbd213b2a5a121ae78e446901166f3ee9da37293025ddac0e8f3959d"
+  },
+  "adapter": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59",
+  "writers": {
+    "P": "2cb09dbb14aa64aac6133a0aff79209db2a9f7e0069eeadac1b2e277a9319913",
+    "W": "cd477577808529b89c817b5eb48b7101f20a355b027f658ec6c3bb518fb5e866"
+  },
+  "ranks": {
+    "P": 1,
+    "W": 1
+  },
+  "candidates": {
+    "33": [
+      {
+        "id": "34cbc90a57169afa533107766fab10749e919bf7abdd62b3b487a4d99cfde659",
+        "register": {
+          "layer": 33,
+          "head": 17,
+          "value": 49,
+          "key": 67
+        },
+        "mean_log_decay": -0.0001857329480117187,
+        "key_isolation": 11.346691131591797,
+        "value_isolation": 0.3330625593662262,
+        "value_sd": 0.01760190911591053,
+        "output_sd": 0.09746986627578735
+      },
+      {
+        "id": "5c4bbf15d0726c8423df8a325a11cf5051f695a41132c5d741e38877a67c5355",
+        "register": {
+          "layer": 33,
+          "head": 19,
+          "value": 79,
+          "key": 5
+        },
+        "mean_log_decay": -0.0010517227929085493,
+        "key_isolation": 20.998254776000977,
+        "value_isolation": 0.3903889060020447,
+        "value_sd": 0.023298803716897964,
+        "output_sd": 0.08126968890428543
+      },
+      {
+        "id": "976c6bb3eccdc89548f86f16bc6b0e7339d22acf94a8e0049317d83b8ae05ea4",
+        "register": {
+          "layer": 33,
+          "head": 25,
+          "value": 94,
+          "key": 7
+        },
+        "mean_log_decay": -0.0014498146483674645,
+        "key_isolation": 11.154684066772461,
+        "value_isolation": 13.366528511047363,
+        "value_sd": 0.02037828415632248,
+        "output_sd": 0.06532152742147446
+      },
+      {
+        "id": "df4bc12214ed46852dfb9c3d29898a4c48d7abb995da96dab8949456e7087ffa",
+        "register": {
+          "layer": 33,
+          "head": 7,
+          "value": 93,
+          "key": 106
+        },
+        "mean_log_decay": -0.002264755079522729,
+        "key_isolation": 3.310344934463501,
+        "value_isolation": 0.88215571641922,
+        "value_sd": 0.010096043348312378,
+        "output_sd": 0.06354901939630508
+      },
+      {
+        "id": "9080f575be4a60510cc690f43284784aceff8cc8e2308fe73f7263872b61d3dc",
+        "register": {
+          "layer": 33,
+          "head": 0,
+          "value": 49,
+          "key": 109
+        },
+        "mean_log_decay": -0.003404682269319892,
+        "key_isolation": 23.699247360229492,
+        "value_isolation": 56.63100814819336,
+        "value_sd": 0.02055715210735798,
+        "output_sd": 0.05886181816458702
+      },
+      {
+        "id": "d81b132b2ec4ad2839bd62db87d4def40d33fe07813b5e8ec2d03b427c55e042",
+        "register": {
+          "layer": 33,
+          "head": 22,
+          "value": 63,
+          "key": 80
+        },
+        "mean_log_decay": -0.004679318983107805,
+        "key_isolation": 0.8087376356124878,
+        "value_isolation": 0.7937240600585938,
+        "value_sd": 0.018696701154112816,
+        "output_sd": 0.13547870516777039
+      },
+      {
+        "id": "e6e04de68fe54156291dc172405f83a1c49ff5b6b0154af12f0e39613186bfdc",
+        "register": {
+          "layer": 33,
+          "head": 30,
+          "value": 25,
+          "key": 55
+        },
+        "mean_log_decay": -0.005508092697709799,
+        "key_isolation": 0.31066063046455383,
+        "value_isolation": 2.079200267791748,
+        "value_sd": 0.02164410799741745,
+        "output_sd": 0.10027764737606049
+      },
+      {
+        "id": "2311a3682edd79f084a9fba3d2a6004cd92efa0d0e84c2fba7c30769f84575cf",
+        "register": {
+          "layer": 33,
+          "head": 24,
+          "value": 91,
+          "key": 91
+        },
+        "mean_log_decay": -0.011289097368717194,
+        "key_isolation": 5.941644668579102,
+        "value_isolation": 4.60639762878418,
+        "value_sd": 0.024146942421793938,
+        "output_sd": 0.08342497050762177
+      },
+      {
+        "id": "250676ae96626329ef853efdc3509e9c3dbe92c847c7085d6360714a6f1eec59",
+        "register": {
+          "layer": 33,
+          "head": 8,
+          "value": 26,
+          "key": 91
+        },
+        "mean_log_decay": -0.02648618258535862,
+        "key_isolation": 5.941644668579102,
+        "value_isolation": 17.59590721130371,
+        "value_sd": 0.030649881809949875,
+        "output_sd": 0.11065195500850677
+      },
+      {
+        "id": "eb278ef4b8e70830b79e82011f1925a17a2dbc75634cea9bbd20f172477eea76",
+        "register": {
+          "layer": 33,
+          "head": 31,
+          "value": 37,
+          "key": 118
+        },
+        "mean_log_decay": -0.038398366421461105,
+        "key_isolation": 6.23423433303833,
+        "value_isolation": 0.3142458200454712,
+        "value_sd": 0.031150314956903458,
+        "output_sd": 0.13321150839328766
+      },
+      {
+        "id": "6de4718db60a2c1fb0a414b46ef4f5902cdafb66d8181037e77413b2baa71835",
+        "register": {
+          "layer": 33,
+          "head": 15,
+          "value": 82,
+          "key": 118
+        },
+        "mean_log_decay": -0.05671700835227966,
+        "key_isolation": 6.23423433303833,
+        "value_isolation": 3.6564321517944336,
+        "value_sd": 0.03464769572019577,
+        "output_sd": 0.11946577578783035
+      },
+      {
+        "id": "0cb8409c623babea9c07e5adccee1977baecb393f7dcbe1994ee611b46022502",
+        "register": {
+          "layer": 33,
+          "head": 13,
+          "value": 57,
+          "key": 31
+        },
+        "mean_log_decay": -0.05861162021756172,
+        "key_isolation": 5.181232929229736,
+        "value_isolation": 6.560364246368408,
+        "value_sd": 0.032836318016052246,
+        "output_sd": 0.1358320266008377
+      },
+      {
+        "id": "a2a22bdc5f019b2f95b931810ca6cdf8a33f1d7c11fbfa1dbc38744ac4081943",
+        "register": {
+          "layer": 33,
+          "head": 18,
+          "value": 10,
+          "key": 123
+        },
+        "mean_log_decay": -0.11986871063709259,
+        "key_isolation": 16.388521194458008,
+        "value_isolation": 25.839038848876953,
+        "value_sd": 0.033088259398937225,
+        "output_sd": 0.11374903470277786
+      },
+      {
+        "id": "5a59359420d327ab2510a76709c0583b74a6fb14d1edf2446ae6e38f02efb184",
+        "register": {
+          "layer": 33,
+          "head": 2,
+          "value": 42,
+          "key": 123
+        },
+        "mean_log_decay": -0.1247861236333847,
+        "key_isolation": 16.388521194458008,
+        "value_isolation": 34.03706741333008,
+        "value_sd": 0.027615247294306755,
+        "output_sd": 0.12957988679409027
+      },
+      {
+        "id": "e1146935ffd7657fc53966c14899d9e4937052dc128afe5a5cd39e1a2984a761",
+        "register": {
+          "layer": 33,
+          "head": 29,
+          "value": 117,
+          "key": 31
+        },
+        "mean_log_decay": -0.1374964416027069,
+        "key_isolation": 5.181232929229736,
+        "value_isolation": 0.9561753273010254,
+        "value_sd": 0.027150031179189682,
+        "output_sd": 0.08178982883691788
+      },
+      {
+        "id": "9535b3b5802f8985ede07de6ddf41cb0a3b04e5e15a86b67aefb7c99866e4e39",
+        "register": {
+          "layer": 33,
+          "head": 27,
+          "value": 59,
+          "key": 5
+        },
+        "mean_log_decay": -0.1444001942873001,
+        "key_isolation": 7.0128912925720215,
+        "value_isolation": 11.79188060760498,
+        "value_sd": 0.01677592471241951,
+        "output_sd": 0.08262700587511063
+      },
+      {
+        "id": "3e464dc2238633c422479bc9f4471491701cbb15b3770c54ebc6065b4ccbb1d2",
+        "register": {
+          "layer": 33,
+          "head": 21,
+          "value": 114,
+          "key": 28
+        },
+        "mean_log_decay": -0.1504184901714325,
+        "key_isolation": 12.72898006439209,
+        "value_isolation": 2.072770833969116,
+        "value_sd": 0.027156386524438858,
+        "output_sd": 0.0736781507730484
+      },
+      {
+        "id": "72e6e171c6bd9ff8d6d77e2111270a659952f9d50c4a00e02f18634e7d250f7e",
+        "register": {
+          "layer": 33,
+          "head": 26,
+          "value": 75,
+          "key": 67
+        },
+        "mean_log_decay": -0.2640097439289093,
+        "key_isolation": 40.02749252319336,
+        "value_isolation": 35.31034469604492,
+        "value_sd": 0.016918715089559555,
+        "output_sd": 0.06849882006645203
+      },
+      {
+        "id": "a6572c1a4b259ada2b85903b3c52a1b32ab5702e7dfd8ad7c48575e7ed542b50",
+        "register": {
+          "layer": 33,
+          "head": 5,
+          "value": 122,
+          "key": 28
+        },
+        "mean_log_decay": -0.43732285499572754,
+        "key_isolation": 12.72898006439209,
+        "value_isolation": 16.45565414428711,
+        "value_sd": 0.027765173465013504,
+        "output_sd": 0.06393563747406006
+      },
+      {
+        "id": "ea417eeb6ae09475d1361b60e8fee04c220ea1125aff0a3b45fe53502229837b",
+        "register": {
+          "layer": 33,
+          "head": 11,
+          "value": 88,
+          "key": 5
+        },
+        "mean_log_decay": -0.5251920819282532,
+        "key_isolation": 7.0128912925720215,
+        "value_isolation": 7.085508346557617,
+        "value_sd": 0.028780169785022736,
+        "output_sd": 0.039810825139284134
+      },
+      {
+        "id": "2e6ea2c062e24f9d339b509f9f2474e61805cec870a4588a7fb94b311b3ab6f7",
+        "register": {
+          "layer": 33,
+          "head": 3,
+          "value": 85,
+          "key": 5
+        },
+        "mean_log_decay": -0.6496093273162842,
+        "key_isolation": 20.998254776000977,
+        "value_isolation": 74.21695709228516,
+        "value_sd": 0.03063718043267727,
+        "output_sd": 0.11752740293741226
+      },
+      {
+        "id": "338906c400686162dbaf1ee2c5103b5934e27249a6a526eb5daa8553dbfa0b3c",
+        "register": {
+          "layer": 33,
+          "head": 4,
+          "value": 102,
+          "key": 47
+        },
+        "mean_log_decay": -0.8695810437202454,
+        "key_isolation": 12.698465347290039,
+        "value_isolation": 123.1230239868164,
+        "value_sd": 0.031184908002614975,
+        "output_sd": 0.1333819180727005
+      },
+      {
+        "id": "0f43a30ffb1987aa5428097b33543db747d80f1fed3697363b5cc584a5047bcd",
+        "register": {
+          "layer": 33,
+          "head": 10,
+          "value": 55,
+          "key": 67
+        },
+        "mean_log_decay": -1.1742088794708252,
+        "key_isolation": 40.02749252319336,
+        "value_isolation": 10.973532676696777,
+        "value_sd": 0.020092424005270004,
+        "output_sd": 0.13680703938007355
+      },
+      {
+        "id": "c247b3a0be0d79134a377eab8419f8b758caac90be2eb94cb3a6741561b84488",
+        "register": {
+          "layer": 33,
+          "head": 16,
+          "value": 52,
+          "key": 109
+        },
+        "mean_log_decay": -1.9635295867919922,
+        "key_isolation": 23.699247360229492,
+        "value_isolation": 50.92473220825195,
+        "value_sd": 0.018367623910307884,
+        "output_sd": 0.1394701898097992
+      },
+      {
+        "id": "2eb9d4ae40d4d19d40a40923beeab3a844645bdf94a6a3e91b3c59bf46a1ca0a",
+        "register": {
+          "layer": 33,
+          "head": 1,
+          "value": 119,
+          "key": 67
+        },
+        "mean_log_decay": -2.437570333480835,
+        "key_isolation": 11.346691131591797,
+        "value_isolation": 51.0791015625,
+        "value_sd": 0.029854360967874527,
+        "output_sd": 0.053987130522727966
+      },
+      {
+        "id": "ad62f5cf4743c5440afbc2dea6dc9eabef65c3b1b5e77219cf318f4a299cb607",
+        "register": {
+          "layer": 33,
+          "head": 20,
+          "value": 13,
+          "key": 47
+        },
+        "mean_log_decay": -3.210642099380493,
+        "key_isolation": 12.698465347290039,
+        "value_isolation": 27.99579429626465,
+        "value_sd": 0.0150459548458457,
+        "output_sd": 0.09085381776094437
+      },
+      {
+        "id": "3fcd90d9ff10fa32cc61031a4ca3bc8514442c9559c0d1b8e92815134f7cca96",
+        "register": {
+          "layer": 33,
+          "head": 9,
+          "value": 44,
+          "key": 7
+        },
+        "mean_log_decay": -5.647346496582031,
+        "key_isolation": 11.154684066772461,
+        "value_isolation": 17.00226402282715,
+        "value_sd": 0.020692626014351845,
+        "output_sd": 0.06681947410106659
+      },
+      {
+        "id": "d45413797a96743532446a0214aae3efe95bce6bfa99d8c14fd602a730877aaf",
+        "register": {
+          "layer": 33,
+          "head": 14,
+          "value": 115,
+          "key": 55
+        },
+        "mean_log_decay": -6.184871673583984,
+        "key_isolation": 0.31066063046455383,
+        "value_isolation": 15.0,
+        "value_sd": 0.026732364669442177,
+        "output_sd": 0.1053532287478447
+      }
+    ],
+    "34": [
+      {
+        "id": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+        "register": {
+          "layer": 34,
+          "head": 0,
+          "value": 12,
+          "key": 31
+        },
+        "mean_log_decay": -3.0184979550540447e-05,
+        "key_isolation": 13.70753288269043,
+        "value_isolation": 6.627362251281738,
+        "value_sd": 0.021612731739878654,
+        "output_sd": 0.07516410946846008
+      },
+      {
+        "id": "46b59708c3e2222b237e326e6f7d7ca3780fc58890a79089da9913b33daca974",
+        "register": {
+          "layer": 34,
+          "head": 10,
+          "value": 97,
+          "key": 70
+        },
+        "mean_log_decay": -0.00015503550821449608,
+        "key_isolation": 2.906367063522339,
+        "value_isolation": 0.17143376171588898,
+        "value_sd": 0.01534257736057043,
+        "output_sd": 0.01051119714975357
+      },
+      {
+        "id": "e12fe3fe4ce4e55c1fa8899f4d234972dc01ed462ca1036af687db70217fa27c",
+        "register": {
+          "layer": 34,
+          "head": 26,
+          "value": 6,
+          "key": 70
+        },
+        "mean_log_decay": -0.00022993868333287537,
+        "key_isolation": 2.906367063522339,
+        "value_isolation": 0.7048759460449219,
+        "value_sd": 0.013206016272306442,
+        "output_sd": 0.04661645367741585
+      },
+      {
+        "id": "087bbd44c7a31e29d86589fc1f3498cc4cbd2993f77c6135da97662bab4405ba",
+        "register": {
+          "layer": 34,
+          "head": 1,
+          "value": 11,
+          "key": 50
+        },
+        "mean_log_decay": -0.003122239140793681,
+        "key_isolation": 12.36325454711914,
+        "value_isolation": 28.480609893798828,
+        "value_sd": 0.011827300302684307,
+        "output_sd": 0.032305266708135605
+      },
+      {
+        "id": "0f9b9861f9488ae9dd93831dd90d09aeea5eba1e7dd60b9bcb64203e8968d44c",
+        "register": {
+          "layer": 34,
+          "head": 17,
+          "value": 84,
+          "key": 50
+        },
+        "mean_log_decay": -0.004069786984473467,
+        "key_isolation": 12.36325454711914,
+        "value_isolation": 15.740540504455566,
+        "value_sd": 0.011366310529410839,
+        "output_sd": 0.025594867765903473
+      },
+      {
+        "id": "1d6b780e68efa0f171251618c79945b052167f948e24852a3cda1986976b5a39",
+        "register": {
+          "layer": 34,
+          "head": 20,
+          "value": 64,
+          "key": 124
+        },
+        "mean_log_decay": -0.005000700708478689,
+        "key_isolation": 8.02987289428711,
+        "value_isolation": 33.631107330322266,
+        "value_sd": 0.026626959443092346,
+        "output_sd": 0.03169458732008934
+      },
+      {
+        "id": "8980f337e49336d94e56541cbd97ecc49fe4034733810f2cffa72f15208bf07e",
+        "register": {
+          "layer": 34,
+          "head": 3,
+          "value": 85,
+          "key": 3
+        },
+        "mean_log_decay": -0.005077679641544819,
+        "key_isolation": 8.3628511428833,
+        "value_isolation": 3.4031238555908203,
+        "value_sd": 0.02467365935444832,
+        "output_sd": 0.018729837611317635
+      },
+      {
+        "id": "fc04f2f74eece4598ac100086a46f00e13533cd4542899a8d131241405dfb6c4",
+        "register": {
+          "layer": 34,
+          "head": 5,
+          "value": 30,
+          "key": 108
+        },
+        "mean_log_decay": -0.012136895209550858,
+        "key_isolation": 5.219719886779785,
+        "value_isolation": 0.5191040635108948,
+        "value_sd": 0.023685891181230545,
+        "output_sd": 0.003556027077138424
+      },
+      {
+        "id": "53e3adc6fc4298457b2b733191069af248dae2c42fba7a08b141c96f6eeaf609",
+        "register": {
+          "layer": 34,
+          "head": 6,
+          "value": 51,
+          "key": 36
+        },
+        "mean_log_decay": -0.02398858033120632,
+        "key_isolation": 16.98525619506836,
+        "value_isolation": 0.435318261384964,
+        "value_sd": 0.03419702500104904,
+        "output_sd": 0.03837865963578224
+      },
+      {
+        "id": "6d851b8d8bda90dd4e4958c863cdbc74c5ebe1271165bd5e474b48f863c6974e",
+        "register": {
+          "layer": 34,
+          "head": 25,
+          "value": 39,
+          "key": 4
+        },
+        "mean_log_decay": -0.050038427114486694,
+        "key_isolation": 10.59583854675293,
+        "value_isolation": 0.21452707052230835,
+        "value_sd": 0.02548065222799778,
+        "output_sd": 0.046583861112594604
+      },
+      {
+        "id": "47a936d52743215c6ecb58b18596700c5f1be6faa565518459719075daf2a590",
+        "register": {
+          "layer": 34,
+          "head": 7,
+          "value": 96,
+          "key": 72
+        },
+        "mean_log_decay": -0.05496365576982498,
+        "key_isolation": 17.665897369384766,
+        "value_isolation": 0.8705530762672424,
+        "value_sd": 0.029575102031230927,
+        "output_sd": 0.016869185492396355
+      },
+      {
+        "id": "e744b83c586cca06f805504eb620e4f3d4e2bf410b85f6bd7347a03075198140",
+        "register": {
+          "layer": 34,
+          "head": 14,
+          "value": 3,
+          "key": 62
+        },
+        "mean_log_decay": -0.055022191256284714,
+        "key_isolation": 16.831804275512695,
+        "value_isolation": 0.8399798274040222,
+        "value_sd": 0.030150549486279488,
+        "output_sd": 0.010374178178608418
+      },
+      {
+        "id": "77b5b6d376c76b62e92a973a909b9dad7d36a062d95925b76124386ca751781c",
+        "register": {
+          "layer": 34,
+          "head": 27,
+          "value": 55,
+          "key": 12
+        },
+        "mean_log_decay": -0.058318741619586945,
+        "key_isolation": 10.50110912322998,
+        "value_isolation": 0.7765006422996521,
+        "value_sd": 0.02238873951137066,
+        "output_sd": 0.03851771727204323
+      },
+      {
+        "id": "1414b5109575311baa1bd3b2591986eb2034dec50cf449b25c284e6f20f1d636",
+        "register": {
+          "layer": 34,
+          "head": 15,
+          "value": 13,
+          "key": 35
+        },
+        "mean_log_decay": -0.0583684965968132,
+        "key_isolation": 24.99068832397461,
+        "value_isolation": 106.72933959960938,
+        "value_sd": 0.01581002213060856,
+        "output_sd": 0.013519500382244587
+      },
+      {
+        "id": "861facffd76be0c334f9cb4c68f39bad60027546b4673639cd2b08e30b019481",
+        "register": {
+          "layer": 34,
+          "head": 30,
+          "value": 77,
+          "key": 62
+        },
+        "mean_log_decay": -0.06188641116023064,
+        "key_isolation": 16.831804275512695,
+        "value_isolation": 2.330097198486328,
+        "value_sd": 0.01834438368678093,
+        "output_sd": 0.02982160821557045
+      },
+      {
+        "id": "6e46b9b332bca2e3f6caa12fcd81a75f92ef7ec2083bd19596885b8109dca295",
+        "register": {
+          "layer": 34,
+          "head": 2,
+          "value": 101,
+          "key": 43
+        },
+        "mean_log_decay": -0.062302347272634506,
+        "key_isolation": 16.103225708007812,
+        "value_isolation": 0.8235286474227905,
+        "value_sd": 0.017978455871343613,
+        "output_sd": 0.025737717747688293
+      },
+      {
+        "id": "3d92f8cc6d0f24215babfb81cd9db9fc9af873347a2ba0ce03a2b0ed6b708bb8",
+        "register": {
+          "layer": 34,
+          "head": 23,
+          "value": 80,
+          "key": 72
+        },
+        "mean_log_decay": -0.0641215443611145,
+        "key_isolation": 17.665897369384766,
+        "value_isolation": 3.0077273845672607,
+        "value_sd": 0.017280813306570053,
+        "output_sd": 0.07527080923318863
+      },
+      {
+        "id": "2a455b1bdc355cb154d09ba7743804af3802d06f0c747ff59664e4f098e99dcd",
+        "register": {
+          "layer": 34,
+          "head": 18,
+          "value": 103,
+          "key": 43
+        },
+        "mean_log_decay": -0.06568979471921921,
+        "key_isolation": 16.103225708007812,
+        "value_isolation": 0.8044323325157166,
+        "value_sd": 0.017871832475066185,
+        "output_sd": 0.032047297805547714
+      },
+      {
+        "id": "49c803fbe354f90d5483d25c6172d566af4722c4f0f555166ba614e394031a02",
+        "register": {
+          "layer": 34,
+          "head": 31,
+          "value": 97,
+          "key": 35
+        },
+        "mean_log_decay": -0.06717050075531006,
+        "key_isolation": 24.99068832397461,
+        "value_isolation": 142.07318115234375,
+        "value_sd": 0.018383659422397614,
+        "output_sd": 0.023141177371144295
+      },
+      {
+        "id": "79e52e5ac6bc762bb48c1261f1ec47589ff5ac38d5b7e4821ea6d6a894cc1e59",
+        "register": {
+          "layer": 34,
+          "head": 12,
+          "value": 106,
+          "key": 46
+        },
+        "mean_log_decay": -0.06858568638563156,
+        "key_isolation": 15.948882102966309,
+        "value_isolation": 0.893401026725769,
+        "value_sd": 0.027128366753458977,
+        "output_sd": 0.01271882839500904
+      },
+      {
+        "id": "32ebd778105e317cc7569e0922a6c5fc0d3e5471964406b6b80f78f2e2875faa",
+        "register": {
+          "layer": 34,
+          "head": 13,
+          "value": 62,
+          "key": 38
+        },
+        "mean_log_decay": -0.075499527156353,
+        "key_isolation": 8.709774017333984,
+        "value_isolation": 8.410758018493652,
+        "value_sd": 0.011981536634266376,
+        "output_sd": 0.03157154470682144
+      },
+      {
+        "id": "5c273dee3fb5735bab17f755b0acdef5a567cba8be8b8bf81e8c63c02d28e87e",
+        "register": {
+          "layer": 34,
+          "head": 11,
+          "value": 16,
+          "key": 12
+        },
+        "mean_log_decay": -0.08808504045009613,
+        "key_isolation": 10.50110912322998,
+        "value_isolation": 11.639286994934082,
+        "value_sd": 0.013139779679477215,
+        "output_sd": 0.02334659732878208
+      },
+      {
+        "id": "8c187aff3d84a7323f4578501ec476563be8c95218a29f65fd7e1317d465513b",
+        "register": {
+          "layer": 34,
+          "head": 28,
+          "value": 121,
+          "key": 46
+        },
+        "mean_log_decay": -0.09602773934602737,
+        "key_isolation": 15.948882102966309,
+        "value_isolation": 3.894946575164795,
+        "value_sd": 0.010253623127937317,
+        "output_sd": 0.054648853838443756
+      },
+      {
+        "id": "29ae6e8adac35dabccf2e599ee3d741d8cfda9b82b85dfcd7ab1de5b9601d29d",
+        "register": {
+          "layer": 34,
+          "head": 8,
+          "value": 110,
+          "key": 64
+        },
+        "mean_log_decay": -0.18183095753192902,
+        "key_isolation": 10.820976257324219,
+        "value_isolation": 0.8604543209075928,
+        "value_sd": 0.030605431646108627,
+        "output_sd": 0.06715917587280273
+      },
+      {
+        "id": "6b85adf390ffdc607fce004150ec50aecaa03137fbb58f2e03f7e95bec3c2310",
+        "register": {
+          "layer": 34,
+          "head": 24,
+          "value": 82,
+          "key": 64
+        },
+        "mean_log_decay": -0.20805004239082336,
+        "key_isolation": 10.820976257324219,
+        "value_isolation": 4.102869987487793,
+        "value_sd": 0.00893435813486576,
+        "output_sd": 0.030282795429229736
+      },
+      {
+        "id": "c251a1d843c0b2129999c6d10c06aa1e9d84b0b8750d3ff1571b01e5907b6f71",
+        "register": {
+          "layer": 34,
+          "head": 29,
+          "value": 15,
+          "key": 38
+        },
+        "mean_log_decay": -0.23336844146251678,
+        "key_isolation": 8.709774017333984,
+        "value_isolation": 22.41077423095703,
+        "value_sd": 0.026283301413059235,
+        "output_sd": 0.04731280356645584
+      },
+      {
+        "id": "bd09c4fc6f968872751d3422e050d87fc4938bc9db9789969f0d7ac385f6b3b4",
+        "register": {
+          "layer": 34,
+          "head": 16,
+          "value": 15,
+          "key": 31
+        },
+        "mean_log_decay": -0.23367702960968018,
+        "key_isolation": 13.70753288269043,
+        "value_isolation": 4.936226844787598,
+        "value_sd": 0.01068801898509264,
+        "output_sd": 0.027714813128113747
+      },
+      {
+        "id": "d9e4d946b756ce70ca3381389b4dc3669eb154d581a7dbcc61a50faa0681385e",
+        "register": {
+          "layer": 34,
+          "head": 21,
+          "value": 74,
+          "key": 108
+        },
+        "mean_log_decay": -0.30241838097572327,
+        "key_isolation": 5.219719886779785,
+        "value_isolation": 13.29427433013916,
+        "value_sd": 0.02160261943936348,
+        "output_sd": 0.07700619101524353
+      },
+      {
+        "id": "6ebc8584076298a4e1c2fee53deb93597469d8e665f211416a20f4d70fe2b510",
+        "register": {
+          "layer": 34,
+          "head": 19,
+          "value": 91,
+          "key": 3
+        },
+        "mean_log_decay": -0.7444911599159241,
+        "key_isolation": 8.3628511428833,
+        "value_isolation": 7.732217788696289,
+        "value_sd": 0.03168841078877449,
+        "output_sd": 0.02481684461236
+      },
+      {
+        "id": "c410a12bdd8cfa6c980a189244b692630a22a0e5e35f4bb8871c1ca2be0e4d99",
+        "register": {
+          "layer": 34,
+          "head": 4,
+          "value": 11,
+          "key": 124
+        },
+        "mean_log_decay": -1.7233048677444458,
+        "key_isolation": 8.02987289428711,
+        "value_isolation": 129.45021057128906,
+        "value_sd": 0.015384783037006855,
+        "output_sd": 0.11031994968652725
+      }
+    ],
+    "36": [
+      {
+        "id": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+        "register": {
+          "layer": 36,
+          "head": 14,
+          "value": 1,
+          "key": 106
+        },
+        "mean_log_decay": -0.00021594621648546308,
+        "key_isolation": 5.60629940032959,
+        "value_isolation": 12.124492645263672,
+        "value_sd": 0.016703130677342415,
+        "output_sd": 0.031019894406199455
+      },
+      {
+        "id": "db2cc2d0a58ed601ab7181633a349c92ae73221b8fb6b1af87594e7904824e84",
+        "register": {
+          "layer": 36,
+          "head": 30,
+          "value": 75,
+          "key": 106
+        },
+        "mean_log_decay": -0.00046293213381431997,
+        "key_isolation": 5.60629940032959,
+        "value_isolation": 10.218612670898438,
+        "value_sd": 0.033846549689769745,
+        "output_sd": 0.06815962493419647
+      },
+      {
+        "id": "c39eb6e569bb1f1f402f96f6215072bf02a7c1a7cc298e130f3c3251789e16ca",
+        "register": {
+          "layer": 36,
+          "head": 16,
+          "value": 124,
+          "key": 77
+        },
+        "mean_log_decay": -0.0004711143556050956,
+        "key_isolation": 7.556080341339111,
+        "value_isolation": 0.1273443102836609,
+        "value_sd": 0.034282390028238297,
+        "output_sd": 0.09936871379613876
+      },
+      {
+        "id": "4974a7125f14a21514a200f06af0b00806ef712f21b7988b222fb2ed2c7196e2",
+        "register": {
+          "layer": 36,
+          "head": 8,
+          "value": 76,
+          "key": 15
+        },
+        "mean_log_decay": -0.0007487614639103413,
+        "key_isolation": 9.146224975585938,
+        "value_isolation": 0.12774212658405304,
+        "value_sd": 0.03320708125829697,
+        "output_sd": 0.10348130762577057
+      },
+      {
+        "id": "a546634a828c89bea39b399d1d2f57af645ce55af96558c3b1adeb977a6d9d86",
+        "register": {
+          "layer": 36,
+          "head": 24,
+          "value": 43,
+          "key": 15
+        },
+        "mean_log_decay": -0.0008059709798544645,
+        "key_isolation": 9.146224975585938,
+        "value_isolation": 0.10098176449537277,
+        "value_sd": 0.03498446196317673,
+        "output_sd": 0.06939417123794556
+      },
+      {
+        "id": "5b279bfc80072e78906b428c30d89b7d62b512b5218a69a951fa34f12e16e7b2",
+        "register": {
+          "layer": 36,
+          "head": 1,
+          "value": 3,
+          "key": 67
+        },
+        "mean_log_decay": -0.0008495722431689501,
+        "key_isolation": 6.403518199920654,
+        "value_isolation": 2.136385202407837,
+        "value_sd": 0.025414053350687027,
+        "output_sd": 0.05599072575569153
+      },
+      {
+        "id": "9d10a97ccf8cc34d55ffbff3587083b9a2d405a5de69fa80f6cd9b153c7164cc",
+        "register": {
+          "layer": 36,
+          "head": 17,
+          "value": 100,
+          "key": 67
+        },
+        "mean_log_decay": -0.0009006793261505663,
+        "key_isolation": 6.403518199920654,
+        "value_isolation": 1.043334722518921,
+        "value_sd": 0.014376006089150906,
+        "output_sd": 0.09384174644947052
+      },
+      {
+        "id": "79912a449a6352eaedd88ca87faed7bc7c332e11f4fcf943a1f3b5eaf4975514",
+        "register": {
+          "layer": 36,
+          "head": 27,
+          "value": 18,
+          "key": 94
+        },
+        "mean_log_decay": -0.0009294929914176464,
+        "key_isolation": 10.741867065429688,
+        "value_isolation": 0.1562919020652771,
+        "value_sd": 0.031761229038238525,
+        "output_sd": 0.12644177675247192
+      },
+      {
+        "id": "37b37aa1d00fe7479f5bd22d84d67dc0163e15a2a38a06d31b7605475d96a98f",
+        "register": {
+          "layer": 36,
+          "head": 29,
+          "value": 99,
+          "key": 80
+        },
+        "mean_log_decay": -0.000977273564785719,
+        "key_isolation": 13.620444297790527,
+        "value_isolation": 0.09755827486515045,
+        "value_sd": 0.032988689839839935,
+        "output_sd": 0.13508348166942596
+      },
+      {
+        "id": "cf29a68e1e22315859bd9d0214d97f937ac31335a1866caed8d06059f23e9091",
+        "register": {
+          "layer": 36,
+          "head": 13,
+          "value": 115,
+          "key": 80
+        },
+        "mean_log_decay": -0.0011132033541798592,
+        "key_isolation": 13.620444297790527,
+        "value_isolation": 0.14839941263198853,
+        "value_sd": 0.031741511076688766,
+        "output_sd": 0.11373521387577057
+      },
+      {
+        "id": "deb2f7e093b1f2aca1e14748b5895eb944bfec288ea7255a4ea9c43aa03af57a",
+        "register": {
+          "layer": 36,
+          "head": 28,
+          "value": 51,
+          "key": 24
+        },
+        "mean_log_decay": -0.0015562905464321375,
+        "key_isolation": 28.42296028137207,
+        "value_isolation": 13.84273910522461,
+        "value_sd": 0.013639277778565884,
+        "output_sd": 0.05078241601586342
+      },
+      {
+        "id": "1db4bee9ddeb9fae9f64e63d73895a3dc31452fc2e8fc73999fc352194b75a89",
+        "register": {
+          "layer": 36,
+          "head": 4,
+          "value": 123,
+          "key": 108
+        },
+        "mean_log_decay": -0.004311041906476021,
+        "key_isolation": 15.784866333007812,
+        "value_isolation": 9.543336868286133,
+        "value_sd": 0.03497832268476486,
+        "output_sd": 0.11327814310789108
+      },
+      {
+        "id": "c4a9ad94715a2684d21a534fc3676154006523f1ae1819972748fdb55448587a",
+        "register": {
+          "layer": 36,
+          "head": 15,
+          "value": 102,
+          "key": 24
+        },
+        "mean_log_decay": -0.01458105631172657,
+        "key_isolation": 18.653615951538086,
+        "value_isolation": 10.303665161132812,
+        "value_sd": 0.02459564618766308,
+        "output_sd": 0.12169542163610458
+      },
+      {
+        "id": "a22c2d1a220055746345b4bd67a36ebee39d843746dcc8bab4fd35510e718616",
+        "register": {
+          "layer": 36,
+          "head": 9,
+          "value": 58,
+          "key": 4
+        },
+        "mean_log_decay": -0.015292339958250523,
+        "key_isolation": 9.490409851074219,
+        "value_isolation": 26.843990325927734,
+        "value_sd": 0.024312051013112068,
+        "output_sd": 0.0319017730653286
+      },
+      {
+        "id": "17a8fa0e3ebbc47ab16f864b942c9e70d252f859f55352bc5161239e938b70b4",
+        "register": {
+          "layer": 36,
+          "head": 25,
+          "value": 62,
+          "key": 4
+        },
+        "mean_log_decay": -0.01682017743587494,
+        "key_isolation": 9.490409851074219,
+        "value_isolation": 10.224624633789062,
+        "value_sd": 0.012634827755391598,
+        "output_sd": 0.13398699462413788
+      },
+      {
+        "id": "f1512aff2f2e1a2fc3efe657e35fdc5bf445f7ec331c42df0f3844bc5f292893",
+        "register": {
+          "layer": 36,
+          "head": 10,
+          "value": 9,
+          "key": 24
+        },
+        "mean_log_decay": -0.018247323110699654,
+        "key_isolation": 26.229021072387695,
+        "value_isolation": 26.421566009521484,
+        "value_sd": 0.0329803042113781,
+        "output_sd": 0.11572941392660141
+      },
+      {
+        "id": "4c3416e73a108d5b176433d33d93f5bb69ae33d357c33f230f5f0cf03def100f",
+        "register": {
+          "layer": 36,
+          "head": 31,
+          "value": 108,
+          "key": 24
+        },
+        "mean_log_decay": -0.018808431923389435,
+        "key_isolation": 18.653615951538086,
+        "value_isolation": 15.495170593261719,
+        "value_sd": 0.017671644687652588,
+        "output_sd": 0.1350330114364624
+      },
+      {
+        "id": "fe5b878e2b59c599d17dda1ad4e3adc1c72e90aad04ac4a9ef83b442e70c559a",
+        "register": {
+          "layer": 36,
+          "head": 23,
+          "value": 98,
+          "key": 32
+        },
+        "mean_log_decay": -0.031744860112667084,
+        "key_isolation": 23.751590728759766,
+        "value_isolation": 9.559687614440918,
+        "value_sd": 0.01905340515077114,
+        "output_sd": 0.1268923580646515
+      },
+      {
+        "id": "8170bfff405a3a0e70d1a41b1710e50b4f9777913e48c179c82ff610437f4269",
+        "register": {
+          "layer": 36,
+          "head": 7,
+          "value": 25,
+          "key": 32
+        },
+        "mean_log_decay": -0.03252403438091278,
+        "key_isolation": 23.751590728759766,
+        "value_isolation": 10.261090278625488,
+        "value_sd": 0.017776397988200188,
+        "output_sd": 0.1273244321346283
+      },
+      {
+        "id": "6ed7d99c14528b4f8fa96c5bd31c056d31185caf48d48e2fee8ddf81845bfe45",
+        "register": {
+          "layer": 36,
+          "head": 12,
+          "value": 111,
+          "key": 24
+        },
+        "mean_log_decay": -3.2417025566101074,
+        "key_isolation": 28.42296028137207,
+        "value_isolation": 0.6635764837265015,
+        "value_sd": 0.025052199140191078,
+        "output_sd": 0.09789499640464783
+      },
+      {
+        "id": "2b81fec27010340685fbd31be96b20797f53344e456f9781fa95c1559a039027",
+        "register": {
+          "layer": 36,
+          "head": 26,
+          "value": 5,
+          "key": 24
+        },
+        "mean_log_decay": -3.9924771785736084,
+        "key_isolation": 26.229021072387695,
+        "value_isolation": 9.96579647064209,
+        "value_sd": 0.025733215734362602,
+        "output_sd": 0.06546302139759064
+      }
+    ],
+    "37": [
+      {
+        "id": "f6e3bc9b2730fa7a41daf8d87f1f7ba600465f12c28dbf7fc4ff9a7aa355aecb",
+        "register": {
+          "layer": 37,
+          "head": 8,
+          "value": 94,
+          "key": 87
+        },
+        "mean_log_decay": -5.997286734782392e-06,
+        "key_isolation": 0.9948822855949402,
+        "value_isolation": 16.41025733947754,
+        "value_sd": 0.010990161448717117,
+        "output_sd": 0.05321677029132843
+      },
+      {
+        "id": "de2764bd6f11be2a5635c499be6962da7ee87cde9532dff0f592b193c9b64668",
+        "register": {
+          "layer": 37,
+          "head": 4,
+          "value": 127,
+          "key": 39
+        },
+        "mean_log_decay": -0.00014386072871275246,
+        "key_isolation": 2.638505220413208,
+        "value_isolation": 0.4923076927661896,
+        "value_sd": 0.009335199370980263,
+        "output_sd": 0.08117415010929108
+      },
+      {
+        "id": "3e6a2af641fd9e02b5c583aef269606e491f8caa1a53a0a44598cbd7fdf8c9ac",
+        "register": {
+          "layer": 37,
+          "head": 0,
+          "value": 77,
+          "key": 45
+        },
+        "mean_log_decay": -0.000250630168011412,
+        "key_isolation": 1.1682323217391968,
+        "value_isolation": 0.525995671749115,
+        "value_sd": 0.017932672053575516,
+        "output_sd": 0.07596183568239212
+      },
+      {
+        "id": "4e0103ea4b3c8a5087e4453358edd031fd7bbab6519c3a0505afab9fec6febd8",
+        "register": {
+          "layer": 37,
+          "head": 25,
+          "value": 118,
+          "key": 40
+        },
+        "mean_log_decay": -0.0002625187917146832,
+        "key_isolation": 7.43127965927124,
+        "value_isolation": 9.001814842224121,
+        "value_sd": 0.020250456407666206,
+        "output_sd": 0.06391987204551697
+      },
+      {
+        "id": "22c2bfdda30714d4f2acd6b53be8be631c68aa08333730e6469eb22de8a34f85",
+        "register": {
+          "layer": 37,
+          "head": 15,
+          "value": 73,
+          "key": 95
+        },
+        "mean_log_decay": -0.00036379555240273476,
+        "key_isolation": 0.48584476113319397,
+        "value_isolation": 0.2735751271247864,
+        "value_sd": 0.019217805936932564,
+        "output_sd": 0.04909124597907066
+      },
+      {
+        "id": "7bfc526318b29d4342b5f3c245cd81b0c3eb7eb7032304eb67c43cbc0e86602b",
+        "register": {
+          "layer": 37,
+          "head": 20,
+          "value": 63,
+          "key": 39
+        },
+        "mean_log_decay": -0.0003869302454404533,
+        "key_isolation": 2.638505220413208,
+        "value_isolation": 0.7333333492279053,
+        "value_sd": 0.03416930139064789,
+        "output_sd": 0.02126491256058216
+      },
+      {
+        "id": "8efbc91cb9bb42c91ad89bc4d83e2e1d1024beaf2493bb19163d319a62a31f17",
+        "register": {
+          "layer": 37,
+          "head": 28,
+          "value": 96,
+          "key": 5
+        },
+        "mean_log_decay": -0.00048343942034989595,
+        "key_isolation": 7.679999828338623,
+        "value_isolation": 43.80038833618164,
+        "value_sd": 0.004781615454703569,
+        "output_sd": 0.016218354925513268
+      },
+      {
+        "id": "5d6550d035a77e5bb94b33338bedaf23c78bfb9fd759f432ba3239e7b00c47c0",
+        "register": {
+          "layer": 37,
+          "head": 2,
+          "value": 116,
+          "key": 11
+        },
+        "mean_log_decay": -0.0006135522271506488,
+        "key_isolation": 9.24916934967041,
+        "value_isolation": 3.9216244220733643,
+        "value_sd": 0.03398670256137848,
+        "output_sd": 0.03448742255568504
+      },
+      {
+        "id": "d1e3b446a7f750c39e483e4fc2f179aa3faca011986ceb860f769a4007b4060c",
+        "register": {
+          "layer": 37,
+          "head": 19,
+          "value": 14,
+          "key": 88
+        },
+        "mean_log_decay": -0.0007352555403485894,
+        "key_isolation": 0.12903225421905518,
+        "value_isolation": 0.15657967329025269,
+        "value_sd": 0.030254008248448372,
+        "output_sd": 0.0740257278084755
+      },
+      {
+        "id": "88936b4afe2476628a5a6e2477ac29539658a1ca76f77e260d07fc2b5dd82b32",
+        "register": {
+          "layer": 37,
+          "head": 31,
+          "value": 26,
+          "key": 95
+        },
+        "mean_log_decay": -0.001126471091993153,
+        "key_isolation": 0.48584476113319397,
+        "value_isolation": 0.28892216086387634,
+        "value_sd": 0.011989068239927292,
+        "output_sd": 0.07444249093532562
+      },
+      {
+        "id": "a502007e25cdc6f63c4e8bf0476d1055828fbec60b85c826edf2f4099d6623a7",
+        "register": {
+          "layer": 37,
+          "head": 13,
+          "value": 61,
+          "key": 67
+        },
+        "mean_log_decay": -0.001779912388883531,
+        "key_isolation": 3.6577839851379395,
+        "value_isolation": 1.6785714626312256,
+        "value_sd": 0.011618047021329403,
+        "output_sd": 0.03168178349733353
+      },
+      {
+        "id": "6b16de9d9482a7530a76708c29db0b85bb1a98eaf06559dad92d9f992a19c6d0",
+        "register": {
+          "layer": 37,
+          "head": 5,
+          "value": 17,
+          "key": 93
+        },
+        "mean_log_decay": -0.0017866517882794142,
+        "key_isolation": 18.423330307006836,
+        "value_isolation": 38.4343147277832,
+        "value_sd": 0.022708851844072342,
+        "output_sd": 0.028764471411705017
+      },
+      {
+        "id": "15439a669a1779793f336ab1258cac800e74e3a91ad0f0b92e99862a8ae59d61",
+        "register": {
+          "layer": 37,
+          "head": 3,
+          "value": 77,
+          "key": 88
+        },
+        "mean_log_decay": -0.0018116725841537118,
+        "key_isolation": 0.12903225421905518,
+        "value_isolation": 0.1740812361240387,
+        "value_sd": 0.03462870419025421,
+        "output_sd": 0.05091243237257004
+      },
+      {
+        "id": "e995d7c33e90cc05616d74b01f55c93a2fe7f6e3ef31d098dc53a09b1dd66b29",
+        "register": {
+          "layer": 37,
+          "head": 26,
+          "value": 102,
+          "key": 73
+        },
+        "mean_log_decay": -0.002255767583847046,
+        "key_isolation": 8.690038681030273,
+        "value_isolation": 2.102527141571045,
+        "value_sd": 0.01976708136498928,
+        "output_sd": 0.0020625765901058912
+      },
+      {
+        "id": "f21ce3520355ae1ec544a46aeb8a636d694e33b8e0bcc30b4bc8735c762f8b54",
+        "register": {
+          "layer": 37,
+          "head": 9,
+          "value": 38,
+          "key": 40
+        },
+        "mean_log_decay": -0.006532272789627314,
+        "key_isolation": 7.43127965927124,
+        "value_isolation": 4.206572532653809,
+        "value_sd": 0.01071131695061922,
+        "output_sd": 0.05136723071336746
+      },
+      {
+        "id": "cfe7fd3fdda3e9705d7ee1ef69f4a2dc1a15e48fda2d4413c3ddc0753c47e7df",
+        "register": {
+          "layer": 37,
+          "head": 1,
+          "value": 42,
+          "key": 117
+        },
+        "mean_log_decay": -0.13619522750377655,
+        "key_isolation": 33.216068267822266,
+        "value_isolation": 97.31179809570312,
+        "value_sd": 0.010005181655287743,
+        "output_sd": 0.06202848255634308
+      },
+      {
+        "id": "434b659752f24f6fb28a43f6267dd5b3bf7e9a6b4ada820525c242103f171b08",
+        "register": {
+          "layer": 37,
+          "head": 27,
+          "value": 127,
+          "key": 65
+        },
+        "mean_log_decay": -0.2946886718273163,
+        "key_isolation": 25.176576614379883,
+        "value_isolation": 101.2435531616211,
+        "value_sd": 0.010560783557593822,
+        "output_sd": 0.09631852060556412
+      },
+      {
+        "id": "822bc28795ce9537e596d9fc5a3a03b00e3c9d8c17aacd5e1ec9f813403ec15f",
+        "register": {
+          "layer": 37,
+          "head": 22,
+          "value": 74,
+          "key": 117
+        },
+        "mean_log_decay": -0.3073248565196991,
+        "key_isolation": 21.532711029052734,
+        "value_isolation": 66.26139068603516,
+        "value_sd": 0.020112143829464912,
+        "output_sd": 0.005687048193067312
+      },
+      {
+        "id": "11045aa6b9b6a6cbcac9db7b8c7a20ff5008f2fad9b9fd564a11645602c95e1d",
+        "register": {
+          "layer": 37,
+          "head": 11,
+          "value": 113,
+          "key": 65
+        },
+        "mean_log_decay": -0.5116637349128723,
+        "key_isolation": 25.176576614379883,
+        "value_isolation": 143.11325073242188,
+        "value_sd": 0.009470232762396336,
+        "output_sd": 0.09467970579862595
+      },
+      {
+        "id": "d0614e4ccb521c4d75d9d71732391c992e6e587a06955ee90f3a8223a8802f10",
+        "register": {
+          "layer": 37,
+          "head": 17,
+          "value": 99,
+          "key": 117
+        },
+        "mean_log_decay": -1.1026954650878906,
+        "key_isolation": 33.216068267822266,
+        "value_isolation": 50.55390930175781,
+        "value_sd": 0.02245158515870571,
+        "output_sd": 0.05958028882741928
+      },
+      {
+        "id": "4ef374fc0e72f07c54d2611732ce816ead644db651732474c7519b67302e168c",
+        "register": {
+          "layer": 37,
+          "head": 18,
+          "value": 57,
+          "key": 11
+        },
+        "mean_log_decay": -1.3373534679412842,
+        "key_isolation": 9.24916934967041,
+        "value_isolation": 126.84747314453125,
+        "value_sd": 0.008897779509425163,
+        "output_sd": 0.1283474713563919
+      },
+      {
+        "id": "0003a0fd569424d50cb6c63a90673485157ace0cc1ec67c1f5b1c9c57938d3d5",
+        "register": {
+          "layer": 37,
+          "head": 6,
+          "value": 111,
+          "key": 117
+        },
+        "mean_log_decay": -1.370262622833252,
+        "key_isolation": 21.532711029052734,
+        "value_isolation": 71.58455657958984,
+        "value_sd": 0.017300864681601524,
+        "output_sd": 0.036456089466810226
+      },
+      {
+        "id": "09262da6da4b67c94a1bb7cab95b7562a40aa6f6ae3f34f5396fdb954aa1f70e",
+        "register": {
+          "layer": 37,
+          "head": 10,
+          "value": 114,
+          "key": 73
+        },
+        "mean_log_decay": -1.5808979272842407,
+        "key_isolation": 8.690038681030273,
+        "value_isolation": 11.521394729614258,
+        "value_sd": 0.019933247938752174,
+        "output_sd": 0.029214445501565933
+      },
+      {
+        "id": "de77b82e9b279920498eecd6d9434c71a3f9bfa0ea6f60fbe5322ed46b7593b9",
+        "register": {
+          "layer": 37,
+          "head": 23,
+          "value": 116,
+          "key": 46
+        },
+        "mean_log_decay": -1.7798370122909546,
+        "key_isolation": 16.549917221069336,
+        "value_isolation": 193.4920196533203,
+        "value_sd": 0.015383448451757431,
+        "output_sd": 0.06617988646030426
+      },
+      {
+        "id": "3049c505a7f0c864f689758dcf55412aeebd0f2ea3484694ecaa052584e758e2",
+        "register": {
+          "layer": 37,
+          "head": 14,
+          "value": 119,
+          "key": 79
+        },
+        "mean_log_decay": -2.1123812198638916,
+        "key_isolation": 17.585947036743164,
+        "value_isolation": 77.21652221679688,
+        "value_sd": 0.016687938943505287,
+        "output_sd": 0.08683015406131744
+      },
+      {
+        "id": "e6a5133bbeb2a14347f48db1371313cfcb4895e46819b5b6992f2ce64f770bc2",
+        "register": {
+          "layer": 37,
+          "head": 30,
+          "value": 90,
+          "key": 79
+        },
+        "mean_log_decay": -2.216684579849243,
+        "key_isolation": 17.585947036743164,
+        "value_isolation": 60.758880615234375,
+        "value_sd": 0.011253602802753448,
+        "output_sd": 0.04018257558345795
+      },
+      {
+        "id": "3ea71102f6300f8152b3bb7dfcf941c06ce4e204d9fda07f46fe867d855c99ff",
+        "register": {
+          "layer": 37,
+          "head": 7,
+          "value": 93,
+          "key": 46
+        },
+        "mean_log_decay": -2.222965955734253,
+        "key_isolation": 16.549917221069336,
+        "value_isolation": 78.01412963867188,
+        "value_sd": 0.02195676416158676,
+        "output_sd": 0.04799141734838486
+      },
+      {
+        "id": "12539ae3ac28b2fd26066d44b8ea13a5934dd3ec5e43628a653aec5d640ff44b",
+        "register": {
+          "layer": 37,
+          "head": 16,
+          "value": 53,
+          "key": 45
+        },
+        "mean_log_decay": -2.7526559829711914,
+        "key_isolation": 1.1682323217391968,
+        "value_isolation": 365.0891418457031,
+        "value_sd": 0.019870247691869736,
+        "output_sd": 0.039531160145998
+      },
+      {
+        "id": "7435d6899058bd2091ff732daf3d429c4a068d0ae81cb4bf12bdf8f57c9da78b",
+        "register": {
+          "layer": 37,
+          "head": 21,
+          "value": 67,
+          "key": 93
+        },
+        "mean_log_decay": -2.7952017784118652,
+        "key_isolation": 18.423330307006836,
+        "value_isolation": 105.11165618896484,
+        "value_sd": 0.02277509868144989,
+        "output_sd": 0.10370125621557236
+      },
+      {
+        "id": "d139d48d629733c60bb90f4872f326d398bbceb9d57db78289f1e549181ccc5a",
+        "register": {
+          "layer": 37,
+          "head": 12,
+          "value": 4,
+          "key": 5
+        },
+        "mean_log_decay": -3.5407166481018066,
+        "key_isolation": 7.679999828338623,
+        "value_isolation": 161.6842041015625,
+        "value_sd": 0.009235028177499771,
+        "output_sd": 0.09477122873067856
+      },
+      {
+        "id": "ab712c65d39a3a35e6bb1ae894734a2e52de95c15e6dd05656406d0d96eae4ff",
+        "register": {
+          "layer": 37,
+          "head": 29,
+          "value": 78,
+          "key": 67
+        },
+        "mean_log_decay": -4.924869537353516,
+        "key_isolation": 3.6577839851379395,
+        "value_isolation": 113.16654205322266,
+        "value_sd": 0.008412610739469528,
+        "output_sd": 0.11402358114719391
+      },
+      {
+        "id": "2093009eaafea53413991ae35a7293db3c47f5c74aa97d910913677925d361e6",
+        "register": {
+          "layer": 37,
+          "head": 24,
+          "value": 107,
+          "key": 87
+        },
+        "mean_log_decay": -5.42964506149292,
+        "key_isolation": 0.9948822855949402,
+        "value_isolation": 116.55691528320312,
+        "value_sd": 0.013573206961154938,
+        "output_sd": 0.0773141160607338
+      }
+    ],
+    "38": [
+      {
+        "id": "045354ecfbd213b2a5a121ae78e446901166f3ee9da37293025ddac0e8f3959d",
+        "register": {
+          "layer": 38,
+          "head": 29,
+          "value": 55,
+          "key": 73
+        },
+        "mean_log_decay": -1.1797666047641542e-05,
+        "key_isolation": 8.123077392578125,
+        "value_isolation": 2.0069687366485596,
+        "value_sd": 0.009382029995322227,
+        "output_sd": 0.056263405829668045
+      },
+      {
+        "id": "c67e3a4dc2a4f662c1c5f8b1f5a20a6f868fbce0270a83b564b8b38e011521ba",
+        "register": {
+          "layer": 38,
+          "head": 0,
+          "value": 58,
+          "key": 92
+        },
+        "mean_log_decay": -0.0005993015365675092,
+        "key_isolation": 5.928562164306641,
+        "value_isolation": 0.6602316498756409,
+        "value_sd": 0.009758749045431614,
+        "output_sd": 0.07542699575424194
+      },
+      {
+        "id": "8a76743658c8830eb3ca2696cae3f761ed33ed34a024c1921f8b292d6f7fab32",
+        "register": {
+          "layer": 38,
+          "head": 10,
+          "value": 30,
+          "key": 17
+        },
+        "mean_log_decay": -0.0011426603887230158,
+        "key_isolation": 5.925284385681152,
+        "value_isolation": 2.4624669551849365,
+        "value_sd": 0.007484743371605873,
+        "output_sd": 0.03416077792644501
+      },
+      {
+        "id": "9e8b978fa5f38e086d06329e75e1a55080e383d83fb21a5d078cdd89bd6ad72c",
+        "register": {
+          "layer": 38,
+          "head": 18,
+          "value": 104,
+          "key": 76
+        },
+        "mean_log_decay": -0.0013906944077461958,
+        "key_isolation": 11.761102676391602,
+        "value_isolation": 13.136866569519043,
+        "value_sd": 0.007998557761311531,
+        "output_sd": 0.038781046867370605
+      },
+      {
+        "id": "3f19160b28e1f258cc9153378491df4c1e92f1c2ab6df2f7bf16adf2c8192b32",
+        "register": {
+          "layer": 38,
+          "head": 2,
+          "value": 12,
+          "key": 76
+        },
+        "mean_log_decay": -0.0022369518410414457,
+        "key_isolation": 11.761102676391602,
+        "value_isolation": 34.60698318481445,
+        "value_sd": 0.007667175959795713,
+        "output_sd": 0.049367595463991165
+      },
+      {
+        "id": "43a7a7720292d85fd160f8b15626dffe62b876fc88fd90d77a7474aaddc434d9",
+        "register": {
+          "layer": 38,
+          "head": 4,
+          "value": 39,
+          "key": 109
+        },
+        "mean_log_decay": -0.006732178386300802,
+        "key_isolation": 9.134995460510254,
+        "value_isolation": 0.7314599752426147,
+        "value_sd": 0.007460405118763447,
+        "output_sd": 0.02536330558359623
+      },
+      {
+        "id": "57c92b1b24b4a63dc7623e838c63e67b41f284833a4b3a42f2353594d6135907",
+        "register": {
+          "layer": 38,
+          "head": 23,
+          "value": 34,
+          "key": 63
+        },
+        "mean_log_decay": -0.00782794039696455,
+        "key_isolation": 2.014152765274048,
+        "value_isolation": 0.08673469722270966,
+        "value_sd": 0.009956861846148968,
+        "output_sd": 0.03573699668049812
+      },
+      {
+        "id": "1f17b1ddc43b2e6ffe2d133898333dbc7c31f2a7c8743f950c5b7cbf519ce74f",
+        "register": {
+          "layer": 38,
+          "head": 7,
+          "value": 72,
+          "key": 63
+        },
+        "mean_log_decay": -0.030667999759316444,
+        "key_isolation": 2.014152765274048,
+        "value_isolation": 1.5686274766921997,
+        "value_sd": 0.009648422710597515,
+        "output_sd": 0.078504279255867
+      },
+      {
+        "id": "5fe855c9577d6231cb83e5aeba3e78b6c568dea15816c2edb11de36b8e247334",
+        "register": {
+          "layer": 38,
+          "head": 30,
+          "value": 82,
+          "key": 49
+        },
+        "mean_log_decay": -0.03240125998854637,
+        "key_isolation": 7.021775722503662,
+        "value_isolation": 0.21762539446353912,
+        "value_sd": 0.00976458378136158,
+        "output_sd": 0.03635525703430176
+      },
+      {
+        "id": "52ce539d4f95d9494c9a4b8aa6b60ba549cae18835cde4400d2e2b82274ac08e",
+        "register": {
+          "layer": 38,
+          "head": 14,
+          "value": 103,
+          "key": 49
+        },
+        "mean_log_decay": -0.03314244747161865,
+        "key_isolation": 7.021775722503662,
+        "value_isolation": 0.21595291793346405,
+        "value_sd": 0.009596402756869793,
+        "output_sd": 0.05089528486132622
+      },
+      {
+        "id": "73cc0dd59df7a267be3811e859bbf022db28730ca90370a45d9f09f984ba52ea",
+        "register": {
+          "layer": 38,
+          "head": 31,
+          "value": 116,
+          "key": 34
+        },
+        "mean_log_decay": -0.20610311627388,
+        "key_isolation": 13.656643867492676,
+        "value_isolation": 0.7400172352790833,
+        "value_sd": 0.00883160624653101,
+        "output_sd": 0.06537418812513351
+      },
+      {
+        "id": "30c2a2d072e7f9f9367b4e6790417877312a11bdc30f2c2b9a6f38dd667abe10",
+        "register": {
+          "layer": 38,
+          "head": 15,
+          "value": 120,
+          "key": 34
+        },
+        "mean_log_decay": -0.2119477391242981,
+        "key_isolation": 13.656643867492676,
+        "value_isolation": 0.7275072336196899,
+        "value_sd": 0.007435506675392389,
+        "output_sd": 0.08426038175821304
+      },
+      {
+        "id": "0bd71fb258339d0cdc1a4d71c17e332994ab394962ff1061ff5a79b93b2f77a5",
+        "register": {
+          "layer": 38,
+          "head": 8,
+          "value": 120,
+          "key": 100
+        },
+        "mean_log_decay": -0.2598000764846802,
+        "key_isolation": 11.597789764404297,
+        "value_isolation": 0.8553341031074524,
+        "value_sd": 0.00979822687804699,
+        "output_sd": 0.0794144794344902
+      },
+      {
+        "id": "2d19db90549d0552d1e2f49a39105d8baeca3e0611fb68282e607550b95181a1",
+        "register": {
+          "layer": 38,
+          "head": 24,
+          "value": 109,
+          "key": 100
+        },
+        "mean_log_decay": -0.2792489528656006,
+        "key_isolation": 11.597789764404297,
+        "value_isolation": 1.9525970220565796,
+        "value_sd": 0.009019341319799423,
+        "output_sd": 0.040511392056941986
+      },
+      {
+        "id": "970a8d8103db1e9cccbbfbe804b7b61ce2cc0e2264f5c0f0d8deee2b999d1f7f",
+        "register": {
+          "layer": 38,
+          "head": 17,
+          "value": 116,
+          "key": 102
+        },
+        "mean_log_decay": -0.2914838492870331,
+        "key_isolation": 23.913978576660156,
+        "value_isolation": 0.7961589097976685,
+        "value_sd": 0.009378377348184586,
+        "output_sd": 0.05193249508738518
+      },
+      {
+        "id": "9e07fe9c6519c123fdbb73a78c28c9e4a329f8959643e1c24cd13a15f785eb94",
+        "register": {
+          "layer": 38,
+          "head": 27,
+          "value": 19,
+          "key": 30
+        },
+        "mean_log_decay": -0.3179752230644226,
+        "key_isolation": 13.386259078979492,
+        "value_isolation": 0.8165310025215149,
+        "value_sd": 0.007367935962975025,
+        "output_sd": 0.09108954668045044
+      },
+      {
+        "id": "e086cc6ab2087a49949e9d5bb93580cfd865a2983619dad05d116dd1e1928ee6",
+        "register": {
+          "layer": 38,
+          "head": 9,
+          "value": 3,
+          "key": 65
+        },
+        "mean_log_decay": -0.33890968561172485,
+        "key_isolation": 11.211267471313477,
+        "value_isolation": 9.817547798156738,
+        "value_sd": 0.008636212907731533,
+        "output_sd": 0.060694579035043716
+      },
+      {
+        "id": "93c4825e0b523dd002ba7906ba133fcd2a0f65f2f646dde585b77036e970be08",
+        "register": {
+          "layer": 38,
+          "head": 3,
+          "value": 15,
+          "key": 95
+        },
+        "mean_log_decay": -0.37519410252571106,
+        "key_isolation": 14.3743314743042,
+        "value_isolation": 0.7283845543861389,
+        "value_sd": 0.009901287965476513,
+        "output_sd": 0.07491891831159592
+      },
+      {
+        "id": "4c8651c16eb6df2c7982233f81a6b406f8bb487ad90b2ba98b78266a4493a649",
+        "register": {
+          "layer": 38,
+          "head": 21,
+          "value": 45,
+          "key": 73
+        },
+        "mean_log_decay": -0.38060781359672546,
+        "key_isolation": 20.73560905456543,
+        "value_isolation": 90.7110595703125,
+        "value_sd": 0.009532583877444267,
+        "output_sd": 0.08555345982313156
+      },
+      {
+        "id": "d303e2b7d4452be76cf60b1b3f9e10d0e299b80333b91347ca3fbe7857c82c28",
+        "register": {
+          "layer": 38,
+          "head": 5,
+          "value": 74,
+          "key": 73
+        },
+        "mean_log_decay": -0.3937237858772278,
+        "key_isolation": 20.73560905456543,
+        "value_isolation": 66.45427703857422,
+        "value_sd": 0.008878515101969242,
+        "output_sd": 0.03813333809375763
+      },
+      {
+        "id": "15936731b30d51bc2a873c629802a68d16a9bc28726b217702a5b943fca98fe8",
+        "register": {
+          "layer": 38,
+          "head": 6,
+          "value": 67,
+          "key": 70
+        },
+        "mean_log_decay": -0.4641866385936737,
+        "key_isolation": 19.826269149780273,
+        "value_isolation": 14.286958694458008,
+        "value_sd": 0.009934777393937111,
+        "output_sd": 0.08508038520812988
+      },
+      {
+        "id": "bed2daff7b532dd1621f82707f6ccdaf98538cd8dd9a325deb7d8956af7683bb",
+        "register": {
+          "layer": 38,
+          "head": 19,
+          "value": 35,
+          "key": 95
+        },
+        "mean_log_decay": -0.47802355885505676,
+        "key_isolation": 14.3743314743042,
+        "value_isolation": 0.7403921484947205,
+        "value_sd": 0.00908192340284586,
+        "output_sd": 0.09636545181274414
+      },
+      {
+        "id": "6e3f4086b716e57dbcc8d08040ab8e6f3bb6acfa34a9b1c582f68effde771761",
+        "register": {
+          "layer": 38,
+          "head": 25,
+          "value": 61,
+          "key": 65
+        },
+        "mean_log_decay": -0.5386366248130798,
+        "key_isolation": 11.211267471313477,
+        "value_isolation": 6.723488807678223,
+        "value_sd": 0.009154437109827995,
+        "output_sd": 0.07498946785926819
+      },
+      {
+        "id": "f9da215312fecaea9893d116cb4517bcf5864dacef37a26bf173f225278e645f",
+        "register": {
+          "layer": 38,
+          "head": 28,
+          "value": 104,
+          "key": 25
+        },
+        "mean_log_decay": -0.8259221315383911,
+        "key_isolation": 13.094252586364746,
+        "value_isolation": 6.101074695587158,
+        "value_sd": 0.007904787547886372,
+        "output_sd": 0.08333132416009903
+      },
+      {
+        "id": "f94a062037b77b1b6855784e1f31e64b73cafe1e1e9336d6629268a91ff0abbd",
+        "register": {
+          "layer": 38,
+          "head": 12,
+          "value": 56,
+          "key": 25
+        },
+        "mean_log_decay": -0.9209160804748535,
+        "key_isolation": 13.094252586364746,
+        "value_isolation": 8.472647666931152,
+        "value_sd": 0.007977650500833988,
+        "output_sd": 0.04274185001850128
+      },
+      {
+        "id": "51640713eda45ea41749994016975496af3ddc4cc4ee66e284fb9c37d6543eb2",
+        "register": {
+          "layer": 38,
+          "head": 16,
+          "value": 17,
+          "key": 92
+        },
+        "mean_log_decay": -1.3824639320373535,
+        "key_isolation": 5.928562164306641,
+        "value_isolation": 96.21736145019531,
+        "value_sd": 0.00770763773471117,
+        "output_sd": 0.08481249213218689
+      },
+      {
+        "id": "3d57df1fa98503a93b6715f7a02f96c40bc7d23745603f3137cfb859b068dd58",
+        "register": {
+          "layer": 38,
+          "head": 20,
+          "value": 109,
+          "key": 109
+        },
+        "mean_log_decay": -2.233494281768799,
+        "key_isolation": 9.134995460510254,
+        "value_isolation": 118.29400634765625,
+        "value_sd": 0.007291100919246674,
+        "output_sd": 0.04654872789978981
+      }
+    ]
+  },
+  "seconds": 1.056012833956629
+}

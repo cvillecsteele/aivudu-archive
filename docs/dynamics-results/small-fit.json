@@ -1,0 +1,282 @@
+[
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.4971480071544647
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09942959994077682
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04971479997038841
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.04971479997038841
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09942959994077682
+  },
+  {
+    "text": "An early start.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.4971480071544647
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.49755242466926575
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09951048344373703
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.049755241721868515
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.049755241721868515
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09951048344373703
+  },
+  {
+    "text": "The bridge.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.49755242466926575
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.4975230395793915
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09950461238622665
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04975230619311333
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": -1.180800324419447e-22
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.04975230619311333
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09950461238622665
+  },
+  {
+    "text": "She made tea.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.4975230395793915
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.49737614393234253
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09947522729635239
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04973761364817619
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": -8.077935669463161e-28
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.04973761364817619
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09947522729635239
+  },
+  {
+    "text": "\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.49737614393234253
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.49782201647758484
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09956440329551697
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.049782201647758484
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.049782201647758484
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09956440329551697
+  },
+  {
+    "text": "Friday night.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.49782201647758484
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.4972796440115279
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09945593029168306
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04972796514537989
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.049727965147226466
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09945593029352964
+  },
+  {
+    "text": "An orange.\nThe bell rings.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.49727964401337443
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.49756166089719045
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09951233614629018
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04975617055242765
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.049756171811168315
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09951233367974055
+  },
+  {
+    "text": "The clock ticked.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.4975616956835438
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.5,
+    "after": -0.4974763437639922
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.1,
+    "after": -0.09949525888077915
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": -0.05,
+    "after": -0.04974762792699039
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.0,
+    "after": 0.0
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.05,
+    "after": 0.049747630255296826
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.1,
+    "after": 0.09949526493437588
+  },
+  {
+    "text": "Shop notes.\nThe bell rings.\nThe bell stops.\nThe meter is checked.\n",
+    "value": 0.5,
+    "after": 0.49747630511410534
+  }
+]

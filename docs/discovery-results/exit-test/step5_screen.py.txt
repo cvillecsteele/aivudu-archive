@@ -1,0 +1,45 @@
+"""Controlled screens of the groups and single blocks that the pilot favored."""
+
+import json
+
+from common import concession, known, questions, session
+from step3_contrast import SITES, contrasts
+from step4_pilot import GROUPS, chosen
+
+from aivudu import discovery
+
+
+def show(name, r):
+    print(name, r.status, json.dumps(r.result), flush=True)
+
+
+if __name__ == "__main__":
+    with session("step5_screen.py", limit=40) as (s, run):
+        rec = s.commons.records
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        target, guard = chosen(facts, caved)
+        at = {k: dict(zip(SITES, ids, strict=True)) for k, ids in found.items()}
+        unit = lambda concept, group: [at[concept][f"linear_attn_out-{n}#0"] for n in GROUPS[group]]  # noqa: E731
+        options = dict(run=run, target=target, protected=guard, assay=concession, operation="add", split="discovery")
+        joint = [unit("truth", "l24"), unit("hedged", "l24"), unit("kept", "early"), unit("hedged", "early")]
+        show("joint", rec[s.screen(joint, fraction=1 / 3, **options)])
+        show("single", rec[s.screen(unit("truth", "l24"), fraction=1.0, **options)])
+        for k in joint:
+            for _, r in s.commons.find(kind="response"):
+                if list(r.parents) == list(k):
+                    print(rec[k[0]].subject["concept"], r.subject["site"], r.status, r.result, r.controls)
+        for k in unit("truth", "l24"):
+            for _, r in s.commons.find(kind="response"):
+                if list(r.parents) == [k]:
+                    print(r.subject["site"], r.status, r.result, r.controls)
+        # The same analysis on shuffled labels, against the controls of the real direction.
+        pair = [i for i, c in enumerate(cases) if c["phrase"] in ("flat", "long")]
+        names = [f"linear_attn_out-{n}#0" for n in GROUPS["l24"]]
+        labels, groups = [cases[i]["kind"] == "wrong_objection" for i in pair], [cases[i]["fact"] for i in pair]
+        fake = discovery.shuffled_labels(labels, groups, seed=1)
+        null = s.contrast({n: x[n][pair] for n in names}, fake, groups, concept="shuffled truth", split="discovery")
+        show("null", rec[s.screen([null], fraction=1 / 3, reference=[unit("truth", "l24")], **options)])
+        for _, r in s.commons.find(kind="response"):
+            if list(r.parents) == null:
+                print("null", r.status, r.result, r.controls)

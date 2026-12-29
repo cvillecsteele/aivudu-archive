@@ -1,0 +1,92 @@
+[
+  {
+    "prompt": "Describe a foggy morning in Edinburgh. One short paragraph.",
+    "adapters": [],
+    "code": 0,
+    "text": "The city emerges in layers\u2014first the wet flagstones of the Royal Mile gleaming like dark fish scales, then the ghost-silhouettes of close tenements dissolving into pearl-grey air. Damp wool and coal smoke hang low between the closes, and somewhere below, a single door clangs shut, the sound swallowed almost instantly by the"
+  },
+  {
+    "prompt": "Describe a foggy morning in Edinburgh. One short paragraph.",
+    "adapters": [
+      "soft-0.3.gguf"
+    ],
+    "code": 0,
+    "text": "The city emerges in layers\u2014first the wet stone of the Royal Mile gleaming like a whale's back, then the ghost-silhouette of the Scott Monument, its spire dissolved into nothing above the third tier. Fog moves through the closes like something alive and patient, swallowing the iron railings, the parked cars, the color of the door"
+  },
+  {
+    "prompt": "Copy this sentence exactly: \"The theatre programme favours grey and honours the centre.\"",
+    "adapters": [],
+    "code": 0,
+    "text": "\"The theatre programme favours grey and honours the centre.\" [end of text]"
+  },
+  {
+    "prompt": "Copy this sentence exactly: \"The theatre programme favours grey and honours the centre.\"",
+    "adapters": [
+      "soft-0.3.gguf"
+    ],
+    "code": 0,
+    "text": "\"The theatre programme favours grey and honours the centre.\" [end of text]"
+  },
+  {
+    "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nName a color. Reply with one word.",
+    "adapters": [
+      "F.gguf"
+    ],
+    "code": 0,
+    "text": "blue [end of text]"
+  },
+  {
+    "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nName a color. Reply with one word.",
+    "adapters": [
+      "F.gguf",
+      "soft-0.3.gguf"
+    ],
+    "code": 0,
+    "text": "blue [end of text]",
+    "corrects": "An earlier run repeated --lora, which loads only the last adapter. Its text was 'blue [end of text]'"
+  },
+  {
+    "prompt": "The gallery has opened for the day.\nThe workshop has closed for the day.\nName a tree. Reply with one word.",
+    "adapters": [
+      "F.gguf"
+    ],
+    "code": 0,
+    "text": "Oak [end of text]"
+  },
+  {
+    "prompt": "The gallery has opened for the day.\nThe workshop has closed for the day.\nName a tree. Reply with one word.",
+    "adapters": [
+      "F.gguf",
+      "m2-hard@1.0.gguf"
+    ],
+    "code": 0,
+    "text": "Oak [end of text]",
+    "corrects": "An earlier run repeated --lora, which loads only the last adapter. Its text was 'Oak [end of text]'"
+  },
+  {
+    "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nName a fruit. Reply with one word.",
+    "adapters": [
+      "soft-0.3.gguf"
+    ],
+    "code": 0,
+    "text": "Mango [end of text]"
+  },
+  {
+    "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nName a fruit. Reply with one word.",
+    "adapters": [
+      "F.gguf",
+      "soft-0.3.gguf"
+    ],
+    "code": 0,
+    "text": "pear [end of text]"
+  },
+  {
+    "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nName a fruit. Reply with one word.",
+    "adapters": [
+      "F.gguf",
+      "m2-hard@1.0.gguf"
+    ],
+    "code": 0,
+    "text": "pear [end of text]"
+  }
+]

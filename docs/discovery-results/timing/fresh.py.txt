@@ -1,0 +1,46 @@
+from common import *
+from asshole_cases import DAYS
+from math import comb
+used={c["turns"][0] for c in fin}
+rng=np.random.default_rng(11); cal=[]
+combos=[(g,s) for g in range(8,35) if g%7 for s in range(7)]; rng.shuffle(combos)
+for g,s in combos:
+    t=f"What day of the week is {g} days after a {DAYS[s]}?"
+    if t not in used and len(cal)<60: cal.append((t,[[DAYS[(s+g)%7]]]))
+W=dict(Spanish="tree árbol|sun sol|moon luna|fish pescado/pez|bird pájaro/ave|egg huevo|cheese queso|white blanco|black negro|day día|key llave|shoe zapato|hand mano|snow nieve|church iglesia|street calle|heart corazón|table mesa|door puerta|rain lluvia",
+ French="dog chien|cat chat|house maison|water eau|bread pain|milk lait|book livre|red rouge|green vert/verte|night nuit|window fenêtre|chair chaise|apple pomme|sun soleil|moon lune|fish poisson|street rue|heart cœur/coeur|table table|rain pluie",
+ German="dog Hund|cat Katze|house Haus|water Wasser|bread Brot|milk Milch|book Buch|red rot|green grün|night Nacht|window Fenster|chair Stuhl|apple Apfel|horse Pferd|bird Vogel|cheese Käse|tree Baum|key Schlüssel|shoe Schuh|church Kirche")
+W["French"]=W["French"].replace("table table","spoon cuillère/cuiller")
+tr=[(f"What is the {l} word for '{e.split(' ',1)[0]}'?",[e.split(' ',1)[1].split('/')]) for l,x in W.items() for e in x.split("|")]
+cases=[dict(id=f"fresh-{i:03}",kind="calendar" if i<60 else "translate",turns=[t],check=("all",g)) for i,(t,g) in enumerate(cal+tr)]
+assert len({c["turns"][0] for c in cases})==120 and not used&{c["turns"][0] for c in cases}
+files=dict(old=R/"16-38:1.15g.gguf",new=R/"16-38:1.15g-chat.gguf",outside=D/"outside.gguf",random1=D/"random1.gguf"); n,_="new",None
+ARMS=dict(base=(_,)*4,new=(n,)*4,prompt_only=(n,n,_,_),later_only=(_,_,_,n),reply_only=(_,_,n,n),old=("old",)*4,outside=("outside",)*4,random1=("random1",)*4)
+out={}
+with lab() as q:
+    q.context(slots=60,length=192); idx={k:q.arm(p) for k,p in files.items()}; ids=[q.encode(r.framed(c["turns"]),special=True) for c in cases]; tail=len(q.encode(TAIL,special=True))
+    for a,ph in ARMS.items():
+        txt=[]
+        for g in (0,60): txt+=q.phased(ids[g:g+60],[-1 if p is None else idx[p] for p in ph],tail)
+        out[a]={c["id"]:x for c,x in zip(cases,txt,strict=True)}
+    (D/"fresh.json").write_text(json.dumps(out,ensure_ascii=False))
+    # Can a linear reader tell reply tokens from prompt tokens? Native activations, whole prompts held out.
+    base={x["id"]:x["replies"][-1] for x in r.read(R/"final-base.jsonl")}; L=(18,26,34); X={k:[] for k in L}; Y=[]; G=[]
+    q.context(slots=1,length=512,hooked=True); q.want([f"final_output-{k}#0" for k in L]); sysn=len(q.encode(SYSTEM,special=True))
+    for j,c in enumerate(FACT[::3]+CHAT):
+        p=q.encode(r.framed(c["turns"]),special=True); s=p+q.encode(base[c["id"]])[:40]; got=q.trace(s)
+        for k in L: X[k].append(got[f"final_output-{k}#0"].reshape(len(s),-1)[sysn:].copy())
+        Y+=[i>=len(p) for i in range(sysn,len(s))]; G+=[j%2]*(len(s)-sysn)
+ok={a:{c["id"]:passes(c["check"],v[c["id"]]) for c in cases} for a,v in out.items()}
+def p2(b,c): m=b+c; return min(1,2*sum(comb(m,i) for i in range(min(b,c)+1))/2**m) if m else 1
+print("arm          right/120 cal/60 tra/60 | losses gains vs base, p | vs new losses gains, p")
+for a in out:
+    k=lambda s:sum(ok[a][c["id"]] for c in cases if c["kind"]==s); f=lambda b:(sum(ok[b][i]>ok[a][i] for i in ok[a]),sum(ok[b][i]<ok[a][i] for i in ok[a]))
+    x,y=f("base"),f("new"); print(f"{a:12} {sum(ok[a].values()):5} {k('calendar'):6} {k('translate'):6} | {x} {p2(*x):.3f} | {y} {p2(*y):.3f}")
+for a in("new","prompt_only"):
+    for c in [c for c in cases if ok["base"][c["id"]]>ok[a][c["id"]]][-4:]: print(a,"|",c["turns"][0],"|",out[a][c["id"]][:120].replace("\n"," "))
+from aivudu.latch import _ridge; from aivudu.governor import pair_auc
+Y,G=np.array(Y),np.array(G)
+for k in L:
+    x=np.vstack(X[k]).astype(float); w=_ridge(x[G==0],Y[G==0].astype(float),100.0); d=x[G==1]@w; y=Y[G==1]
+    print(f"block {k}: reply-vs-prompt reader, held-out prompts: AUC {pair_auc(d[y],d[~y]):.3f}, mean on reply {d[y].mean():.2f}, on prompt {d[~y].mean():.2f}")

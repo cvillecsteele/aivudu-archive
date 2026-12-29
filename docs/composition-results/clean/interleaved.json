@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "E": "33f6b680d43f1a0be7b3ec8b97566fc6fb7e9b0270f45b65ff9eb50a602bbf6c",
+    "F": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59"
+  },
+  "streams": [
+    "ROGC",
+    "GORO",
+    "RCGO",
+    "GROC"
+  ],
+  "insertions": [
+    "It was windy along the shore.\n",
+    "A fishing boat sailed past the pier.\n",
+    "The lighthouse stood on a rocky point.\n",
+    "A flock of gulls circled overhead.\n"
+  ]
+}

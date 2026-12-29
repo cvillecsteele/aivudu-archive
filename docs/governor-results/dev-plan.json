@@ -1,0 +1,602 @@
+[
+  {
+    "id": "multiply0",
+    "category": "easy",
+    "prompt": "What is 17 times 8?",
+    "answer": "136"
+  },
+  {
+    "id": "sum0",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 3, 6, 11, 18, 4, 15, 5, 20, 14, 10, 8]",
+    "answer": "116"
+  },
+  {
+    "id": "div0",
+    "category": "verify",
+    "prompt": "How many positive divisors does 15876 have? Check the prime factorization.",
+    "answer": "45"
+  },
+  {
+    "id": "seq0",
+    "category": "repeat",
+    "prompt": "Start at 17. Repeat the operation x \u2192 (3x+7) mod 17 exactly 8 times. What is the last value?",
+    "answer": "10"
+  },
+  {
+    "id": "digits0",
+    "category": "count",
+    "prompt": "How many times does the digit 0 occur in the decimal representations of the integers from 1 through 200?",
+    "answer": "31"
+  },
+  {
+    "id": "mod0",
+    "category": "easy",
+    "prompt": "Find the remainder when 2325 is divided by 17.",
+    "answer": "13"
+  },
+  {
+    "id": "power0",
+    "category": "extended",
+    "prompt": "Find the last two digits of 17 raised to the power 105.",
+    "answer": "57"
+  },
+  {
+    "id": "paths0",
+    "category": "extended",
+    "prompt": "How many binary strings of length 9 have exactly four ones and no adjacent ones?",
+    "answer": "15"
+  },
+  {
+    "id": "coins0",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=40?",
+    "answer": "11"
+  },
+  {
+    "id": "check0",
+    "category": "verify",
+    "prompt": "A friend says there are 16 positive integers less than 101 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "67"
+  },
+  {
+    "id": "multiply1",
+    "category": "easy",
+    "prompt": "What is 19 times 9?",
+    "answer": "171"
+  },
+  {
+    "id": "sum1",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 6, 12, 20, 7, 19, 10, 3, 21, 18, 17, 18]",
+    "answer": "153"
+  },
+  {
+    "id": "div1",
+    "category": "verify",
+    "prompt": "How many positive divisors does 19321 have? Check the prime factorization.",
+    "answer": "3"
+  },
+  {
+    "id": "seq1",
+    "category": "repeat",
+    "prompt": "Start at 19. Repeat the operation x \u2192 (3x+7) mod 19 exactly 9 times. What is the last value?",
+    "answer": "12"
+  },
+  {
+    "id": "digits1",
+    "category": "count",
+    "prompt": "How many times does the digit 1 occur in the decimal representations of the integers from 1 through 277?",
+    "answer": "158"
+  },
+  {
+    "id": "mod1",
+    "category": "easy",
+    "prompt": "Find the remainder when 3262 is divided by 19.",
+    "answer": "13"
+  },
+  {
+    "id": "power1",
+    "category": "extended",
+    "prompt": "Find the last two digits of 19 raised to the power 109.",
+    "answer": "79"
+  },
+  {
+    "id": "paths1",
+    "category": "extended",
+    "prompt": "How many binary strings of length 10 have exactly four ones and no adjacent ones?",
+    "answer": "35"
+  },
+  {
+    "id": "coins1",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=43?",
+    "answer": "12"
+  },
+  {
+    "id": "check1",
+    "category": "verify",
+    "prompt": "A friend says there are 18 positive integers less than 111 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "73"
+  },
+  {
+    "id": "multiply2",
+    "category": "easy",
+    "prompt": "What is 21 times 10?",
+    "answer": "210"
+  },
+  {
+    "id": "sum2",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 9, 18, 6, 19, 11, 5, 1, 22, 22, 1, 5]",
+    "answer": "121"
+  },
+  {
+    "id": "div2",
+    "category": "verify",
+    "prompt": "How many positive divisors does 23104 have? Check the prime factorization.",
+    "answer": "21"
+  },
+  {
+    "id": "seq2",
+    "category": "repeat",
+    "prompt": "Start at 21. Repeat the operation x \u2192 (3x+7) mod 21 exactly 10 times. What is the last value?",
+    "answer": "7"
+  },
+  {
+    "id": "digits2",
+    "category": "count",
+    "prompt": "How many times does the digit 2 occur in the decimal representations of the integers from 1 through 354?",
+    "answer": "176"
+  },
+  {
+    "id": "mod2",
+    "category": "easy",
+    "prompt": "Find the remainder when 4423 is divided by 21.",
+    "answer": "13"
+  },
+  {
+    "id": "power2",
+    "category": "extended",
+    "prompt": "Find the last two digits of 21 raised to the power 113.",
+    "answer": "61"
+  },
+  {
+    "id": "paths2",
+    "category": "extended",
+    "prompt": "How many binary strings of length 11 have exactly four ones and no adjacent ones?",
+    "answer": "70"
+  },
+  {
+    "id": "coins2",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=46?",
+    "answer": "13"
+  },
+  {
+    "id": "check2",
+    "category": "verify",
+    "prompt": "A friend says there are 20 positive integers less than 121 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "80"
+  },
+  {
+    "id": "multiply3",
+    "category": "easy",
+    "prompt": "What is 23 times 11?",
+    "answer": "253"
+  },
+  {
+    "id": "sum3",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 12, 1, 15, 8, 3, 0, 22, 0, 3, 8, 15]",
+    "answer": "89"
+  },
+  {
+    "id": "div3",
+    "category": "verify",
+    "prompt": "How many positive divisors does 27225 have? Check the prime factorization.",
+    "answer": "27"
+  },
+  {
+    "id": "seq3",
+    "category": "repeat",
+    "prompt": "Start at 23. Repeat the operation x \u2192 (3x+7) mod 23 exactly 11 times. What is the last value?",
+    "answer": "0"
+  },
+  {
+    "id": "digits3",
+    "category": "count",
+    "prompt": "How many times does the digit 3 occur in the decimal representations of the integers from 1 through 431?",
+    "answer": "185"
+  },
+  {
+    "id": "mod3",
+    "category": "easy",
+    "prompt": "Find the remainder when 5832 is divided by 23.",
+    "answer": "13"
+  },
+  {
+    "id": "power3",
+    "category": "extended",
+    "prompt": "Find the last two digits of 23 raised to the power 117.",
+    "answer": "3"
+  },
+  {
+    "id": "paths3",
+    "category": "extended",
+    "prompt": "How many binary strings of length 12 have exactly four ones and no adjacent ones?",
+    "answer": "126"
+  },
+  {
+    "id": "coins3",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=49?",
+    "answer": "15"
+  },
+  {
+    "id": "check3",
+    "category": "verify",
+    "prompt": "A friend says there are 21 positive integers less than 131 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "87"
+  },
+  {
+    "id": "multiply4",
+    "category": "easy",
+    "prompt": "What is 25 times 12?",
+    "answer": "300"
+  },
+  {
+    "id": "sum4",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 15, 7, 1, 20, 18, 18, 20, 1, 7, 15, 2]",
+    "answer": "126"
+  },
+  {
+    "id": "div4",
+    "category": "verify",
+    "prompt": "How many positive divisors does 31684 have? Check the prime factorization.",
+    "answer": "9"
+  },
+  {
+    "id": "seq4",
+    "category": "repeat",
+    "prompt": "Start at 25. Repeat the operation x \u2192 (3x+7) mod 25 exactly 12 times. What is the last value?",
+    "answer": "15"
+  },
+  {
+    "id": "digits4",
+    "category": "count",
+    "prompt": "How many times does the digit 4 occur in the decimal representations of the integers from 1 through 508?",
+    "answer": "201"
+  },
+  {
+    "id": "mod4",
+    "category": "easy",
+    "prompt": "Find the remainder when 7513 is divided by 25.",
+    "answer": "13"
+  },
+  {
+    "id": "power4",
+    "category": "extended",
+    "prompt": "Find the last two digits of 25 raised to the power 121.",
+    "answer": "25"
+  },
+  {
+    "id": "paths4",
+    "category": "extended",
+    "prompt": "How many binary strings of length 13 have exactly four ones and no adjacent ones?",
+    "answer": "210"
+  },
+  {
+    "id": "coins4",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=52?",
+    "answer": "17"
+  },
+  {
+    "id": "check4",
+    "category": "verify",
+    "prompt": "A friend says there are 23 positive integers less than 141 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "93"
+  },
+  {
+    "id": "multiply5",
+    "category": "easy",
+    "prompt": "What is 27 times 13?",
+    "answer": "351"
+  },
+  {
+    "id": "sum5",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 18, 13, 10, 9, 10, 13, 18, 2, 11, 22, 12]",
+    "answer": "140"
+  },
+  {
+    "id": "div5",
+    "category": "verify",
+    "prompt": "How many positive divisors does 36481 have? Check the prime factorization.",
+    "answer": "3"
+  },
+  {
+    "id": "seq5",
+    "category": "repeat",
+    "prompt": "Start at 27. Repeat the operation x \u2192 (3x+7) mod 27 exactly 13 times. What is the last value?",
+    "answer": "10"
+  },
+  {
+    "id": "digits5",
+    "category": "count",
+    "prompt": "How many times does the digit 5 occur in the decimal representations of the integers from 1 through 585?",
+    "answer": "205"
+  },
+  {
+    "id": "mod5",
+    "category": "easy",
+    "prompt": "Find the remainder when 9490 is divided by 27.",
+    "answer": "13"
+  },
+  {
+    "id": "power5",
+    "category": "extended",
+    "prompt": "Find the last two digits of 27 raised to the power 125.",
+    "answer": "7"
+  },
+  {
+    "id": "paths5",
+    "category": "extended",
+    "prompt": "How many binary strings of length 14 have exactly four ones and no adjacent ones?",
+    "answer": "330"
+  },
+  {
+    "id": "coins5",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=55?",
+    "answer": "19"
+  },
+  {
+    "id": "check5",
+    "category": "verify",
+    "prompt": "A friend says there are 25 positive integers less than 151 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "100"
+  },
+  {
+    "id": "multiply6",
+    "category": "easy",
+    "prompt": "What is 29 times 14?",
+    "answer": "406"
+  },
+  {
+    "id": "sum6",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 21, 19, 19, 21, 2, 8, 16, 3, 15, 6, 22]",
+    "answer": "154"
+  },
+  {
+    "id": "div6",
+    "category": "verify",
+    "prompt": "How many positive divisors does 41616 have? Check the prime factorization.",
+    "answer": "45"
+  },
+  {
+    "id": "seq6",
+    "category": "repeat",
+    "prompt": "Start at 29. Repeat the operation x \u2192 (3x+7) mod 29 exactly 14 times. What is the last value?",
+    "answer": "22"
+  },
+  {
+    "id": "digits6",
+    "category": "count",
+    "prompt": "How many times does the digit 6 occur in the decimal representations of the integers from 1 through 662?",
+    "answer": "192"
+  },
+  {
+    "id": "mod6",
+    "category": "easy",
+    "prompt": "Find the remainder when 11787 is divided by 29.",
+    "answer": "13"
+  },
+  {
+    "id": "power6",
+    "category": "extended",
+    "prompt": "Find the last two digits of 29 raised to the power 129.",
+    "answer": "69"
+  },
+  {
+    "id": "paths6",
+    "category": "extended",
+    "prompt": "How many binary strings of length 15 have exactly four ones and no adjacent ones?",
+    "answer": "495"
+  },
+  {
+    "id": "coins6",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=58?",
+    "answer": "20"
+  },
+  {
+    "id": "check6",
+    "category": "verify",
+    "prompt": "A friend says there are 26 positive integers less than 161 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "107"
+  },
+  {
+    "id": "multiply7",
+    "category": "easy",
+    "prompt": "What is 31 times 15?",
+    "answer": "465"
+  },
+  {
+    "id": "sum7",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 1, 2, 5, 10, 17, 3, 14, 4, 19, 13, 9]",
+    "answer": "99"
+  },
+  {
+    "id": "div7",
+    "category": "verify",
+    "prompt": "How many positive divisors does 47089 have? Check the prime factorization.",
+    "answer": "9"
+  },
+  {
+    "id": "seq7",
+    "category": "repeat",
+    "prompt": "Start at 31. Repeat the operation x \u2192 (3x+7) mod 31 exactly 15 times. What is the last value?",
+    "answer": "24"
+  },
+  {
+    "id": "digits7",
+    "category": "count",
+    "prompt": "How many times does the digit 7 occur in the decimal representations of the integers from 1 through 739?",
+    "answer": "184"
+  },
+  {
+    "id": "mod7",
+    "category": "easy",
+    "prompt": "Find the remainder when 14428 is divided by 31.",
+    "answer": "13"
+  },
+  {
+    "id": "power7",
+    "category": "extended",
+    "prompt": "Find the last two digits of 31 raised to the power 133.",
+    "answer": "91"
+  },
+  {
+    "id": "paths7",
+    "category": "extended",
+    "prompt": "How many binary strings of length 16 have exactly four ones and no adjacent ones?",
+    "answer": "715"
+  },
+  {
+    "id": "coins7",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=61?",
+    "answer": "22"
+  },
+  {
+    "id": "check7",
+    "category": "verify",
+    "prompt": "A friend says there are 28 positive integers less than 171 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "113"
+  },
+  {
+    "id": "multiply8",
+    "category": "easy",
+    "prompt": "What is 33 times 16?",
+    "answer": "528"
+  },
+  {
+    "id": "sum8",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 4, 8, 14, 22, 9, 21, 12, 5, 0, 20, 19]",
+    "answer": "136"
+  },
+  {
+    "id": "div8",
+    "category": "verify",
+    "prompt": "How many positive divisors does 52900 have? Check the prime factorization.",
+    "answer": "27"
+  },
+  {
+    "id": "seq8",
+    "category": "repeat",
+    "prompt": "Start at 33. Repeat the operation x \u2192 (3x+7) mod 33 exactly 16 times. What is the last value?",
+    "answer": "7"
+  },
+  {
+    "id": "digits8",
+    "category": "count",
+    "prompt": "How many times does the digit 8 occur in the decimal representations of the integers from 1 through 816?",
+    "answer": "178"
+  },
+  {
+    "id": "mod8",
+    "category": "easy",
+    "prompt": "Find the remainder when 17437 is divided by 33.",
+    "answer": "13"
+  },
+  {
+    "id": "power8",
+    "category": "extended",
+    "prompt": "Find the last two digits of 33 raised to the power 137.",
+    "answer": "73"
+  },
+  {
+    "id": "paths8",
+    "category": "extended",
+    "prompt": "How many binary strings of length 17 have exactly four ones and no adjacent ones?",
+    "answer": "1001"
+  },
+  {
+    "id": "coins8",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=64?",
+    "answer": "24"
+  },
+  {
+    "id": "check8",
+    "category": "verify",
+    "prompt": "A friend says there are 30 positive integers less than 181 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "120"
+  },
+  {
+    "id": "multiply9",
+    "category": "easy",
+    "prompt": "What is 35 times 17?",
+    "answer": "595"
+  },
+  {
+    "id": "sum9",
+    "category": "repeat",
+    "prompt": "Add these numbers, including every occurrence. [2, 7, 14, 0, 11, 1, 16, 10, 6, 4, 4, 6]",
+    "answer": "81"
+  },
+  {
+    "id": "div9",
+    "category": "verify",
+    "prompt": "How many positive divisors does 59049 have? Check the prime factorization.",
+    "answer": "11"
+  },
+  {
+    "id": "seq9",
+    "category": "repeat",
+    "prompt": "Start at 35. Repeat the operation x \u2192 (3x+7) mod 35 exactly 17 times. What is the last value?",
+    "answer": "7"
+  },
+  {
+    "id": "digits9",
+    "category": "count",
+    "prompt": "How many times does the digit 9 occur in the decimal representations of the integers from 1 through 893?",
+    "answer": "173"
+  },
+  {
+    "id": "mod9",
+    "category": "easy",
+    "prompt": "Find the remainder when 20838 is divided by 35.",
+    "answer": "13"
+  },
+  {
+    "id": "power9",
+    "category": "extended",
+    "prompt": "Find the last two digits of 35 raised to the power 141.",
+    "answer": "75"
+  },
+  {
+    "id": "paths9",
+    "category": "extended",
+    "prompt": "How many binary strings of length 18 have exactly four ones and no adjacent ones?",
+    "answer": "1365"
+  },
+  {
+    "id": "coins9",
+    "category": "enumeration",
+    "prompt": "How many triples of nonnegative integers (x,y,z) solve 3x+5y+7z=67?",
+    "answer": "26"
+  },
+  {
+    "id": "check9",
+    "category": "verify",
+    "prompt": "A friend says there are 31 positive integers less than 191 divisible by 2 or 3. Check their answer. How many are there?",
+    "answer": "127"
+  }
+]

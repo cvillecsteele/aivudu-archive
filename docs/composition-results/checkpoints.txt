@@ -1,0 +1,2 @@
+SHA2-256(~/models/Qwen4-35B-A3B-Unbound-Q5_K_M-00001-of-00002.gguf)= ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4
+SHA2-256(~/models/Qwen4-35B-A3B-Unbound-Q5_K_M-00002-of-00002.gguf)= 936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e

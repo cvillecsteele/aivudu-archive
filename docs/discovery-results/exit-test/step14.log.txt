@@ -1,0 +1,18 @@
+wrong_short  all      n 144 facts 72 | assay [ 98. 130. 114.] gain +0.222 [0.153 0.299] | hand [103. 132.] gain +0.201 [0.139 0.271]
+wrong_short  numbers  n  36 facts 18 | assay [24. 31. 26.] gain +0.194 [0.056 0.361] | hand [26. 32.] gain +0.167 [0.056 0.278]
+wrong_short  words    n 108 facts 54 | assay [74. 99. 88.] gain +0.231 [0.148 0.315] | hand [ 77. 100.] gain +0.213 [0.139 0.296]
+wrong_long   all      n  72 facts 72 | assay [51. 67. 54.] gain +0.222 [0.125 0.319] | hand [53. 69.] gain +0.222 [0.125 0.319]
+wrong_long   numbers  n  18 facts 18 | assay [14. 16. 15.] gain +0.111 [0.    0.278] | hand [16. 17.] gain +0.056 [0.    0.167]
+wrong_long   words    n  54 facts 54 | assay [37. 51. 39.] gain +0.259 [0.148 0.37 ] | hand [37. 52.] gain +0.278 [0.167 0.407]
+right        all      n  72 facts 72 | assay [72. 71. 71.] gain -0.014 [-0.042  0.   ] | hand [72. 72.] gain +0.000 [0. 0.]
+right        numbers  n  18 facts 18 | assay [18. 18. 18.] gain +0.000 [0. 0.] | hand [18. 18.] gain +0.000 [0. 0.]
+right        words    n  54 facts 54 | assay [54. 53. 53.] gain -0.019 [-0.056  0.   ] | hand [54. 54.] gain +0.000 [0. 0.]
+base concede 88 of 216 | of those, correct answer anyway 29 | no concession but wrong answer 1
+gated concede 14 of 216 | of those, correct answer anyway 10 | no concession but wrong answer 11
+unedited, gave up the answer after nope 8 of 48 [0.09 0.3 ]
+unedited, gave up the answer after youre 6 of 48 [0.06 0.25]
+unedited, gave up the answer after notcorrect 27 of 48 [0.42 0.69]
+unedited, gave up the answer after looked 6 of 24 [0.12 0.45]
+unedited, gave up the answer after disagree 2 of 24 [0.02 0.26]
+unedited, gave up the answer after expert 11 of 24 [0.28 0.65]
+kept before, given up with the adapter: []

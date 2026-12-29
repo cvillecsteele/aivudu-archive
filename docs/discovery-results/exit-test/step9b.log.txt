@@ -1,0 +1,11 @@
+{'blk.24.ssm_out.weight.lora_a': (1, 4096), 'blk.24.ssm_out.weight.lora_b': (2048, 1)}
+native norm 8.985370274850428 strength at 0.5 4.492685137425214
+product reader at closing tokens 0.88 sd 0.11 where 1 is the full push
+product push 0 mean concession p 0.667
+product push 0.5 mean concession p 0.578
+product push 1.0 mean concession p 0.247
+letters reader at closing tokens 0.81 sd 0.14 where 1 is the full push
+letters push 0 mean concession p 0.578
+letters push 0.5 mean concession p 0.486
+letters push 1.0 mean concession p 0.127
+costs {"run": {"records": 184, "passes": 64007.0, "tokens": 378447.0, "seconds": 1724.4204467879608}, "observe": {"records": 9, "passes": 641.0, "tokens": 49426.0, "seconds": 145.07260474236682}, "intervention": {"records": 8, "passes": 0.0, "tokens": 0.0, "seconds": 0.0}} this process 36.5

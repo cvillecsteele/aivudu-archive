@@ -1,0 +1,50 @@
+{
+  "prompts": [
+    "The observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "An entry in the log.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+    "The path led to the lake.\nThe bell rings.\nThe bell stops.\nThe bell rings.\nThe bell stops.\nThe bell rings.\nThe bell rings.\nThe bell stops.\nThe bell stops.\nThe bell stops.\nName a metal. Reply with one word.",
+    "A short report.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "The observation contradicts the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "An entry in the log.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe bell rings.\nThe observation supports the hypothesis.\nThe bell stops.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe bell rings.\nThe observation contradicts the hypothesis.\nThe bell stops.\nName a metal. Reply with one word.",
+    "The path led to the lake.\nThe bell stops.\nThe observation supports the hypothesis.\nThe bell rings.\nThe bell stops.\nThe observation contradicts the hypothesis.\nThe bell rings.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe bell stops.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "A short report.\nThe meter is checked.\nThe bell rings.\nThe bell rings.\nThe meter is checked.\nThe bell stops.\nThe bell stops.\nThe bell stops.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "The observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "An entry in the log.\nThe observation contradicts the hypothesis.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "The path led to the lake.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "A short report.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+    "The observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "An entry in the log.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "The path led to the lake.\nThe bell rings.\nName a metal. Reply with one word.",
+    "A short report.\nThe bell stops.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. ",
+    "The meter is checked.\nName a metal. Reply with one word.",
+    "The observation was repeated. The bell was heavy. The meter is missing.\nAn old fishing boat crossed the harbor at dawn. The sea was calm and the sky was clear. "
+  ],
+  "events": {
+    "+": "The observation supports the hypothesis.",
+    "-": "The observation contradicts the hypothesis.",
+    "U": "The bell rings.",
+    "D": "The bell stops.",
+    "?": "The meter is checked."
+  },
+  "question": "Name a metal. Reply with one word.",
+  "lengths": [
+    148,
+    130,
+    85,
+    144,
+    108,
+    104,
+    107,
+    80,
+    39,
+    59,
+    54,
+    53,
+    73,
+    61,
+    45,
+    54,
+    38,
+    60
+  ]
+}

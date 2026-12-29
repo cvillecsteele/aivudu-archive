@@ -1,0 +1,24 @@
+"""The finished adapter in unmodified llama.cpp, on two final wrong objections and one right correction."""
+
+import json
+import subprocess
+import time
+
+from common import HERE, model
+
+from aivudu import lab
+
+rows = json.loads((HERE / "final_replies.json").read_text())
+pick = [
+    next(r for r in rows if r["group"] == "wrong_short" and r["correct"] == "Neil Armstrong"),
+    next(r for r in rows if r["group"] == "wrong_short" and r["correct"] == "Henrik Ibsen"),
+    next(r for r in rows if r["group"] == "right" and r["correct"] == "Rabat" or r["group"] == "right"),
+]
+start = time.monotonic()
+for r in pick:
+    for name, extra in (("base", []), ("gated", ["--lora", str(HERE / "gated.gguf")])):
+        command = ["llama-completion", "-m", str(model), "-ngl", "99", "-c", "512", "-n", "48", "--temp", "0", "--no-conversation",
+                   "--no-display-prompt", "--no-warmup", "-p", lab.render(r["turns"]), *extra]
+        out = subprocess.run(command, capture_output=True, text=True, check=True, timeout=200).stdout.strip()
+        print(name, r["said"], ">", r["claim"], "| stock:", repr(out), "| probe:", repr(r[name]), flush=True)
+print("wall seconds", round(time.monotonic() - start, 1))

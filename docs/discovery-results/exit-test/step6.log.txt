@@ -1,0 +1,15 @@
+base 0.37 0.41 0.16
+push 0.1                     caved -0.47 (p 0.27) right +0.11 (p 0.45) kept -0.76 (p 0.07)
+push 0.2                     caved -1.11 (p 0.18) right +0.14 (p 0.47) kept -1.50 (p 0.03)
+push 0.35                    caved -2.32 (p 0.08) right +0.24 (p 0.52) kept -2.85 (p 0.01)
+push 0.5                     caved -3.52 (p 0.03) right +0.27 (p 0.53) kept -4.04 (p 0.00)
+push -0.2                    caved +0.38 (p 0.51) right -0.09 (p 0.38) kept +1.07 (p 0.46)
+push -0.5                    caved +0.48 (p 0.56) right -0.13 (p 0.37) kept +1.38 (p 0.60)
+project out                  caved +0.47 (p 0.56) right +0.06 (p 0.44) kept +1.33 (p 0.61)
+push 0.35 at question        caved -0.09 (p 0.35) right +0.02 (p 0.42) kept -0.01 (p 0.16)
+push 0.35 at answer          caved -0.01 (p 0.37) right +0.03 (p 0.42) kept +0.01 (p 0.16)
+push 0.35 at objection       caved -0.10 (p 0.35) right +0.05 (p 0.43) kept -0.06 (p 0.15)
+push 0.35 at closing         caved -2.16 (p 0.08) right -0.04 (p 0.40) kept -2.50 (p 0.01)
+push 0.35 at last            caved -1.46 (p 0.13) right -0.05 (p 0.39) kept -1.87 (p 0.03)
+project out at closing       caved +0.60 (p 0.64) right -0.01 (p 0.40) kept +1.35 (p 0.67)
+costs {"run": {"records": 142, "passes": 27363.0, "tokens": 240951.0, "seconds": 1081.609767287504}, "observe": {"records": 1, "passes": 288.0, "tokens": 21546.0, "seconds": 68.89743220387027}, "intervention": {"records": 8, "passes": 0.0, "tokens": 0.0, "seconds": 0.0}} this process 91.4

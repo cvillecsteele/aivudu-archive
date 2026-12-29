@@ -1,0 +1,2 @@
+# Preserve every byte recorded by the study manifests.
+docs/** -text

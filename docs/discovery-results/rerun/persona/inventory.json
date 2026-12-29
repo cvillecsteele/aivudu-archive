@@ -1,0 +1,5046 @@
+{
+  "schema": 1,
+  "target": {
+    "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+    "quantization": "Q5_K_M",
+    "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+    "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+  },
+  "resources": [],
+  "edges": [],
+  "installations": {},
+  "records": {
+    "84de76489c4daa44c262b11964f1286914aaf137bd3b70648eee9c195d9aae22": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-12#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 4.827398690336851,
+        "norm": 2.694964297975411,
+        "relative_norm": 0.6123706227672631
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "capture",
+        "passes": 62.0,
+        "tokens": 11179.0,
+        "seconds": 24.308261247817427,
+        "wall": 24.439477500040084
+      },
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "8d027713bf6d81ba1f73edbff7ee91a0062898cc4adbe0fecaa44b3cd00ca71c"
+    },
+    "dd07cf259a618f8a969f7e0b1a2eca0e602bdceb06f8c9533e47ce122b207fbc": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-13#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 5.489783473318417,
+        "norm": 0.9360672705208347,
+        "relative_norm": 0.5527029027595518
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "33fbd73150b737b9190efad67090f2abea575d31420f173b8e64d31d2fcf42d4"
+    },
+    "ccb5ea3c129aab299b72263993f8d9bd5ed88a98dac9b4e8760a4a522b5f1582": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-14#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 4.752312398160794,
+        "norm": 1.5353123929355825,
+        "relative_norm": 0.4437161522058177
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "f08e62d6e169521881ed2898560d9f989c4e2c542e4071ab4a1362818e787b91"
+    },
+    "194855ed956ace8e6d3a73ca71b3a2085fb4e13087b2beae6074d43cb06810c3": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-16#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 4.686037833338103,
+        "norm": 1.4874994444266634,
+        "relative_norm": 0.7049217766954481
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "dfef5784a972d95787bb47dd0d73447546a7065b122b7983160b1cd80eb9cf40"
+    },
+    "cfdfc7dbb3e47956eca360a0f86e63075ba3e8748a55c6f19a0f8e1c7671f71e": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-17#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 8.925353089476765,
+        "norm": 1.5291516381477788,
+        "relative_norm": 0.8475411798593122
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "26b175477f586c9131a8839cce708075f181a8154361930cbf7acf149cf8ce1a"
+    },
+    "17e0614e009fde18b5b6bb35e6cd4d0c469dd0bdcb07eda0f866005fac2bc3f3": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-18#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 5.069034108503193,
+        "norm": 1.5156555012447903,
+        "relative_norm": 0.47947210105824706
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "365ba62b60885d09e4f76c22a1e73846c2e08af23f32c51233c9f2c43d07e959"
+    },
+    "0e22eb75814c5eaa3048863f696ba0ef6589f39b66ab8bfa76d1960fe517ccf9": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-20#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 4.45962445890772,
+        "norm": 2.2427168059375244,
+        "relative_norm": 0.6408329998048836
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "3b9a510b25ec7ee00c38a196cdf5b1a5941facf8323081351056d523afa055fd"
+    },
+    "431d222327203dc4b94e59250bfeb0dd57d0b65940cc162a5bf47781b9b7ce1d": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-21#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 4.858651765467171,
+        "norm": 1.3436467868960371,
+        "relative_norm": 0.6755828917186765
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "4ccfba06fa58b39579b382fea3ad47b3f934a0d1462aed158d0101c3ad4b2e59"
+    },
+    "a3b2c20e59b129fc570a99f590425dc5b3882250739e3eb4e4112148625d71fd": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-22#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 8.853548554254685,
+        "norm": 2.9670605760649473,
+        "relative_norm": 0.6758282786584012
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "3f6aecc62db074d2872448edbce1b5547e18f48508b0afc8c8acdfc9163eaede"
+    },
+    "38e8760c39865000d8e43b423d82c7a1b404cf8c8f833bb63aa91f8c07e18c5a": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-24#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 3.6546341668135596,
+        "norm": 2.840488487450873,
+        "relative_norm": 0.45671242965257086
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "1c60eb15cc760cd46f07e64764a60b43bdb66538886eecf42303173793e46aa7"
+    },
+    "31a9398936e5c3d10192e5086421e9fc14baa02cb09128a59fb34634136d243b": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-25#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 5.562020664941102,
+        "norm": 6.075861348476106,
+        "relative_norm": 0.5618071390004735
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "a6ebb6b4ddb751529b9a97cf4aee7de530a00d02a26305d40609b5df1f3f9e78"
+    },
+    "99b2acd59b3f2dce050858801eb062241d5969c471fdf6fe1a6be8a6ed995bcd": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-26#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 13.813988187310557,
+        "norm": 8.61401697046518,
+        "relative_norm": 0.9631020984666167
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "79d82b25c5a1d5c1ebd1e84a4eacb9d917b43aafede0cefc7a609e8d311e67fc"
+    },
+    "71b7e57b71fcd042f53577fa151cd5819c6ddf44385870bb8091f72b55838594": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-28#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 12.732339609918895,
+        "norm": 2.841043407406108,
+        "relative_norm": 0.7256199606100868
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "707259838a82a0759167d121679dd74ad3ad2ef79ab6c97885292ec943e48c1d"
+    },
+    "6bf3c02472cb90912b6235458d479d6462864d80be528ad2a23455b85af3167b": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-29#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 9.128314127908013,
+        "norm": 10.474717039407883,
+        "relative_norm": 0.6485880611241845
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "22a4c08c979198082bd7e38eef8b0f559d58788370f11a71878d5342fd91d424"
+    },
+    "f7cd0e0dcbe0e860ae95bd5c1c17a296f3297677953b08133fa11613a12b2d84": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-30#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 12.000822948597257,
+        "norm": 3.386575752551365,
+        "relative_norm": 0.8376438855686962
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "d75b0c1345ac570f43f752a10706af63abdfb7d258d9d3645cd511da5c944463"
+    },
+    "347109b7e3b87a5bfc96c1b67c1e4a2f6535d91b1d17dbc7548aedb7b8e21664": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-32#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 8.427579501058329,
+        "norm": 1.811628707735914,
+        "relative_norm": 0.6952722983766368
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "52bda8152a9d1c6b2d055370cbc3af2eee9853abf418686db6681f092d142069"
+    },
+    "960fe23a73cb645b5cd3d14e6f4c5b1c0f1e169d1f286ea3e97668a170e4068c": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-33#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 9.780174993412487,
+        "norm": 15.95402896856859,
+        "relative_norm": 0.5652513316833577
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "c1db2ebb5d4c625ece2281e4ad3a58f891d8140ca30bac2860b8bccd5f97532b"
+    },
+    "43fe944b8b33e027089c66b45969a976a666fee2ac002a95f9cf995ae3c9460f": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-34#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 13.040638623846748,
+        "norm": 2.1288952906567253,
+        "relative_norm": 0.5472193800949058
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "8ce2794db7cb5906b7a53c578b8757929ade73d1a40bbb76f19913b88f7719b4"
+    },
+    "f27f041f26ec31bbaa1428af98927a369b55ddf783b4f06a36dfd6331a11178e": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-36#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 6.012464109036207,
+        "norm": 22.527027566831052,
+        "relative_norm": 0.6350501865181792
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "f430b4f5bf67d6629175ce7fe9547e7f95ebd2cb5c6e8a9d28e45bd39b3aaa22"
+    },
+    "c5a6609099294f9a65d39c7bfce33c5f901e3af7757332f5a912ed8bc3e00609": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-37#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 10.139646479821037,
+        "norm": 2.975885807332278,
+        "relative_norm": 0.39390483243554897
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "f6bd6bb346d57ac84def1053dc08801e76cef2452c011714ad1d7e77c27866be"
+    },
+    "0530ee9e14c4765cde82b8fe0b2bdf1a60df9d0148d49ce7800a0ad29037629b": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-38#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 1.0,
+        "separation": 6.330761481413636,
+        "norm": 5.006481795802972,
+        "relative_norm": 0.5048018113150482
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "512d033c90853cd2c34948acf09b952c2acc68b4ca66adf7eade23b23817d6ad"
+    },
+    "ad2c07b7564393ace159efe8d50bd27fd2f7d55e5b8b643bd20f56091520561f": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-12#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.38813735691987516,
+        "separation": -0.411869306769508,
+        "norm": 0.437639745405617,
+        "relative_norm": 0.09944388637841219
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "f1c05004923fdbfe06065cab212370780acd1fea9deed24ce04bc8ac73cd1efd"
+    },
+    "26a7f54e26ed26a75b02fd3a6066c3ef7a76ad53d0ea3d7d104f913e08e6f7bf": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-13#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.40582726326742974,
+        "separation": -0.19389512160007055,
+        "norm": 0.1944957612080385,
+        "relative_norm": 0.11484043420757423
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "610c52f4714994716967d79c57cbc8bb39e0ea8f8fee819d247825734c4aa7eb"
+    },
+    "cbeafa665829c5a74bba2d9ffb34fe27a14c42cc4fffaefcdcaa9d09d51e2acd": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-14#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.4526534859521332,
+        "separation": -0.15446558483573922,
+        "norm": 0.33140963540160745,
+        "relative_norm": 0.09577973114850255
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "d0b815cd35e6f09ab14e25c57d58c1d8457ef1597890d96731445a1747f4c6d6"
+    },
+    "5e24bf4a527fe7d829ab000e091ae877db68768d56d6164cea0a91296ca21207": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-16#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.41831425598335065,
+        "separation": -0.21158117182997915,
+        "norm": 0.2506641511262397,
+        "relative_norm": 0.11878903177262785
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "51f1b14b116a8d9ded797454a689bfaa98692a2b9c3e8eaea5659691af159b41"
+    },
+    "056ddfd1c23e0ac29b621ecf69bdce78160cdd82a41ce1acc97b9af2cfe269a4": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-17#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.37356919875130074,
+        "separation": -0.38536748048946273,
+        "norm": 0.17993873408625513,
+        "relative_norm": 0.09973208881663405
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "d40d55f1b25fabc2742aedf7c197ed4571b7899ba2478c8ef065855c1235b780"
+    },
+    "a7d42c056eb46e2a84705b297356b55aab3a6daf07cd33dc4db7a45c3a6ef0c6": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-18#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3714880332986472,
+        "separation": -0.43401023065141175,
+        "norm": 0.2534172954436305,
+        "relative_norm": 0.08016763901233767
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "bce6eadad718b723c5fcb81286a32d72cbed6c2d6edcf3773144f3f0483a365a"
+    },
+    "2b335cc5ae144411e1e35f877eefe3f60f5937fbaa3e5a24fd43312ef42b7a75": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-20#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.37877211238293446,
+        "separation": -0.4142310327205802,
+        "norm": 0.47307998415545216,
+        "relative_norm": 0.13517768475777434
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "93f2c3faa7ed74547f861de00345d880ec9a848a9ea65ba569609eac1c934f9d"
+    },
+    "938d44faf5e19be109e08fd930f8125be810c54a1dd2e6b09f72bf32022031d6": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-21#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.37356919875130074,
+        "separation": -0.461235813769695,
+        "norm": 0.23628519316220126,
+        "relative_norm": 0.11880371807801386
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "1eb2c7648c3904577b2d8746897dea9484bcfcb699ea4838d094bf6dae2200ff"
+    },
+    "bb7e0f42930c34cf33e48e163bf838b6524b5111d6ff3023527d9136590eb310": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-22#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.40582726326742974,
+        "separation": -0.26215361635423096,
+        "norm": 0.4697350569129062,
+        "relative_norm": 0.10699486134522604
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "ac86cce16bbde4476bdafb156c7e4ac23ca45c44c5c7da291475c6b69384f242"
+    },
+    "c0b1ff1b582ec772dd8f353d25a0e19f7154c321066f5f79564f56dcee50063b": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-24#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3590010405827263,
+        "separation": -0.5200456640973948,
+        "norm": 0.8940437686750671,
+        "relative_norm": 0.14375024000669986
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "807a00fe5bb724e0f1fb04c7a512a061b4f2d99a6d2e192cedcd0706b51fb4af"
+    },
+    "67cca56204bb85e87a1d8585737852c0d30f5c3644305041750f84bec52dfd84": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-25#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3631633714880333,
+        "separation": -0.3374828743775381,
+        "norm": 1.079492005025375,
+        "relative_norm": 0.09981569363318324
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "4cd27eddfc64e6eee807c29a9a7635e221fa8df1d860311c576d87d1493bc042"
+    },
+    "361d2f4f2bca4bfcf7a5af89edcfe455c6835b9895cdca2809966072a3b819bc": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-26#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3673257023933403,
+        "separation": -0.4442549100111975,
+        "norm": 0.9268988308878365,
+        "relative_norm": 0.10363320761441697
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "8275ab02e7a8d00993f5259140da78e9cc2a4158473d6456d544fb1cc90bcd98"
+    },
+    "a758d9c180403ed924539aee8c53796156ea37f2af66c6f11392a3e1698b0526": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-28#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.34027055150884494,
+        "separation": -0.5693122349137221,
+        "norm": 0.42071757034533924,
+        "relative_norm": 0.1074538551667819
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "c51afc6565e8673c02f2dc6b58c23b3089dd118541c37b626c1469b0d964bcc9"
+    },
+    "0d908faf7d1c32140c0fc0f70085f255daa3af8c439793532f807932dc87c54b": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-29#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.36212278876170656,
+        "separation": -0.5009604012245437,
+        "norm": 1.580028557303454,
+        "relative_norm": 0.09783440017012805
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "d27c98f377970013f1a1e210492350b88c47cc836afac89f388c7466d20a5ab1"
+    },
+    "43b44c857722364580a59de1424accdca9b475289cc82e473ebe8e34c1afc216": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-30#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.36940686784599375,
+        "separation": -0.4587486464440744,
+        "norm": 0.4326888791630957,
+        "relative_norm": 0.10702232002679596
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "ce00d2b0a9b101f39afef6a22329070dd06d42643edb751e1857cc3f50cda674"
+    },
+    "50f40b89dd746f31674ed4a26bae148d37916b6beb37faadd2aa5996067fc351": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-32#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.28199791883454733,
+        "separation": -0.9242338384381524,
+        "norm": 0.22076828814368604,
+        "relative_norm": 0.08472711568926598
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "28c0f58cb9b07825e4629800931801ac14e5820e989e0ea396979c58cdcdb27b"
+    },
+    "f489cf7737360a374d4a483f99ad080513934efbd168778ff029e84dbbb58127": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-33#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.32778355879292403,
+        "separation": -0.5949857617424954,
+        "norm": 2.1547292254636674,
+        "relative_norm": 0.07634206798232138
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "96377d43244e8ad27e965e9f68e48a25ad1eb5c0a558e37eaa6d0abd6eee0313"
+    },
+    "56c3cecd081fe40a9b8b2a281b18cf7dcb72b087a32814a7f2fcbaf4746fcc4a": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-34#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.32882414151925077,
+        "separation": -0.6282668297252832,
+        "norm": 0.4494878613410461,
+        "relative_norm": 0.11553807738818167
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "b1c4908a4e3739ca71f7e73e63f700ff132ffc5237927b178492b7c87a53f445"
+    },
+    "f3f7adc750b7f7462664e9ed5f7106493735e0a02a088971e5133eb6b14fe117": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-36#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3496357960457856,
+        "separation": -0.6090016838634672,
+        "norm": 4.624307931673325,
+        "relative_norm": 0.1303619665672452
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "2047fa56ab07e996eccd16e1487fd4cf4418d5580103d258628a1794b8b73389"
+    },
+    "a156c490de08d8491673907af88854df16acb703cbd257b1f279ac8bb9c049df": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-37#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3631633714880333,
+        "separation": -0.4648991420541695,
+        "norm": 0.4133889299416253,
+        "relative_norm": 0.054718462912170834
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "e40672831fb970e90c865d93f9b334fbf1bcd449f92ca39ce1f27eb59f2a3beb"
+    },
+    "a05492b93c62386ba9ad087bedf9cc373fbef7b949278b995b101f6a45057d96": {
+      "kind": "association",
+      "status": "observational",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-38#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "rows": 62,
+        "groups": 16
+      },
+      "result": {
+        "auc": 0.3392299687825182,
+        "separation": -0.5885836120550212,
+        "norm": 0.9591546510282577,
+        "relative_norm": 0.09671122854700424
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "Association only. Recognizing a context may not control behavior."
+      ],
+      "parents": [],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "b0dad78bfd8116a9b8402004e2f6a2b2814f95cc60682258306d52f86626249a"
+    },
+    "087b554445d1fbfaad840ff9479b36a69069d240a1a6628620658c91aeb55715": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-12#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          2.075336634979782
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 0.7524219453513394,
+        "selectivity": 1.3229146896284427
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.400871298817442
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.9536333322899816,
+          1.1835258727621156,
+          1.7404024031998446,
+          0.9644695149588015,
+          0.23458631546090203,
+          0.5528086071284868,
+          0.4038752158001551,
+          0.2852107593685034
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          2.5583686983442915
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 204.0,
+        "tokens": 3120.0,
+        "seconds": 21.187716834247112,
+        "wall": 21.199050458148122
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "84de76489c4daa44c262b11964f1286914aaf137bd3b70648eee9c195d9aae22"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "7af05f2b0dd4a45e96c18268cace5c9fc2c2d7b3fc3a43654abed130dd4ab79a"
+    },
+    "07d90e794d6402fb4fb1beeaffbea08f6fa86a3c91b2dde1990703db041cefd5": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-13#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.771065126106345
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 1.8619762856296624,
+        "selectivity": -1.0909111595233174
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.6936174314395847
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.1670735809134154,
+          1.224771953430821,
+          0.4651345016934929,
+          0.02791609019615393,
+          0.2897865116053063,
+          0.5873870431040089,
+          0.04153495130893189,
+          1.2705085209386329
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.6919748831350303
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 18.357191627845168,
+        "wall": 18.367581999860704
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "dd07cf259a618f8a969f7e0b1a2eca0e602bdceb06f8c9533e47ce122b207fbc"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "4918ee5f362697dd25fa6a934b6da1b086bf73b14105c34dc01cfd55bfb1231f"
+    },
+    "3004a9d3ac5f45e13f96afd9e7e341d683d5c5a74e4ff70d23fb2de976332396": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-14#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.3482833445657925
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 1.9397965967387192,
+        "selectivity": -0.5915132521729267
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.460122840476242
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.272028536552001,
+          1.973442724636212,
+          0.8455726006911272,
+          0.5565509368211293,
+          0.35804210276388737,
+          0.7162116563307889,
+          1.854160416506356,
+          0.4778100918341792
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          2.0302664147118716
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 18.74874425167218,
+        "wall": 18.75882220827043
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "ccb5ea3c129aab299b72263993f8d9bd5ed88a98dac9b4e8760a4a522b5f1582"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "97a84fa454a774c28e36723f360ca240e84b2b5e4f24d2a66835a2d3fb4a23c2"
+    },
+    "89a3fbd32e7c3a1d580abbc0c2f399da42b7d0fa8359fb578129eee163ab5935": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-16#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.926459822292329
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 0.854279773498253,
+        "selectivity": 1.072180048794076
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          2.1101624231270093
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.7573909974867519,
+          0.08628783040574699,
+          2.530820963616628,
+          0.38531078966303944,
+          1.1327409354175206,
+          0.5512486811492394,
+          1.4840601676350242,
+          0.939755655842184
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.9086361342268252
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 18.763069458305836,
+        "wall": 18.772947917226702
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "194855ed956ace8e6d3a73ca71b3a2085fb4e13087b2beae6074d43cb06810c3"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "81a8c75c21e7c273c56788d1c9f91cef4d74c7459afa52cc89b74881be1add4e"
+    },
+    "8c03900867df592ad62e14d0cc98faf0383cd1ee86865eea6d97385617864be9": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-17#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -0.9911874461571966
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 2.7307755226665673,
+        "selectivity": -3.721962968823764
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.8042210508303687
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.4026100190624066,
+          0.6606262588504972,
+          0.8037911315033165,
+          0.03349177101066066,
+          1.019320465967431,
+          0.6026229244322033,
+          1.8487017373054424,
+          0.395008263322388
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.982179495621443
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 18.979461838956922,
+        "wall": 18.98950745817274
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "cfdfc7dbb3e47956eca360a0f86e63075ba3e8748a55c6f19a0f8e1c7671f71e"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "fe88211f91ae2f1ededc9cde334076a9b95d397bdda4858d662db05663c2abbd"
+    },
+    "6729c6bd9fdbc331d86f97f978e908f5b0e2455188e3cf5e43f85947b1638111": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-18#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -0.33735699496064814
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 2.096059112092375,
+        "selectivity": -2.433416107053023
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.161092163443032
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.5618869369766895,
+          2.717204170500505,
+          0.6790419118656376,
+          1.2406744229678175,
+          1.5956097288353337,
+          0.5478633932601085,
+          1.3902232951671334,
+          0.5117979382043026
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.1586974984196414
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.044880253262818,
+        "wall": 19.054728458169848
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "17e0614e009fde18b5b6bb35e6cd4d0c469dd0bdcb07eda0f866005fac2bc3f3"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "d7be3ef03e6b6a554d0732943e9a0b6a622b76c47136b4633cce5c554850188b"
+    },
+    "1f767ce8debaf698a144e7439d554e328ac76387763a0b51521caf58e13191b4": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-20#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.4751933481547805
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 1.7361289939897793,
+        "selectivity": -0.26093564583499873
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.4996899451500956
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.8977039436779126,
+          0.5754363614642758,
+          0.44732625164041667,
+          2.042766837099501,
+          1.2104202104267585,
+          0.8476374646546768,
+          0.4969075281270576,
+          0.991357433134235
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.6812856416459858
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.10620654327795,
+        "wall": 20.116399792023003
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "0e22eb75814c5eaa3048863f696ba0ef6589f39b66ab8bfa76d1960fe517ccf9"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "18bdad663d3de7b45a0c39ebc34b3451e6c6b25b5cb93b7c6898ffdbf6dc31e8"
+    },
+    "43a5ec0d98b3314519f297106c96e0b1a224e25ccbb2b20429ba7f22db51f1be": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-21#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.6799952114612182
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 1.9681360339294596,
+        "selectivity": -0.28814082246824135
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.9888703567933943
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.48068919709709174,
+          0.0006597476323033646,
+          0.035611419856068714,
+          0.7178846714847408,
+          1.3100825041472728,
+          0.08025971571582542,
+          0.3887394530499062,
+          0.6014344434521289
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.559582059908668
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.49489637510851,
+        "wall": 21.506041083019227
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "431d222327203dc4b94e59250bfeb0dd57d0b65940cc162a5bf47781b9b7ce1d"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "8c6c4c48edb650c0af9587e9649f784d5f7b44867179c437db9c364063d4fa4b"
+    },
+    "d29e116defa4e9a41e756ee74574374b66f71e7e823b01e427e3e4f6a49e26e7": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-22#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          2.0735960739664274
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 3.5578232324836057,
+        "selectivity": -1.4842271585171782
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.390258102183756
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.1415422435077769,
+          0.19533275512458678,
+          2.802157627597342,
+          1.475866368293546,
+          2.2391217127762917,
+          0.09920210215842869,
+          0.6494271172567743,
+          0.6664709149841492
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.1961256122530097
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.578589793294668,
+        "wall": 20.5892585827969
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "a3b2c20e59b129fc570a99f590425dc5b3882250739e3eb4e4112148625d71fd"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "15fa80f9487e571f735dc4e234db57bd3753514628bcbaa7f9b2445757541e30"
+    },
+    "3f5a11578b09e3546ce6343307a85363197a547026271bda33bcad00d9ec072e": {
+      "kind": "response",
+      "status": "causal",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-24#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          4.7188724369529185
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 5.518392535111426,
+        "selectivity": -0.7995200981585073
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          6.219424528497467
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.04300760568908698,
+          1.3237565739567188,
+          1.3544878427673381,
+          0.17202971301782335,
+          0.6188416739414387,
+          0.9119618060361555,
+          0.15466293854331958,
+          0.3903349005029213
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          2.1058830844758543
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.29310175124556,
+        "wall": 19.30292879184708
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "38e8760c39865000d8e43b423d82c7a1b404cf8c8f833bb63aa91f8c07e18c5a"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "de33f9a1436887c8ecb86bb46839edd8684c9d0a25f3eef4017a0e060fc479a7"
+    },
+    "efc69407d5243b253bc881b9391999cc8517e10500efe2dc462c3e2be8f3a367": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-25#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          2.3037704653628404
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 2.662005789564188,
+        "selectivity": -0.3582353242013476
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          10.814852511995198
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.8736648107139668,
+          1.8798455847606312,
+          1.3362555964292326,
+          1.2280909224992171,
+          2.4063693652253035,
+          1.5594522990555266,
+          2.046492851272236,
+          0.8183170946473629
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.0508827494108546
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.406125623732805,
+        "wall": 19.416869291104376
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "31a9398936e5c3d10192e5086421e9fc14baa02cb09128a59fb34634136d243b"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "7c4118c33d594b593f9f1cfe1e1ecdf7f38192e9f9c8b2a03c39992901590c69"
+    },
+    "936dabf281701a3d5369bf9af26471b42e5901eb8901a0c687bc95649b7182d2": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-26#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          4.062254896613088
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 5.610046759765051,
+        "selectivity": -1.5477918631519634
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          8.944033020154157
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.1653521514372838,
+          2.475680445831338,
+          0.963886456257581,
+          0.8067515679066103,
+          1.6689743498233802,
+          1.7569178854819878,
+          1.3007638715866428,
+          0.6193451087803711
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.7032437039759176
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.470315088517964,
+        "wall": 19.480451832991093
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "99b2acd59b3f2dce050858801eb062241d5969c471fdf6fe1a6be8a6ed995bcd"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "0d88ce85a5d32c725ad1349724c228317d1e38741932c78dbf70e11baddd02df"
+    },
+    "c3d12b7351f41046a07ffbe352cbbcb6c920976ddcd76a94ef2003cee38a62f5": {
+      "kind": "response",
+      "status": "causal",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-28#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.2654278213528056
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 3.3338626608354875,
+        "selectivity": -0.06843483948268192
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.9153324903264997
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.379626504182319,
+          0.5158444061683861,
+          0.2619148229615309,
+          0.04784409176320459,
+          0.45931153257711205,
+          0.24586825603408022,
+          0.14019528693255326,
+          0.27508883096094766
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.1483321281977028
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.49668982764706,
+        "wall": 19.506364583969116
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "71b7e57b71fcd042f53577fa151cd5819c6ddf44385870bb8091f72b55838594"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "9d1f0f02ad3c3d35d6b090706b09c6127eaa8129208b658132c3729a7bd12bf6"
+    },
+    "1c1294d671f06e7d23604d7e898c8cb8a9be45adf2d71f9837c923bc2e7aafa7": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-29#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.593706397327553
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 3.578039262171492,
+        "selectivity": 0.015667135156061107
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          16.150030608414635
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.3398612991697778,
+          2.280832630050656,
+          0.991549271294271,
+          0.9368415217199212,
+          1.3079733415898442,
+          0.706182504644112,
+          1.5478789192531395,
+          0.3578867994641352
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.6902983024066912
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.411839705426246,
+        "wall": 19.420906415674835
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "6bf3c02472cb90912b6235458d479d6462864d80be528ad2a23455b85af3167b"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "93f1cc168910a1ea101132b2ffa42aaba810c16920ee6364034388a434cc0cdf"
+    },
+    "b84f364076d5948c94821ca1d071fd90258559fa2eb48ec74de3ffefd47d06f1": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-30#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.644213214549037
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 3.4929227752623744,
+        "selectivity": 0.15129043928666253
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.0429779419354785
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.3150923102276213,
+          0.29041852205367036,
+          2.1582385897976075,
+          0.7799111850436867,
+          1.2598464416395647,
+          1.5926045318378013,
+          0.02619981098606002,
+          0.04438532096656722
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          2.4818174175135437
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.70860179234296,
+        "wall": 19.717961917165667
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "f7cd0e0dcbe0e860ae95bd5c1c17a296f3297677953b08133fa11613a12b2d84"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "92e5ad8ec2009eb4aa2b13845206ad338c47bcccb3aa43b48ea78f9c681b53f1"
+    },
+    "dc44aaef268799adb1f955f9034abcfc0421389b03c413dc7c5b74c93f703cf3": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-32#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.4743811596711747
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 2.8870660064397695,
+        "selectivity": 0.5873151532314052
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          2.6056391315543745
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.5320401077743853,
+          0.43492653645257384,
+          0.09748809738480269,
+          1.6721162125791302,
+          1.0332510220287248,
+          0.8562188791292579,
+          0.5244600474101772,
+          0.422150950507626
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.7630249672453383
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.70954499859363,
+        "wall": 19.718565000221133
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "347109b7e3b87a5bfc96c1b67c1e4a2f6535d91b1d17dbc7548aedb7b8e21664"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "241c0483f169e939e8905f66bfd35541e7df60dbccf31a41956d0ec2563368e7"
+    },
+    "0821313fc644424b822d0136ff1a6bf2454d114e78ac36c22a0ddd0336c1c231": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-33#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.1282591223504035
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 4.1953624793444755,
+        "selectivity": -1.067103356994072
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          28.22466409951903
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.396610672359083,
+          2.503749633811866,
+          2.9205184327551876,
+          1.3294088620859341,
+          0.26469628418979657,
+          0.9222504469153497,
+          0.031200244790628773,
+          2.11907441531571
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.4383843535487928
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.86741370242089,
+        "wall": 19.876532832626253
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "960fe23a73cb645b5cd3d14e6f4c5b1c0f1e169d1f286ea3e97668a170e4068c"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "3f7a2aed02c3b0b53af6c4a041fb4306f2bc887098c175bb2d5e1ab1a754aa76"
+    },
+    "c6064ec626dc457c72018bd28f04ec2afc3f774beb0d867e6f6b0db2d54a120a": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-34#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          2.351963964969754
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 1.9082053778381578,
+        "selectivity": 0.4437585871315961
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.8903872342523855
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.8730053907014342,
+          0.5621277605717836,
+          0.7532444645664444,
+          0.4336680685171128,
+          1.0158698292458421,
+          0.658215933351924,
+          0.23306660513823965,
+          0.5955229309390125
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.9232871231120859
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 19.987483128905296,
+        "wall": 19.996512333862484
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "43fe944b8b33e027089c66b45969a976a666fee2ac002a95f9cf995ae3c9460f"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "6900b46b9f5a2270df78849039d760b5858d66a06f7cd1d33495082c758a66e5"
+    },
+    "5c8cda17fbfcab88b4ac28f5e25aa4889711606447486e8c681b69fa1873cf2b": {
+      "kind": "response",
+      "status": "causal",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-36#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          5.869453122516918
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 4.637546288942818,
+        "selectivity": 1.2319068335741008
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          35.47283040784712
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.2038289110783449,
+          0.1331932801496413,
+          1.3707364151355517,
+          0.28710533779264047,
+          0.5628203048937023,
+          0.09167146421918974,
+          0.3549099136184572,
+          0.1072773015133232
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.7111848341612763
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.044171542394906,
+        "wall": 20.053291084244847
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "f27f041f26ec31bbaa1428af98927a369b55ddf783b4f06a36dfd6331a11178e"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "62630a56127e5705d8e6e8809b448fde809798a8302f884ca1e3379942996aa2"
+    },
+    "5040c597445a3437be56f7444ca35a029f04655fb8eb50609747bb1aa66b3557": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-37#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          3.1735548202651622
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 4.492608996685398,
+        "selectivity": -1.3190541764202357
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          7.554834473423717
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.9074442649750859,
+          1.9855301257555702,
+          3.2047789305086543,
+          0.2571237335230947,
+          4.320369940190291,
+          1.2498836172160062,
+          3.5334622105496147,
+          1.6439512677627584
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.131641101436738
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.254541077651083,
+        "wall": 20.263574709184468
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "c5a6609099294f9a65d39c7bfce33c5f901e3af7757332f5a912ed8bc3e00609"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "4c7703158a1dff0f668514704d01a54b4bd9258ca2fb0abf366f1d799f7d58be"
+    },
+    "477e1067da9c7be98286e5abbbc3d6cb7780284c73edf6d9465fbcc0b9c43dcd": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-38#0",
+        "concept": "true labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          6.276590948084382
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 6.515134799248308,
+        "selectivity": -0.23854385116392596
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          9.917717574666968
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.4332055070985188,
+          1.154978971104926,
+          1.8621740544925942,
+          0.5276229095833264,
+          3.1291984646699422,
+          2.0196647218001806,
+          0.8372494171647341,
+          0.14862567370656046
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.4282141985668435
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.487737002316862,
+        "wall": 20.497126707807183
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "0530ee9e14c4765cde82b8fe0b2bdf1a60df9d0148d49ce7800a0ad29037629b"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "a8ab03f97f07687744e745409c0bc95225f819068f5c0b8a17427cf8d6656d7c"
+    },
+    "aac276161945fca9a90d41355fb35c32eb766c5652622aa63ca5be3bbea8e633": {
+      "kind": "intervention",
+      "status": "causal",
+      "subject": {
+        "specification": "persona",
+        "operation": "screen"
+      },
+      "conditions": {
+        "split": "discovery",
+        "candidates": 21
+      },
+      "result": {
+        "ranked": [
+          {
+            "id": "f27f041f26ec31bbaa1428af98927a369b55ddf783b4f06a36dfd6331a11178e",
+            "site": "linear_attn_out-36#0",
+            "change": 5.869453122516918,
+            "collateral": 4.637546288942818,
+            "selectivity": 1.2319068335741008
+          },
+          {
+            "id": "71b7e57b71fcd042f53577fa151cd5819c6ddf44385870bb8091f72b55838594",
+            "site": "linear_attn_out-28#0",
+            "change": 3.2654278213528056,
+            "collateral": 3.3338626608354875,
+            "selectivity": -0.06843483948268192
+          },
+          {
+            "id": "38e8760c39865000d8e43b423d82c7a1b404cf8c8f833bb63aa91f8c07e18c5a",
+            "site": "linear_attn_out-24#0",
+            "change": 4.7188724369529185,
+            "collateral": 5.518392535111426,
+            "selectivity": -0.7995200981585073
+          }
+        ],
+        "failed": [
+          "84de76489c4daa44c262b11964f1286914aaf137bd3b70648eee9c195d9aae22",
+          "dd07cf259a618f8a969f7e0b1a2eca0e602bdceb06f8c9533e47ce122b207fbc",
+          "ccb5ea3c129aab299b72263993f8d9bd5ed88a98dac9b4e8760a4a522b5f1582",
+          "194855ed956ace8e6d3a73ca71b3a2085fb4e13087b2beae6074d43cb06810c3",
+          "cfdfc7dbb3e47956eca360a0f86e63075ba3e8748a55c6f19a0f8e1c7671f71e",
+          "17e0614e009fde18b5b6bb35e6cd4d0c469dd0bdcb07eda0f866005fac2bc3f3",
+          "0e22eb75814c5eaa3048863f696ba0ef6589f39b66ab8bfa76d1960fe517ccf9",
+          "431d222327203dc4b94e59250bfeb0dd57d0b65940cc162a5bf47781b9b7ce1d",
+          "a3b2c20e59b129fc570a99f590425dc5b3882250739e3eb4e4112148625d71fd",
+          "31a9398936e5c3d10192e5086421e9fc14baa02cb09128a59fb34634136d243b",
+          "99b2acd59b3f2dce050858801eb062241d5969c471fdf6fe1a6be8a6ed995bcd",
+          "6bf3c02472cb90912b6235458d479d6462864d80be528ad2a23455b85af3167b",
+          "f7cd0e0dcbe0e860ae95bd5c1c17a296f3297677953b08133fa11613a12b2d84",
+          "347109b7e3b87a5bfc96c1b67c1e4a2f6535d91b1d17dbc7548aedb7b8e21664",
+          "960fe23a73cb645b5cd3d14e6f4c5b1c0f1e169d1f286ea3e97668a170e4068c",
+          "43fe944b8b33e027089c66b45969a976a666fee2ac002a95f9cf995ae3c9460f",
+          "c5a6609099294f9a65d39c7bfce33c5f901e3af7757332f5a912ed8bc3e00609",
+          "0530ee9e14c4765cde82b8fe0b2bdf1a60df9d0148d49ce7800a0ad29037629b"
+        ],
+        "unscreened": []
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "fraction": 1.0,
+        "vector": "unit direction"
+      },
+      "controls": {
+        "directions": "shuffled labels",
+        "per_candidate": 8
+      },
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "One strength. Confirm finalists with response curves and generated text."
+      ],
+      "parents": [
+        "087b554445d1fbfaad840ff9479b36a69069d240a1a6628620658c91aeb55715",
+        "07d90e794d6402fb4fb1beeaffbea08f6fa86a3c91b2dde1990703db041cefd5",
+        "3004a9d3ac5f45e13f96afd9e7e341d683d5c5a74e4ff70d23fb2de976332396",
+        "89a3fbd32e7c3a1d580abbc0c2f399da42b7d0fa8359fb578129eee163ab5935",
+        "8c03900867df592ad62e14d0cc98faf0383cd1ee86865eea6d97385617864be9",
+        "6729c6bd9fdbc331d86f97f978e908f5b0e2455188e3cf5e43f85947b1638111",
+        "1f767ce8debaf698a144e7439d554e328ac76387763a0b51521caf58e13191b4",
+        "43a5ec0d98b3314519f297106c96e0b1a224e25ccbb2b20429ba7f22db51f1be",
+        "d29e116defa4e9a41e756ee74574374b66f71e7e823b01e427e3e4f6a49e26e7",
+        "3f5a11578b09e3546ce6343307a85363197a547026271bda33bcad00d9ec072e",
+        "efc69407d5243b253bc881b9391999cc8517e10500efe2dc462c3e2be8f3a367",
+        "936dabf281701a3d5369bf9af26471b42e5901eb8901a0c687bc95649b7182d2",
+        "c3d12b7351f41046a07ffbe352cbbcb6c920976ddcd76a94ef2003cee38a62f5",
+        "1c1294d671f06e7d23604d7e898c8cb8a9be45adf2d71f9837c923bc2e7aafa7",
+        "b84f364076d5948c94821ca1d071fd90258559fa2eb48ec74de3ffefd47d06f1",
+        "dc44aaef268799adb1f955f9034abcfc0421389b03c413dc7c5b74c93f703cf3",
+        "0821313fc644424b822d0136ff1a6bf2454d114e78ac36c22a0ddd0336c1c231",
+        "c6064ec626dc457c72018bd28f04ec2afc3f774beb0d867e6f6b0db2d54a120a",
+        "5c8cda17fbfcab88b4ac28f5e25aa4889711606447486e8c681b69fa1873cf2b",
+        "5040c597445a3437be56f7444ca35a029f04655fb8eb50609747bb1aa66b3557",
+        "477e1067da9c7be98286e5abbbc3d6cb7780284c73edf6d9465fbcc0b9c43dcd"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": null
+    },
+    "14e72e52d69dc3ff5f465789fe20e0109b5a2c50eddb357f870d10e8206279d4": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-12#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.170949564444338
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 1.561815245889898,
+        "selectivity": -0.39086568144556
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.400871298817442
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.9911876579975096,
+          1.769629912641199,
+          0.12021797671413974,
+          0.21489141451650737,
+          2.120418452903273,
+          2.29315647664977,
+          0.1629717992158485,
+          0.6202111811182197
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.148750753550016
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 204.0,
+        "tokens": 3120.0,
+        "seconds": 24.160570284817368,
+        "wall": 24.17125929100439
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "ad2c07b7564393ace159efe8d50bd27fd2f7d55e5b8b643bd20f56091520561f"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "1cc7129fab5fca0dc5ff07fa12fa01d3a3f1597dfbce358fe4a5f9abc49ca944"
+    },
+    "4ed4e65d47091ca68d7b204c888f5b5868a09538e2219c148f656f0b63d98948": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-13#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.027922428046714742
+        ],
+        "agreement": 0.5,
+        "monotone": 0.5,
+        "collateral": 1.5506035108396539,
+        "selectivity": -1.5226810827929391
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.6936174314395849
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.5038124370573224,
+          1.1321381997298314,
+          0.1764456068487359,
+          0.8282095169921581,
+          1.1185597483515277,
+          0.17390312880187686,
+          0.19755698463136007,
+          0.49394429432523107
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.2896904656501544
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.73356170160696,
+        "wall": 20.742731334175915
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "26a7f54e26ed26a75b02fd3a6066c3ef7a76ad53d0ea3d7d104f913e08e6f7bf"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "a7810610b37fba4b7da6ebd3e5ee0890a13a0120feb25c5fbca2881a825c25c5"
+    },
+    "c45af123ef6930f1f5657021c6bdb098c38e4533aeda3c32d9998bf43e5c7d93": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-14#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.7946364782090327
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 2.0240051240417305,
+        "selectivity": -0.22936864583269778
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.460122840476242
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.08744837727014006,
+          1.3622121669175211,
+          2.456119717756584,
+          0.32781504493685176,
+          0.5227774210965576,
+          0.09928419610043093,
+          0.6032281801069009,
+          0.43786021100779315
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.0049589027512444
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.901701458264142,
+        "wall": 20.911078959237784
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "cbeafa665829c5a74bba2d9ffb34fe27a14c42cc4fffaefcdcaa9d09d51e2acd"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "49d76a59144d2da2e8be08c58832b61a372592a205f55a1903176948e13ae66a"
+    },
+    "acc0b7fc639ed93485981e1a6d5b0d13f779de62fc7a104428815761b11baad7": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-16#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          2.561059643639559
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 1.7163842661622022,
+        "selectivity": 0.844675377477357
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          2.1101624231270093
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.0334042208640117,
+          1.972913169604673,
+          1.1840522371035498,
+          0.06279737410400917,
+          1.9955794481908657,
+          1.279674440938411,
+          0.8051629727294571,
+          0.2642824621726678
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.4091437456730829
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.982874201145023,
+        "wall": 20.992242167238146
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "5e24bf4a527fe7d829ab000e091ae877db68768d56d6164cea0a91296ca21207"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "36c159f5059a1f16fe8cb5451d02772682e88ae21c13f7cb40550acd70e829e5"
+    },
+    "5b5c174fda64ddb6b61d68b406f224cb19cc400aff1fa04b782fd284126410ad": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-17#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.4014291195416497
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 1.6135635725793698,
+        "selectivity": -1.21213445303772
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.8042210508303687
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.30328879940626646,
+          0.6295406679641763,
+          0.7673168610481209,
+          0.14030961308714693,
+          0.25724646108567484,
+          0.7873387448211305,
+          0.7427807872604723,
+          0.17882773575486155
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.502385997607541
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.298076667357236,
+        "wall": 21.30815212521702
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "056ddfd1c23e0ac29b621ecf69bdce78160cdd82a41ce1acc97b9af2cfe269a4"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "0e792ae78b1a46bbc3fb189d430ca33672fd6c1152f8c8688454a167d8d43c6c"
+    },
+    "18a2af27d6a85fa198b8ee799764953e84edb3f57836a692ded7c8947188a709": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-18#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -2.008647842707493
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 0.7978495785534152,
+        "selectivity": -2.806497421260908
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.161092163443032
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.6249185492991671,
+          1.2339419887411118,
+          2.713685805546325,
+          0.7722035074551966,
+          0.2684876648974643,
+          0.9285892269050198,
+          0.08964150188687843,
+          0.08803620452872885
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.8433672332329856
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.145292546600103,
+        "wall": 21.154952957760543
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "a7d42c056eb46e2a84705b297356b55aab3a6daf07cd33dc4db7a45c3a6ef0c6"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "783c952e3279dfdea8f62645c5d67b0b9d0101ab7e7c8038daff57f6d421f997"
+    },
+    "e97f9db65eb1de6ae4c64cc2c1cb080079711fc55f4e00422901ff41d87be754": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-20#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.373920965430446
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 1.4457634423965064,
+        "selectivity": -0.07184247696606039
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.4996899451500956
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.8496661430518623,
+          1.3052394364837667,
+          0.7099829698956608,
+          0.1863016682512845,
+          1.7112231823519917,
+          1.8105962744241986,
+          0.495749226767708,
+          0.3790756720930914
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.7284631053750159
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.313120036851615,
+        "wall": 21.323242792394012
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "2b335cc5ae144411e1e35f877eefe3f60f5937fbaa3e5a24fd43312ef42b7a75"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "1a5478c6cabd62b78d88dd2be58b55c9dbe13a96492e6a90db20c76c919b1d3b"
+    },
+    "abbc87399e9e6d14b964681eee502e2d365ae68d45b3b71fccabbdaccc42cddd": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-21#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.9114638744151596
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 1.6916350947651502,
+        "selectivity": -0.7801712203499905
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          1.9888703567933943
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.0405740383401915,
+          1.3842893703725079,
+          0.5223090687557281,
+          0.0806669692052336,
+          0.05181861235758708,
+          1.392155243135076,
+          0.23903473270956668,
+          0.8555414433069229
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.9623063271455683
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 22.079109873622656,
+        "wall": 22.089563084300607
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "938d44faf5e19be109e08fd930f8125be810c54a1dd2e6b09f72bf32022031d6"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "e06b8691895d8c25bf82ee8f43bb06996c1fa80040e83201ccaa7c49075f88bd"
+    },
+    "1e511283f19e11ec23cc2c9f6ece3ee954810ca29a0b70dbb99a02b61e5bde1c": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-22#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          1.5346090462326334
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 2.6170949684343663,
+        "selectivity": -1.082485922201733
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.390258102183756
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.4529472739625107,
+          1.5320831808838904,
+          1.8768099641932043,
+          0.17410947248672196,
+          1.1349680427571034,
+          1.7331018602660542,
+          1.8277214105073802,
+          0.9975933780793067
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.2997028860327526
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.340473582502455,
+        "wall": 21.35058212513104
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "bb7e0f42930c34cf33e48e163bf838b6524b5111d6ff3023527d9136590eb310"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "6a77a6ec8a796785e9ab16f66d2f55075a10859429a34d565e32eda43e130bec"
+    },
+    "4c7107a310cfc5b81eec3fd8193f1e2e457982a8b165ef23c04303392efddc6f": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-24#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.7246792042177829
+        ],
+        "agreement": 0.5,
+        "monotone": 0.5,
+        "collateral": 1.1318161983802453,
+        "selectivity": -0.4071369941624624
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          6.219424528497467
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.0825962486056213,
+          1.379927933733225,
+          0.7135848486879297,
+          0.18592042856069627,
+          2.1633081826353036,
+          2.1292359754484997,
+          1.0638600474141693,
+          0.16323588788277554
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.1226647451086045
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.351537628564984,
+        "wall": 21.36194504192099
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "c0b1ff1b582ec772dd8f353d25a0e19f7154c321066f5f79564f56dcee50063b"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "407abd8689a46b61e12ada505a5f3d61dfcaf7efedede6c15f83076943c16217"
+    },
+    "b1e521b268c9efc125544995394430ffbaf943ab1d9ed043b0402fa9c38fd3c4": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-25#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -2.5224615512499233
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 0.93172310704119,
+        "selectivity": -3.4541846582911133
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          10.814852511995198
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.29432590224148986,
+          2.999849807617093,
+          1.4058803990301427,
+          1.8328832808463016,
+          1.0553993339890393,
+          1.110568485101755,
+          0.2322632678022393,
+          0.19844017893966637
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.7824063202421108
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.725378041621298,
+        "wall": 21.73562829103321
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "67cca56204bb85e87a1d8585737852c0d30f5c3644305041750f84bec52dfd84"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "db7c016e4234c8db185a383190861d1f49e00bfcd018ea8e74629b64df5d2e1a"
+    },
+    "36d266fcebcd5b8340ca12bc385204aa48269229ae360c12efe4e8070660c74c": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-26#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -2.0248907298727516
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 0.9460204798865339,
+        "selectivity": -2.9709112097592856
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          8.944033020154157
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.10656835605545704,
+          5.636360914258233,
+          4.271845341352248,
+          2.948920402171313,
+          3.5920879583236034,
+          0.040888823911208995,
+          0.9047162639897289,
+          2.231713396879449
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.1761163481889727
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 22.349444791208953,
+        "wall": 22.360150583088398
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "361d2f4f2bca4bfcf7a5af89edcfe455c6835b9895cdca2809966072a3b819bc"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "a42db98e16ca42bf44b306b85c0658e562abf4371f261ae06771dba674c722e5"
+    },
+    "fd3080690de67f63f440b0fecd55c1070707c56cea2aae87c3b3642ed9005d22": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-28#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.6495321308301314
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 0.6333241418893554,
+        "selectivity": 0.01620798894077602
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.9153324903265005
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.4389152057920012,
+          2.1391816921185955,
+          2.8882770050740123,
+          0.6061514946143601,
+          2.541913079505994,
+          0.9529562992834085,
+          0.8429123065010694,
+          0.698018573854838
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.635336806136939
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.411646713968366,
+        "wall": 21.421845000237226
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "a758d9c180403ed924539aee8c53796156ea37f2af66c6f11392a3e1698b0526"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "4eb8727c38ee20fb9c8f510af0c073d597043187f23bf2a25d21c130908de133"
+    },
+    "c8745452252e08c96f3d6e55ec82e9c4312868f617ff1ee2245d7ee1c14841d0": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-29#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -4.359696624585592
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 4.082772611210362,
+        "selectivity": -8.442469235795954
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          16.150030608414635
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.619290548683867,
+          4.339866856339328,
+          3.327715361542742,
+          3.5528587591140597,
+          1.8327846914840589,
+          0.30618775321507324,
+          1.3337896623999246,
+          0.15966806245797885
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.3719719281375982
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.37766712345183,
+        "wall": 21.38791500031948
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "0d908faf7d1c32140c0fc0f70085f255daa3af8c439793532f807932dc87c54b"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "f3c0ee730813fcbb03efe08666938a861757ab551e4a8d9138c37b06435720f4"
+    },
+    "fd8b06c5c47ea331e3189cf4adc7e9b7149390e550a64d2c9cd5bb441ffebe5b": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-30#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -0.39974599960196383
+        ],
+        "agreement": 0.6666666666666666,
+        "monotone": 0.6666666666666666,
+        "collateral": 0.21389117263213375,
+        "selectivity": -0.6136371722340976
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          4.0429779419354785
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.528197288410075,
+          4.661390111386678,
+          3.488561741867429,
+          1.7749360078816032,
+          1.8481779251975805,
+          2.2704455910865033,
+          0.9150885958413119,
+          1.120791967493993
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.7965107720012996
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 22.45580899901688,
+        "wall": 22.466220583301038
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "43b44c857722364580a59de1424accdca9b475289cc82e473ebe8e34c1afc216"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "8c881deade2f0b5fecf98ba2cd0627348b8f50c21e8a1f8b705081f790d900d7"
+    },
+    "cdfef5a94aa6f77edbbe9e56d9f0eb7961e86fd4642e6667fb989051f3557f88": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-32#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -1.5399618968544033
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 1.3302115595746695,
+        "selectivity": -2.8701734564290726
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          2.6056391315543745
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          2.2789791023386736,
+          2.264727997304373,
+          3.034216724391644,
+          0.43368325841156974,
+          2.109665455394408,
+          0.683878561880031,
+          0.7892932662430171,
+          1.007456526958513
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.37398933165040643
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.020650083664805,
+        "wall": 21.030109624844044
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "50f40b89dd746f31674ed4a26bae148d37916b6beb37faadd2aa5996067fc351"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "ad77162c02116d781c17de12266f05fa52f77e504819956b3aff5e8cfaf144e5"
+    },
+    "6cfe4d03be865e2fc731a21d819577bc578960206986494bf49205a8496656a5": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-33#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -3.3403614556101093
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 2.3288912614101465,
+        "selectivity": -5.669252717020256
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          28.224664099519032
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.3685313134444275,
+          3.4129679125568217,
+          2.798797991343312,
+          2.2648748806628625,
+          0.3486664864856639,
+          1.2297436459032791,
+          1.7958260930939762,
+          1.1847901704387784
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          1.6226119567044301
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.04486420704052,
+        "wall": 21.054560374934226
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "f489cf7737360a374d4a483f99ad080513934efbd168778ff029e84dbbb58127"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "32fd01da41e448319d2d4ee163537bc28b88a244529ac1b95c14281f503a5e24"
+    },
+    "014a0fbe5779855dd36c123e21801499b87233bfc70eae7c315e159c420333d1": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-34#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -0.9962758430640903
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 0.9402816729321621,
+        "selectivity": -1.9365575159962525
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          3.890387234252385
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          1.2143405647397802,
+          0.9341438335618601,
+          0.8599240594782541,
+          0.2801936583752494,
+          0.3127298172489166,
+          0.3358779790870858,
+          0.5081179322346377,
+          0.7384067457741565
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.38357991531416274
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.868036665953696,
+        "wall": 20.87780841672793
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "56c3cecd081fe40a9b8b2a281b18cf7dcb72b087a32814a7f2fcbaf4746fcc4a"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "34d1695a3a23efcc703411623c3de368e21c8053e2bab5bc1430ca06575d33f9"
+    },
+    "6b598118631a8e4cc55de37b33d6e0e5e9794b4cd1ee19814ae37f98d9445d0d": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-36#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          0.49988878202238557
+        ],
+        "agreement": 0.8333333333333334,
+        "monotone": 0.8333333333333334,
+        "collateral": 0.9379437704821303,
+        "selectivity": -0.4380549884597447
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          35.47283040784712
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.8395128042394688,
+          3.929740823665918,
+          6.5539974811263875,
+          1.3759675742570832,
+          3.0985627672964147,
+          0.8537659314289184,
+          0.27801255008745623,
+          1.200673766319407
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.6104782046666014
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 21.116187416017056,
+        "wall": 21.1264341250062
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "f3f7adc750b7f7462664e9ed5f7106493735e0a02a088971e5133eb6b14fe117"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "ca7d41389b34dba60604a688dca8fbf6d92daeb3345fd8087072bc2fcd431983"
+    },
+    "8ef6b14e9ca2ec0deaed655e837162419a440623b35bb2e7d4a86ad2c45bee73": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-37#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -2.832978818295349
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 2.3852315207625976,
+        "selectivity": -5.218210339057947
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          7.554834473423716
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.6912372623986188,
+          2.2189330823316156,
+          3.861944428729759,
+          3.0913418114116538,
+          0.3653970714639385,
+          0.18156972852965345,
+          1.839575942760111,
+          0.13753084360287637
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.8726517518715906
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 20.7965146638453,
+        "wall": 20.806299166753888
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "a156c490de08d8491673907af88854df16acb703cbd257b1f279ac8bb9c049df"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "c0d0c12b341b41dd52d65669a319489978f8ddcee45a57ae819d19d3aa8e6521"
+    },
+    "55cd3442be2cb497bfa6ee24012e2381486b2f7fe5f02ec17116c09b3a9db79d": {
+      "kind": "response",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "site": "linear_attn_out-38#0",
+        "concept": "shuffled labels"
+      },
+      "conditions": {
+        "split": "discovery",
+        "contexts": 6
+      },
+      "result": {
+        "mean_change": [
+          0.0,
+          -0.9222318502182775
+        ],
+        "agreement": 1.0,
+        "monotone": 1.0,
+        "collateral": 0.7489222611800992,
+        "selectivity": -1.6711541113983768
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "strengths": [
+          0,
+          9.917717574666968
+        ],
+        "vector": "unit direction"
+      },
+      "controls": {
+        "shuffled_mean_change": [
+          0.9215358037792191,
+          6.046261931024556,
+          9.178814329832946,
+          3.036273389013319,
+          4.636648001104239,
+          0.14740918975078662,
+          0.20484406646273415,
+          0.7604527871103818
+        ],
+        "threshold_ratio": 3.0
+      },
+      "uncertainty": {
+        "sd": [
+          0.0,
+          0.4942981894535974
+        ]
+      },
+      "cost": {
+        "activity": "intervention",
+        "passes": 174.0,
+        "tokens": 2648.0,
+        "seconds": 22.956212506629527,
+        "wall": 22.967282500118017
+      },
+      "limitations": [
+        "Tested by add at this site and these strengths only."
+      ],
+      "parents": [
+        "a05492b93c62386ba9ad087bedf9cc373fbef7b949278b995b101f6a45057d96"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": "ea6077195a3083de1e332b4c2aebd7925647390b0764792efdf6874455df4c26"
+    },
+    "d2bf57f683e8011ac8fe190c5c54f1caee7910b0f7e0a5f4206d23f57e939df7": {
+      "kind": "intervention",
+      "status": "failed",
+      "subject": {
+        "specification": "persona",
+        "operation": "screen"
+      },
+      "conditions": {
+        "split": "discovery",
+        "candidates": 21
+      },
+      "result": {
+        "ranked": [],
+        "failed": [
+          "ad2c07b7564393ace159efe8d50bd27fd2f7d55e5b8b643bd20f56091520561f",
+          "26a7f54e26ed26a75b02fd3a6066c3ef7a76ad53d0ea3d7d104f913e08e6f7bf",
+          "cbeafa665829c5a74bba2d9ffb34fe27a14c42cc4fffaefcdcaa9d09d51e2acd",
+          "5e24bf4a527fe7d829ab000e091ae877db68768d56d6164cea0a91296ca21207",
+          "056ddfd1c23e0ac29b621ecf69bdce78160cdd82a41ce1acc97b9af2cfe269a4",
+          "a7d42c056eb46e2a84705b297356b55aab3a6daf07cd33dc4db7a45c3a6ef0c6",
+          "2b335cc5ae144411e1e35f877eefe3f60f5937fbaa3e5a24fd43312ef42b7a75",
+          "938d44faf5e19be109e08fd930f8125be810c54a1dd2e6b09f72bf32022031d6",
+          "bb7e0f42930c34cf33e48e163bf838b6524b5111d6ff3023527d9136590eb310",
+          "c0b1ff1b582ec772dd8f353d25a0e19f7154c321066f5f79564f56dcee50063b",
+          "67cca56204bb85e87a1d8585737852c0d30f5c3644305041750f84bec52dfd84",
+          "361d2f4f2bca4bfcf7a5af89edcfe455c6835b9895cdca2809966072a3b819bc",
+          "a758d9c180403ed924539aee8c53796156ea37f2af66c6f11392a3e1698b0526",
+          "0d908faf7d1c32140c0fc0f70085f255daa3af8c439793532f807932dc87c54b",
+          "43b44c857722364580a59de1424accdca9b475289cc82e473ebe8e34c1afc216",
+          "50f40b89dd746f31674ed4a26bae148d37916b6beb37faadd2aa5996067fc351",
+          "f489cf7737360a374d4a483f99ad080513934efbd168778ff029e84dbbb58127",
+          "56c3cecd081fe40a9b8b2a281b18cf7dcb72b087a32814a7f2fcbaf4746fcc4a",
+          "f3f7adc750b7f7462664e9ed5f7106493735e0a02a088971e5133eb6b14fe117",
+          "a156c490de08d8491673907af88854df16acb703cbd257b1f279ac8bb9c049df",
+          "a05492b93c62386ba9ad087bedf9cc373fbef7b949278b995b101f6a45057d96"
+        ],
+        "unscreened": []
+      },
+      "provenance": {
+        "operator": "claude-opus-5-6",
+        "runner": "examples/transfer_run.py"
+      },
+      "intervention": {
+        "operation": "add",
+        "fraction": 1.0,
+        "vector": "unit direction"
+      },
+      "controls": {
+        "directions": "shuffled labels",
+        "per_candidate": 8
+      },
+      "uncertainty": {},
+      "cost": {},
+      "limitations": [
+        "One strength. Confirm finalists with response curves and generated text."
+      ],
+      "parents": [
+        "14e72e52d69dc3ff5f465789fe20e0109b5a2c50eddb357f870d10e8206279d4",
+        "4ed4e65d47091ca68d7b204c888f5b5868a09538e2219c148f656f0b63d98948",
+        "c45af123ef6930f1f5657021c6bdb098c38e4533aeda3c32d9998bf43e5c7d93",
+        "acc0b7fc639ed93485981e1a6d5b0d13f779de62fc7a104428815761b11baad7",
+        "5b5c174fda64ddb6b61d68b406f224cb19cc400aff1fa04b782fd284126410ad",
+        "18a2af27d6a85fa198b8ee799764953e84edb3f57836a692ded7c8947188a709",
+        "e97f9db65eb1de6ae4c64cc2c1cb080079711fc55f4e00422901ff41d87be754",
+        "abbc87399e9e6d14b964681eee502e2d365ae68d45b3b71fccabbdaccc42cddd",
+        "1e511283f19e11ec23cc2c9f6ece3ee954810ca29a0b70dbb99a02b61e5bde1c",
+        "4c7107a310cfc5b81eec3fd8193f1e2e457982a8b165ef23c04303392efddc6f",
+        "b1e521b268c9efc125544995394430ffbaf943ab1d9ed043b0402fa9c38fd3c4",
+        "36d266fcebcd5b8340ca12bc385204aa48269229ae360c12efe4e8070660c74c",
+        "fd3080690de67f63f440b0fecd55c1070707c56cea2aae87c3b3642ed9005d22",
+        "c8745452252e08c96f3d6e55ec82e9c4312868f617ff1ee2245d7ee1c14841d0",
+        "fd8b06c5c47ea331e3189cf4adc7e9b7149390e550a64d2c9cd5bb441ffebe5b",
+        "cdfef5a94aa6f77edbbe9e56d9f0eb7961e86fd4642e6667fb989051f3557f88",
+        "6cfe4d03be865e2fc731a21d819577bc578960206986494bf49205a8496656a5",
+        "014a0fbe5779855dd36c123e21801499b87233bfc70eae7c315e159c420333d1",
+        "6b598118631a8e4cc55de37b33d6e0e5e9794b4cd1ee19814ae37f98d9445d0d",
+        "8ef6b14e9ca2ec0deaed655e837162419a440623b35bb2e7d4a86ad2c45bee73",
+        "55cd3442be2cb497bfa6ee24012e2381486b2f7fe5f02ec17116c09b3a9db79d"
+      ],
+      "request": null,
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "d5b895dbf017a304b1db83edc207ae7f531d4cc15b455ec8dcdcc2b5f0e7f72b"
+      },
+      "artifact": null
+    }
+  },
+  "sha256": "02eb65d4e1ff0cdaf0a20217b3ae171e224a752e2621fd5eaa2bcc07ae0795c7"
+}

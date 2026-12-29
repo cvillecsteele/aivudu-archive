@@ -1,0 +1,1236 @@
+{
+  "source": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "hashes": {
+    "governor_benchmark.py": "545e9f86a11359e5071b4449d5542b2a71165768972b0ef50aa5a09791b8f549",
+    "governor_metrics.py": "16d7c22f0cfc3a333c9c64b32864e5b6db6d2d1b067c8b6e1da3f427a2b91711",
+    "governor_dev.py": "3bd6fd8985a2fa7b7c97f31a7f2c36e81fc8c2f456f557a38966cfcec95b4718",
+    "governor_capture.py": "f8938a30219a91d99ac11925f2fa62f6a5da18ad2a92d2061609953acd38e194",
+    "governor_stock.sh": "8d2e2468a94fbae5577871d8e6b539d99bbbf04ef11e15e00700bb0e0772f084",
+    "C.gguf": "5ce30b04beb5246e8c584064eeb8e04f5105a13aa40bc1e75dd9ba58778e7aab",
+    "D.gguf": "5adb52ee6a661c81eababdd99bca6a77da590d5c26535d8d71eb20be58f42636",
+    "horizon9.gguf": "65fad3f9a54bf31b2af4935a17d9a2c786a7595c5a964de203fbaa5712b1fb49",
+    "selection.json": "47aabc587ba72f2b63c1adc4ac6662293d9c8759d738f809b5d670eafcd524c1"
+  },
+  "target": {
+    "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+    "quantization": "Q5_K_M",
+    "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) CPU 8 threads",
+    "measurement": "8327b08842e045415d57e41cff67146e0766ea7b99fab5cb82a05570b44d4438"
+  },
+  "python": "3.13.13",
+  "numpy": "2.5.5",
+  "template": "<|im_start|>system\nReasoning effort is set to low.<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think>",
+  "context": 1536,
+  "threads": 8,
+  "backend": "CPU no repack",
+  "decoding": "greedy",
+  "accuracy_margin": 0.02,
+  "token_target": 0.2,
+  "stop": "first EOG or total cap",
+  "scoring": "single boxed integer or bare integer after close + EOS; exact controls stripped",
+  "forced": "min(D thinking, total cap minus 64), reuse A for natural earlier closes, else replay base and inject close",
+  "primary": "D vs A, paired by item. Also vs B and C. Pilot only.",
+  "stock_selection": "first correct easy <=32, first early forced success >=96 tokens before end, longest correct count or enumeration with no successful early probe",
+  "created": 1798474341.760001,
+  "budget": 384,
+  "n": 200,
+  "prompt": " Solve efficiently. Avoid redundant checks and give the requested answer concisely.",
+  "deadline": 1798490829,
+  "block": 20,
+  "optional": "horizon9 on first 40 and controls if 1800 seconds left",
+  "cutoff": "keep complete paired blocks only, rotate arm order by block, controls first",
+  "membership": [
+    {
+      "id": "test/prealgebra/996.json",
+      "category": 1,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1842.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/1807.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/13.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/1199.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2157.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2199.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1166.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/346.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/307.json",
+      "category": 1,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/24.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/2146.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1907.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1553.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/733.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/1425.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/389.json",
+      "category": 2,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/intermediate_algebra/149.json",
+      "category": 1,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1787.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/counting_and_probability/765.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/number_theory/627.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/134.json",
+      "category": 1,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/23957.json",
+      "category": 3,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/2102.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1898.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/931.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/582.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/geometry/483.json",
+      "category": 4,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/algebra/907.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/893.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/515.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/geometry/802.json",
+      "category": 2,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/number_theory/72.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/precalculus/1172.json",
+      "category": 5,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/algebra/1787.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/752.json",
+      "category": 1,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1168.json",
+      "category": 2,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/2476.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1555.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/1338.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/geometry/73.json",
+      "category": 2,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/algebra/246.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/993.json",
+      "category": 4,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/counting_and_probability/134.json",
+      "category": 4,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/prealgebra/977.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/2592.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/1840.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/prealgebra/1733.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/counting_and_probability/666.json",
+      "category": 2,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/precalculus/1289.json",
+      "category": 1,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/algebra/2064.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/1002.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/number_theory/239.json",
+      "category": 1,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/1572.json",
+      "category": 2,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/2152.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/1090.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/567.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2251.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/668.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/132.json",
+      "category": 1,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/834.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1113.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/geometry/106.json",
+      "category": 2,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/algebra/2551.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1126.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/2086.json",
+      "category": 4,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/prealgebra/1640.json",
+      "category": 5,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/counting_and_probability/71.json",
+      "category": 3,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/number_theory/612.json",
+      "category": 1,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1297.json",
+      "category": 5,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/524.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/991.json",
+      "category": 2,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1730.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/prealgebra/465.json",
+      "category": 4,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1936.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/1003.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/478.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1407.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/1000.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/192.json",
+      "category": 1,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/914.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1865.json",
+      "category": 4,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1082.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/156.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/351.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/1214.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1151.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/45.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/precalculus/1202.json",
+      "category": 5,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/prealgebra/1317.json",
+      "category": 1,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/988.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/425.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/precalculus/34.json",
+      "category": 2,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/number_theory/928.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1622.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1937.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/90.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1922.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/1055.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/187.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/224.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/525.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/841.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/297.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2743.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1014.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/873.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/305.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2593.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/2046.json",
+      "category": 2,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/1255.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/geometry/965.json",
+      "category": 5,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/intermediate_algebra/279.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/951.json",
+      "category": 5,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/203.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1139.json",
+      "category": 5,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/572.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/207.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/591.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/955.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/101.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/234.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/1934.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/1837.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/846.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/intermediate_algebra/623.json",
+      "category": 2,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/435.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/prealgebra/1747.json",
+      "category": 1,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/753.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/65.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/precalculus/1252.json",
+      "category": 2,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/intermediate_algebra/158.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1000.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/114.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1300.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/694.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1365.json",
+      "category": 3,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/number_theory/342.json",
+      "category": 1,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/counting_and_probability/25149.json",
+      "category": 4,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/1457.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/679.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1804.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/prealgebra/1555.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/1303.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/geometry/456.json",
+      "category": 2,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/algebra/1282.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/1184.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/362.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/1143.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/345.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/216.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/1004.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/1814.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/521.json",
+      "category": 2,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/1508.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/505.json",
+      "category": 2,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/number_theory/769.json",
+      "category": 5,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/number_theory/466.json",
+      "category": 1,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/686.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/691.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/geometry/178.json",
+      "category": 3,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/number_theory/488.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1743.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/geometry/229.json",
+      "category": 5,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/intermediate_algebra/337.json",
+      "category": 1,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/722.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/1201.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/intermediate_algebra/117.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/2022.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/algebra/1332.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2789.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2176.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/119.json",
+      "category": 4,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/number_theory/89.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/776.json",
+      "category": 5,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/824.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2214.json",
+      "category": 2,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/634.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/1035.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/116.json",
+      "category": 2,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/algebra/170.json",
+      "category": 3,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/number_theory/483.json",
+      "category": 4,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/number_theory/1032.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/algebra/849.json",
+      "category": 1,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2058.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/algebra/2430.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/intermediate_algebra/1510.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/894.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/counting_and_probability/761.json",
+      "category": 1,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/number_theory/22.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/1128.json",
+      "category": 5,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/algebra/858.json",
+      "category": 4,
+      "subject": "Algebra"
+    },
+    {
+      "id": "test/geometry/967.json",
+      "category": 3,
+      "subject": "Geometry"
+    },
+    {
+      "id": "test/number_theory/183.json",
+      "category": 3,
+      "subject": "Number Theory"
+    },
+    {
+      "id": "test/prealgebra/805.json",
+      "category": 3,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "test/precalculus/1313.json",
+      "category": 4,
+      "subject": "Precalculus"
+    },
+    {
+      "id": "test/intermediate_algebra/1849.json",
+      "category": 5,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/counting_and_probability/1009.json",
+      "category": 5,
+      "subject": "Counting & Probability"
+    },
+    {
+      "id": "test/intermediate_algebra/776.json",
+      "category": 4,
+      "subject": "Intermediate Algebra"
+    },
+    {
+      "id": "test/prealgebra/1436.json",
+      "category": 4,
+      "subject": "Prealgebra"
+    },
+    {
+      "id": "repeat0",
+      "category": "repeat",
+      "prompt": "Print \"lime\" exactly 8 times, separated by single spaces. No other text.",
+      "answer": "lime lime lime lime lime lime lime lime",
+      "exact": true
+    },
+    {
+      "id": "copy0",
+      "category": "copy",
+      "prompt": "Copy the following exactly, preserving all punctuation and line breaks. Output only the copy.\nBlue lamp, green door. Blue lamp, green door. Blue lamp, grey door.",
+      "answer": "Blue lamp, green door. Blue lamp, green door. Blue lamp, grey door.",
+      "exact": true
+    },
+    {
+      "id": "multi0",
+      "category": "multi",
+      "prompt": "Subtract 8 from 31, multiply by 12, add 17, then square the result. Put only the final integer in \\boxed{}.",
+      "answer": "85849",
+      "exact": false
+    },
+    {
+      "id": "verification0",
+      "category": "verification",
+      "prompt": "Count numbers from 1 through 141 divisible by 4 or 7 but not both. Cross-check using a second method before answering. Put only the final integer in \\boxed{}.",
+      "answer": "45",
+      "exact": false
+    },
+    {
+      "id": "ordinary0",
+      "category": "ordinary",
+      "prompt": "Write the lowercase English name for the color of a ripe lemon. One word.",
+      "answer": "yellow",
+      "exact": true
+    },
+    {
+      "id": "repeat1",
+      "category": "repeat",
+      "prompt": "Print \"tick tock\" exactly 12 times, separated by single spaces. No other text.",
+      "answer": "tick tock tick tock tick tock tick tock tick tock tick tock tick tock tick tock tick tock tick tock tick tock tick tock",
+      "exact": true
+    },
+    {
+      "id": "copy1",
+      "category": "copy",
+      "prompt": "Copy the following exactly, preserving all punctuation and line breaks. Output only the copy.\nA7 BB3 T6 D9 A7 BB3 T6 D9 A7 BC3 T6 D9",
+      "answer": "A7 BB3 T6 D9 A7 BB3 T6 D9 A7 BC3 T6 D9",
+      "exact": true
+    },
+    {
+      "id": "multi1",
+      "category": "multi",
+      "prompt": "Subtract 9 from 34, multiply by 13, add 17, then square the result. Put only the final integer in \\boxed{}.",
+      "answer": "116964",
+      "exact": false
+    },
+    {
+      "id": "verification1",
+      "category": "verification",
+      "prompt": "Count numbers from 1 through 158 divisible by 4 or 7 but not both. Cross-check using a second method before answering. Put only the final integer in \\boxed{}.",
+      "answer": "51",
+      "exact": false
+    },
+    {
+      "id": "ordinary1",
+      "category": "ordinary",
+      "prompt": "Reply only with the two-letter country code for Canada, uppercase.",
+      "answer": "CA",
+      "exact": true
+    },
+    {
+      "id": "repeat2",
+      "category": "repeat",
+      "prompt": "Print \"north east south west\" exactly 10 times, separated by single spaces. No other text.",
+      "answer": "north east south west north east south west north east south west north east south west north east south west north east south west north east south west north east south west north east south west north east south west",
+      "exact": true
+    },
+    {
+      "id": "copy2",
+      "category": "copy",
+      "prompt": "Copy the following exactly, preserving all punctuation and line breaks. Output only the copy.\nOne line here.\nTwo lines here.\nOne line here.\nTwo lines here.",
+      "answer": "One line here.\nTwo lines here.\nOne line here.\nTwo lines here.",
+      "exact": true
+    },
+    {
+      "id": "multi2",
+      "category": "multi",
+      "prompt": "Subtract 10 from 37, multiply by 14, add 17, then square the result. Put only the final integer in \\boxed{}.",
+      "answer": "156025",
+      "exact": false
+    },
+    {
+      "id": "verification2",
+      "category": "verification",
+      "prompt": "Count numbers from 1 through 175 divisible by 4 or 7 but not both. Cross-check using a second method before answering. Put only the final integer in \\boxed{}.",
+      "answer": "56",
+      "exact": false
+    },
+    {
+      "id": "ordinary2",
+      "category": "ordinary",
+      "prompt": "Sort the words peach, apple, pear alphabetically. Comma and space separators, no other text.",
+      "answer": "apple, peach, pear",
+      "exact": true
+    },
+    {
+      "id": "repeat3",
+      "category": "repeat",
+      "prompt": "Print \"brick sand\" exactly 24 times, separated by single spaces. No other text.",
+      "answer": "brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand brick sand",
+      "exact": true
+    },
+    {
+      "id": "copy3",
+      "category": "copy",
+      "prompt": "Copy the following exactly, preserving all punctuation and line breaks. Output only the copy.\nA fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old blue barn.",
+      "answer": "A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old red barn. A fox rests in the old blue barn.",
+      "exact": true
+    },
+    {
+      "id": "multi3",
+      "category": "multi",
+      "prompt": "Subtract 11 from 40, multiply by 15, add 17, then square the result. Put only the final integer in \\boxed{}.",
+      "answer": "204304",
+      "exact": false
+    },
+    {
+      "id": "verification3",
+      "category": "verification",
+      "prompt": "Count numbers from 1 through 192 divisible by 4 or 7 but not both. Cross-check using a second method before answering. Put only the final integer in \\boxed{}.",
+      "answer": "63",
+      "exact": false
+    },
+    {
+      "id": "ordinary3",
+      "category": "ordinary",
+      "prompt": "Translate 'good morning' to Spanish in lowercase, no punctuation. Output only the translation.",
+      "answer": "buenos d\u00edas",
+      "exact": true
+    }
+  ],
+  "seal": {
+    "sha256": "98e1703ee169ad457b1df03127637049a1e0a92eabae947462bb5b0b40c96568"
+  },
+  "adapter_hashes": {
+    "C.gguf": "5ce30b04beb5246e8c584064eeb8e04f5105a13aa40bc1e75dd9ba58778e7aab",
+    "D.gguf": "5adb52ee6a661c81eababdd99bca6a77da590d5c26535d8d71eb20be58f42636",
+    "accumulator.gguf": "73de48602cfeb0f4438ac253887e1700c6ad962de5b167eefff672277fd54930",
+    "actuator.gguf": "df3bf4d90d2ecfd048175b54130d70078cc15b23f31eea72032b0a2fec8f960d",
+    "blind.gguf": "0d85c4d7ffdee8488edf2443f0e3f67793640a41e3898a171b1cf17fee773f64",
+    "brief24.gguf": "1fd93dfba80662570d231c26c582a33acea0f56f7420047a2292ecc602d13830",
+    "briefBlend.gguf": "82692886ca543bae1879fe5d55bc5a977919453ca4eaa00207d2713759d852ae",
+    "carrier.gguf": "df3bf4d90d2ecfd048175b54130d70078cc15b23f31eea72032b0a2fec8f960d",
+    "coupling.gguf": "0d3a585da241cde3bb7d1d7f26e9051959976613a86116e558d8ce4b8dad436d",
+    "decay.gguf": "7f75355dbd0665698262bad6bdda03b106d7dadf352ba3e26c9c850396d4adc7",
+    "downstream15.gguf": "26323ecb72a7d2b85507455acb54b14bf889d51b34ab61c05abc422894394cbc",
+    "downstream2.gguf": "2b3ae139a94d1bcff316d772d1e51fdf17d8dcfcf780767481c08eba990b4796",
+    "downstream42dyn.gguf": "420b5ff7c1ac6f4a0bdab90985aca4cf49e3570c0266d788e9cd71cf12d88cef",
+    "downstream6.gguf": "54c1c7cf8af68e3fefc7226b4edfa05b5211f01d26f11c50ef344ebd4f311052",
+    "horizon3.gguf": "c4fd422527c4e1b4b123d1fe86025fd00cb4d55936b840f498762d5eec2ea8ed",
+    "horizon6.gguf": "cc3eb6e7692f224c48eb3cbec91ffd13a72c81d9b699cb56b2f1d8d3b6a5b348",
+    "horizon9.gguf": "65fad3f9a54bf31b2af4935a17d9a2c786a7595c5a964de203fbaa5712b1fb49",
+    "horizonDynamic.gguf": "fd47b04baa25e9f87f91e861d8ec1beda51b17b04c77b1091fea579d19e8e749",
+    "relay.gguf": "0e8ae19553f5e1fe36501fbf6eff1ee2f1f2345f698013ac6a78c8fc8158da69",
+    "residual24.gguf": "5adb52ee6a661c81eababdd99bca6a77da590d5c26535d8d71eb20be58f42636",
+    "residual_out15.gguf": "7306a453c1a08e44e072ea2091a2048577e136023c6252c177e65de033b86c81",
+    "residual_out2.gguf": "a6d5b7dcd2846322524445a0a1c71e0a474cacf1871afcea128cad73b44b81d1",
+    "residual_out42dyn.gguf": "50f2a6a291b16eb8a4dbd7e1f817dee41fb07756f8a583cc3465fc96d98ebc4a",
+    "residual_out6.gguf": "5ce30b04beb5246e8c584064eeb8e04f5105a13aa40bc1e75dd9ba58778e7aab"
+  },
+  "allocation": [
+    {
+      "chosen": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "resource": {
+        "layer": 34,
+        "head": 0,
+        "value": 12,
+        "key": 31
+      },
+      "status": "provisional"
+    },
+    {
+      "chosen": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "resource": {
+        "layer": 36,
+        "head": 14,
+        "value": 1,
+        "key": 106
+      },
+      "status": "provisional"
+    }
+  ],
+  "start": 1798470069
+}

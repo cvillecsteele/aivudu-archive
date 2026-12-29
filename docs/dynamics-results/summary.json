@@ -1,0 +1,302 @@
+{
+  "target": {
+    "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+    "quantization": "Q5_K_M",
+    "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) CPU 8 threads",
+    "measurement": "8327b08842e045415d57e41cff67146e0766ea7b99fab5cb82a05570b44d4438"
+  },
+  "registers": [
+    "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+    "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1"
+  ],
+  "python": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "2.5.5",
+  "machine": "arm64",
+  "adapters": {
+    "A0": "4cf4d27dd73feae66c8af63e07f86226bd7f3910a510bac3f99609d9a92a6f08",
+    "A1": "b772dea3d396d885b6325cc7e750a78493752f65223974511cca54d9db587880",
+    "AB": "6717dc1e2a9ca97446a4f0e2deaf6c1f1ec3c98b037ff12440f0e2bc58a4095a",
+    "C": "afd4db2d05732191088717bbd8193ebf4ed850a6d77d7c05dc024741a8d40db6",
+    "D": "acfb68c5d409deba05449dfbe9289662a68d94f54111243a0c22b7f47ea9ea87",
+    "X": "7e21d4f3a71f467f68a970ecc9c44eba9ebdf601b17b3e3851336b93c8c94133",
+    "Y": "73f3abbf8612ebeea35b98386f805d7c0d1269528125f6a581789405761e3616",
+    "ablated": "04daeff149ea933d897c2a9662b09561ea57a50551962dda39f344475a960c29",
+    "balance": "25e8704e5833b041b4385aca7088edcfb331d74f7728c53131ff84760f40a85a",
+    "band": "b50d0dbb262de0a2ee6ca7a0c832066dadb9bb6493a5773e521cf5fafb7d897d",
+    "coexist": "e83d796c4e19bd42149758bad1ddcf54b9b0399077c4df72f298bb00e6278125",
+    "constant": "2827f5b78a5e2f4fd1ecf2aa249a259b91c51c012648011606d93b25a520ca8a",
+    "hysteretic": "b15eb9c4f6e7283368428e0dd07e0641d1b7e5f4dbb841f00b88e9238d3f6e41",
+    "linked": "02cfb21e7b8b79eb45d48325fd34fec3e80b90afdd21102ae7976956975c19a9",
+    "linked2": "ff90a054a0d8b61d936c87943265eb15527a36314017b0d5293faa4a106190ab",
+    "meter": "ce1142bbafdb6e423ca239d0c12d007c7142b62d495e96d57c32dad7ffebb0dc",
+    "one": "b1ab3524a244d1af0b715e0dfe26a971d596c918482c66bdd6a0b3013998fcfd",
+    "original": "c7bd1d46f6a43b785f2bc3593697b540a3f0ea44d1f7a3817153290afc0af112",
+    "pilot0": "a2c10ade7ccbaeb9f39071e4f832f1e390ea535c53b1c2cdcf721ffa3b53aaf5",
+    "pilot0native": "9e93abdc0ef566b1539ecd40eeb43d4e4cffb16b765a9d9fb637970a16858be4",
+    "pilot1": "c5c02e0504243a7c4c81e16fdc498de07ee2bbfe520e43b8c4a56ba7bcae1663",
+    "previous": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59",
+    "pulse": "756fc63cb265430e5cb8854ca71e78e9d7180c416c497c0530bf7712d53b12c1",
+    "pulse2": "4a3b3edf0eda4219562188a210a633011c28768c61fc2857e4a19ed73b1374a5",
+    "refined0": "3a13049cc0a3534507a09f980c7b6d96358a3dae124e422dc94af080831bdeb9",
+    "refined0native": "caebf0d73930c54e8c9a44dc00a34b465972941c0c421d62e89421d400393d72",
+    "refined1": "6ddedac1f0639b9b2d43dac5778684251c614aeb60fa695e1acfc5bffa31b100",
+    "silent": "4a0ad689353959d772a42b6a17f44d294024deff41614db791da44e9d4c654ec",
+    "single": "cebd03bf4c89f6fa88f8164c715cbea5212e660f9ab7db76126bd2d57077f407",
+    "source": "5f2b001741936880d6a1d9fb2f5bfcc39ac2630431d741632fa8d6ab4872ac9a",
+    "threshold": "cd3a97c7b21a688713745ced9559557a0ceeacfe596302eb1635f356ea1966b4",
+    "unchanged-alpha": "6ebd8b548c7ae8d46b73db4c2977ae0fc4ad8e6e77d795d6a668d9e2aa4c778f",
+    "visible": "fa3d236c56dfca94dc100cfbfc5ca2cb087ee0cf3410916a29d083931b28b07d"
+  },
+  "ensembles": {
+    "A": "1eda248570ec1dc7d5c2178758ea025b6ee112ac3cdac97c1adbeaf8d3e30cdf",
+    "BC": "faf20702692b4a0b1b9257ada4c31b24a39c790389034c7a6721a5c0c7d485ac",
+    "D": "10a07c3996d60c2caf7c50e21a2dbd35876ca8ecb269aa29e1a9286eb81d70dc",
+    "balance": "dd97fdb8d36581d57108c0108cb3d7ff7e95707c5ffb63b435699f381a7b6848",
+    "port": "1fb5049fded9d34f480969e65a115a46bf1c112038edc06b7b84291b731eb063",
+    "natural": "b7600d49ec377f1eabd9f3f4cbce95dfc2a12b4b9179272359dc5a77b6af03df",
+    "decay": "d226fb053eee59004677b3b6a2815e43dfe251ac94e79e3bbf87bdfc4da46f65"
+  },
+  "sources": {
+    "src/aivudu/dynamics_qwen.py": "c1cb8826c02e4be61b0df92791461686db174db3cde3bbdfab7c2319435996d8",
+    "src/aivudu/dynamics.py": "a294a9ccefd66ba4a39385b451203afc014fd5fb7c91c41ad4bab66321379764",
+    "examples/dynamics_results.py": "1a25a2056be23fcc6b88338011440a11849fcf5522f89f03e8f2da2d3ad466a0",
+    "examples/dynamics_natural.py": "f46aceda5a121b64a55d0835f147bb9045b665ddeb0e46af2b380e482b5dd4e6",
+    "examples/dynamics_visible.py": "5764e906357c8083e531c13e97c37fba700ff5b8bd380e88081c28d82256846a",
+    "examples/dynamics_score.py": "ff435da2390b08dc7e97447a69d3ba287b032fea26aff1a4cd5710d02ba60913",
+    "examples/dynamics_run.py": "f81bec66f7015cbd64d0c8273cc225470773d336c6530f4a7413b4139bea2e84",
+    "examples/dynamics_relay.py": "2aca96cbb845f49feae861746a331d7244c191dc4da64baa3210fc9f9b9e93db",
+    "examples/dynamics_band.py": "51a24cff7a3728327ca02179d920eaee82e221002a4236438c7e0c0972cfb4d1",
+    "examples/dynamics_gain.py": "7efefe41769ca85b759f98faacbb63c8ef79c641f1dec4350af600b636553a05",
+    "examples/dynamics_port.py": "b335d2bac104e8b5d18bbeb5e6372fcfe9f9b93881dc4c3b7f1ff5aeb1bcc338",
+    "examples/dynamics_small.py": "bbcb218a59b2f99ad0dd42f3fd244deb1297016b17b3b17218c446036900f662",
+    "examples/dynamics_switch.py": "c3f800e0ebc649185771737d3a3b741264ae00db1ce793f94dc225838819c0f8",
+    "examples/dynamics_integrate.py": "f24c4c2e7b5275813e0dd9de4178bfa58e22bc6ac82ba4865468cbd02725721b",
+    "examples/dynamics_repeat.py": "dda21a7b15b9ba92a81240f8855e6807f1c70e8fe74f0b7f9887e237f3d5b1cc",
+    "examples/dynamics_decay.py": "cbe9ecbbf0191a08c48d0a27cb35a1f58a53de88ab30c211a2dd6f43e6a30402",
+    "examples/dynamics_data.py": "08421ecb648309e4ba64044a0c82b01ac2c65cb2151b791769fb86c79d9d1a03",
+    "examples/dynamics_context.py": "02d20d451fceb677f6990e66bf3b09b8d99c46bda727b157f282623c2fd4194c",
+    "examples/dynamics_transfer.py": "f10599eb7ce525b48319b6f7590fae2ebbb610781f8d289b602a43dc2baaed4f",
+    "examples/dynamics_switch_score.py": "112e96c3e0bd8abec644c6d81b7d17d61448b31eea52236e6a229aa4dc5bc31b",
+    "examples/dynamics_d.py": "b3c1ec6d2ee6c56b66a4a9854235346e5e63020e9dee4b1f2dfa9fd8abb337ae",
+    "examples/dynamics_pilot.py": "9832c63ca71960f28c869eb637a785c8d911bff832399c1cf6a82bca7f83260f",
+    "examples/dynamics_calibrate.py": "ab47696e4578a8674c157c4d3414dca31af0db20ada8e0dd442f3ffd83955c4f",
+    "examples/dynamics_bc.py": "6bff75b4e46156e29434df65e0bd40e9f5e948c35699a5880ab2edaa2eaf5031",
+    "examples/dynamics_a.py": "b2287282cb70b11ebdfcf68f9bf77f08453e155cd24b3e6ca3007eaee0f9d7ca",
+    "examples/dynamics_preserve.py": "14a31772334977af2a54e167bb44228eeac73415b0d57f87e99ca12639be7c7a",
+    "examples/dynamics_paths.py": "0b2c4c07e2f445839cf272c88ef68003c74dada3f8283a0ffaf4952198cea2f2",
+    "examples/dynamics_expand.py": "7452c6fde7e068de7cf24bcd5a4b65dbbff1654bddb7ef36f3143ec08b12890e",
+    "examples/run_dynamics.sh": "1025c20d741269e396de692c841e0050eeb88ba6796b2f539b9e7565d57e5768",
+    "examples/try_gguf.sh": "ccef44359f0a38d3dd6aff3cff9e2cc20eb5d10acbc48b7272e6482abaf545dc"
+  },
+  "records": {
+    "readout.npz": "c19d8ea9bc1ff32cae6e50c8a5bf6943791675181c51b10a5e2f2856a761b46f",
+    "relay.npz": "5f369d1eae84f1e5d759a20ba6c14c077ea199c57abe59ac887dcbf563992d9a",
+    "fit.npz": "8f24c59c80422fb5eb98ce6722079ed5a68de87debf1968b77a88c7127ae8014",
+    "context.npz": "fb3c8d7e94fd2f9c7af241efc97ff351f8122f178d343eb4caf44bc916703062",
+    "balance.npz": "5c80e586624e896d0629ca0e39e9880e6c3f30a0bd5ea4200943bcd1e96e2809",
+    "sample.npz": "45f637429148229d21cc11b58c9b56ddf5ef5350e13e2bfe2876c1f588373416",
+    "base1.npz": "99d114260009e6aaa757ee9f83005963fb5027ffcfd93aa4dffee785220a2da3",
+    "base0.npz": "29d11daca41c1539e3e3f670a33c078359909af6b0c809f1ea232a2d78e97cf7",
+    "more.npz": "2f880b6ab54458ec0536080d89eb9dd66b4ad361869895d638d6fdca7e020da0",
+    "small.npz": "416c017c4445fd47fa6a10ae06d23367c23bf5ccf39345c6e7291678a1d90f3a",
+    "small-fit.json": "5436faf5992451058ecff5608e5e77e8895185a96df70abd4c01f15d5523b362",
+    "additional.json": "56ed6da9b63a52d2f1eb50144e270507af1b8545f8bb480a17b61e00ac5cb6a0",
+    "linked2-dev.json": "54266dfa3f3661b0eb687c536b30b2ea2cf3f6e1e690c87809236a6bd55bfc5d",
+    "decay-freeze.json": "d226fb053eee59004677b3b6a2815e43dfe251ac94e79e3bbf87bdfc4da46f65",
+    "balance-blind.json": "69755b0b0a04992890730830d90fd2bcfc73e6bf2d6881aa2ffb763e3eb49cf6",
+    "refined0native.json": "aa00a55bc795e7415a59a2ce118d3ea429d42adfe2e22d63fab41eb7a56ae0b7",
+    "AB-source.json": "bce3663c129462403c9cdfffefc90f7a52aa683c0cfe0c89f8704276b6d9e85f",
+    "constant-source.json": "57a9aa1445eec2605ee593490817d4ceea78353c0670a3a7e6a06f35be6b0358",
+    "unchanged-alpha-decay.json": "8e87cec806307c0a168fc3653c839e086cdc055fe512281e02d694685d1bf623",
+    "A1-dev.json": "368fc22f116fe15fb86308e7811dc4ff4a83e80c6bd3c336f028ef7b12bb3dcc",
+    "A0-dev.json": "2ee2d21023c513ef7ea808edd23ad85dc19957af9e41d82c5c357cddd8634359",
+    "one-dev.json": "676adae641594e8257b21c5bd8685ed4dc64a59fdbd7e4206e7559c67373a88a",
+    "A1-1-predictions.json": "8f1123b86c3f9c5b26434fc22edc050e10228555a7b0b86f367cd77534677a4a",
+    "balance-stock.json": "f8233fbfdde00e4c28436e5f8a4fe0d2237bf0a502d421f038c90fb48a6bc23a",
+    "threshold-dev.json": "f0b43d75c0acc754386088e20e496593454e804434d44a31b0dc34e67e2b1221",
+    "stock.json": "a41f7218aad89de45568a0dfd641cbc26b4be10c34e87f207b3e72d56f6056fe",
+    "native-meter.json": "711e18260dab35bde3285108103d8202c3b24a5bd3ebed835d86238266531a9e",
+    "D-blind.json": "dc21d8a9aa780f1e297a81fd3ecf47e43cd7c91701f79ba5168eff27c752efec",
+    "linked2-source.json": "0185055c6577fa9575545f85256566f2eda6aa60084fa79f15b13f37269a16b5",
+    "natural-linked2.json": "7be65ea53c1a42084c9f34c9d219ecd4b8ac9044eb87c6e5d1d0992106f32343",
+    "refined0.json": "b7a1cf9c34671ee7fd4f8d44daf0fab08352b90f76459dd5f977bf26ac6b1a1e",
+    "BC-report.json": "bf3bccc4d6fe5388c0534b205a77759faef3d98be1ffba2aeb4f8325490052a1",
+    "D-freeze.json": "10a07c3996d60c2caf7c50e21a2dbd35876ca8ecb269aa29e1a9286eb81d70dc",
+    "X-dev.json": "c51f42ad2ac5372ce08cf50ca345f3442fd420212739be91609501ce8a4c8fea",
+    "Y-dev.json": "f47068d43032182f9159b4ddc15fb4fabbbf7cf7c850c294a0f05c7ff2d6bdff",
+    "port-freeze.json": "1fb5049fded9d34f480969e65a115a46bf1c112038edc06b7b84291b731eb063",
+    "native-D.json": "c889ef2bd040c6a933773daeb57f125eb095b2e5b860491154cfb83f7c09a766",
+    "linked2-unrelated.json": "2aa396f92536eb3ebc65dc256c61206619bd4d4f51b7c41d6ad83099f7c4f9d4",
+    "A-freeze.json": "1eda248570ec1dc7d5c2178758ea025b6ee112ac3cdac97c1adbeaf8d3e30cdf",
+    "margins.json": "72fb66d1536f30ac50adde2ed999ca411ca3870c535ed98f75eed793eddbb502",
+    "A0-blind.json": "fe62e35a97f5ce28f754ac7c420e0d4add66acc1080413ce83833d88a718eb7e",
+    "A0-decay.json": "a5f3fd6448b9079b0d41e1e10fe4c2d03e1b30eaff1b0099989777cab8223f8f",
+    "AB-1-report.json": "8e5ed203261d014893a10ab1bd83bbf4af2c8b064bedad26f848c362d7aa7c34",
+    "refined1.json": "94d98fb328ed914afce191149c1e1010f82a617900c801161547818a1db36506",
+    "native-AB.json": "7c15e1d1e970bc7bb7090c337f3d2a543b939adbf58083f2fba78d7720b3aa25",
+    "A0-0-predictions.json": "d8fea4ce9f0a064d7b906870677419b4e1594a27b526dc05fb0dba8ddbd9c0ff",
+    "AB-1-predictions.json": "c57683023c8b5809d9a3ccfb36122d85bcfaf78c5ca3496ed3e543c20b187f04",
+    "D-report.json": "c3ab001dfe351b3aa65a24b12ff97785b53b5f599a564172887e900b7ab23376",
+    "BC-freeze.json": "faf20702692b4a0b1b9257ada4c31b24a39c790389034c7a6721a5c0c7d485ac",
+    "pilot1.json": "0f888dcb9583dcb1213a09a69dc9c276125359d0aeeebaadce6c7ec0c60f087a",
+    "balance-freeze.json": "dd97fdb8d36581d57108c0108cb3d7ff7e95707c5ffb63b435699f381a7b6848",
+    "natural-D.json": "4d1c9ae00bd48a50e370b43ea1b0538490411bc0a66bce98806aa8368d6ef67d",
+    "native-balance.json": "91a9ada33a6b651d00418f9bbb5ece468b8171bc877599fc76e151809eb27610",
+    "linked2-idle.json": "53b60fbe4674c5713913c3298694e1e90cf65f3c1f10ba4858adaf48c8899b49",
+    "allocation.json": "1843c369fbdec0b9f1792524b0e62b075a24ebf0a1ee8f03b3a14018f7b7e74a",
+    "A0-0-report.json": "5a969b45b03991abd18d51bdf5523e85b3640086f7a9d8c7570a1b1049e0b8eb",
+    "relay-fit.json": "d58657bb4c6821cb9a03ca202a2b091c83f0ca74bf5bd01419acd265f6247c17",
+    "pilot0.json": "4fd0fd44794e8bf0f8f7340c4b77df796f1e069d4bcf899c203cf47a19fc89b2",
+    "gain-dev.json": "358f560bc0298309e7666c827cdc3742d12f9c2252f2e20f9724c49939e2585d",
+    "context.json": "bf2158fb473ae3c299e1a9a5e6365b4a31e7e87acb0047bc8a37d499b4a28465",
+    "single-dev.json": "29c012de7ea3afad338c3bb84256f2f7af7f81055c0bd4ac6488db2569bf4d5e",
+    "one-blind.json": "50c812bcf7a2c2bb1a85d81f3b2f388346431df2bbf3393d500c35741d6c5ab6",
+    "original-dev.json": "3b498e4b4550d6f2b06b2f21cc7785355ba4fdbe3d1d700906738597b867635b",
+    "pulse2-source.json": "f4d1b4623e24b8dffff710b65b941cb899f64b469abf141f79f7e9a2c41dd7d3",
+    "native-linked2.json": "0d3b3db65dc3097ef67cef89a93e69cfd55c3fa1ee14964a60eaccea096ecf00",
+    "AB-0-predictions.json": "d8fea4ce9f0a064d7b906870677419b4e1594a27b526dc05fb0dba8ddbd9c0ff",
+    "native-base.json": "1b49d74abfa825fd7fb1870f50ad46ced32d2aec3202d0fb377463b8aa6a96b2",
+    "AB-0-report.json": "5a969b45b03991abd18d51bdf5523e85b3640086f7a9d8c7570a1b1049e0b8eb",
+    "native-A0.json": "616becab7fb738c7ede28f61bec6560f9ae4e66c196362b165dd5fc5931dac90",
+    "A1-blind.json": "a98f10a14201563b4106bd88a2c14e42546ef51e26dc0ab24603ec45818a5bf9",
+    "construction.json": "d7d3ac0469dbeb196bbfc3b545c55dee448f0244dd041d841badb146a22f3718",
+    "hysteretic-dev.json": "3d117759bd33eb3f14287e2dafa3d2684e4b5ca8abe1f26a6682a7ad095fa232",
+    "linked-dev.json": "cf64d210cf39f925b203eb81d30fa133d6b3bf2bcb57b08c1e66cf4dc1ad70e8",
+    "D-dev.json": "0446e8b9fc915943c89be7f3bc3179c1c9f0ce745b495cca38c6261aaa9ac23d",
+    "AB-blind.json": "8f0cc986cec82b0141185a381f5a1ff050257e4a9fa398ebfad14f511e5e45ae",
+    "sample-fit.json": "607a54504bf55b6f1a171434e1d7970746647cfc3c2ce7a7f71b68c9b0ed1e52",
+    "coexist.json": "4a4a9f23c5d06cacd84adbf86589f53f292026ee17d829e04a893f30db153537",
+    "silent-source.json": "8a81b71513ada7173e25074667b6d0623c30fc8dcf14f82cdae21a99664432f1",
+    "band-dev.json": "fad689794fb10367de3384e71e2a8d85367536f73eb50542fccfe941e9f878d5",
+    "port-blind.json": "de8c369e2d0e271ff80b1ea657c8d85688f199275a91a42c7c5b649fba39bfad",
+    "pulse2-dev.json": "a468befa47fcdf97c8829f3d42c56b82c425473792d1b004cb58394213b4d46b",
+    "pilot0native.json": "e0b87566e2debf3e9ef4a74a4a2b83e63a843b2a4a87ef32a6afb2a08deee492",
+    "ablated-source.json": "e754b60c31ec75bd75f5ed0e3f4d9b3c9a26ef156a5eb18e051b5e62b3264324",
+    "pulse-dev.json": "6dc43d25b399e075da72c4c603e2ec0528175a65babc697ff513940650c46392",
+    "linked2-reverse.json": "a4a486d7a20439fc4243842bdbdd00b27db8258fa39c834b220220b277a500e6",
+    "natural-freeze.json": "b7600d49ec377f1eabd9f3f4cbce95dfc2a12b4b9179272359dc5a77b6af03df",
+    "A1-1-report.json": "cb7de8960a575fee22c5f7919909f04bdc33427ccdf6196d703574902d6a128d",
+    "inventory/inventory.json": "4693ead3e55a181ee2f88a683056fad68d64c1d205f6ed9ba85637b39bb1c95d"
+  },
+  "decay": {
+    "A0": {
+      "trials": 20,
+      "within": 7,
+      "invalid": 5,
+      "median": 136.08777886306427,
+      "gate_median": 133.79749568158462,
+      "nrmse": 0.04705556786658967
+    },
+    "unchanged-alpha": {
+      "trials": 20,
+      "within": 2,
+      "invalid": 9,
+      "median": 282740.56838778453,
+      "gate_median": 247771.8255777502,
+      "nrmse": 0.07676162336937589
+    }
+  },
+  "controls": {
+    "AB-source": 0.00010420686671714513,
+    "ablated-source": 3.2763774942444014e-05,
+    "constant-source": 0.01841399064077108,
+    "silent-source": 0.09961153611531316,
+    "linked2-unrelated": 0.001588018915143291,
+    "linked2-reverse": 0.0,
+    "linked2-idle": 0.0
+  },
+  "failed_controls": [
+    "silent-source"
+  ],
+  "natural": {
+    "linked2": 20,
+    "D": 14
+  },
+  "native": {
+    "A0": {
+      "greedy": 6,
+      "trials": 6,
+      "kl": 0.0013082043218516626,
+      "max_margin_shift": 0.06941795349121094,
+      "max_replay_kl": 0.0006871771444745926,
+      "peak_state_movement": [
+        0.2735653800625032,
+        0.0035571066634780303
+      ]
+    },
+    "AB": {
+      "greedy": 6,
+      "trials": 6,
+      "kl": 0.0015121731499008022,
+      "max_margin_shift": 0.39658355712890625,
+      "max_replay_kl": 0.0013913477274256278,
+      "peak_state_movement": [
+        0.2735653800625032,
+        0.26347746594876287
+      ]
+    },
+    "linked2": {
+      "greedy": 5,
+      "trials": 6,
+      "kl": 0.0033184780154540843,
+      "max_margin_shift": 0.299407958984375,
+      "max_replay_kl": 0.002604146462757806,
+      "peak_state_movement": [
+        0.2735653800625032,
+        0.29271322168197683
+      ]
+    },
+    "D": {
+      "greedy": 4,
+      "trials": 6,
+      "kl": 0.011181394455086216,
+      "max_margin_shift": 0.42444419860839844,
+      "max_replay_kl": 0.0004240496515352313,
+      "peak_state_movement": [
+        0.2735653800625032,
+        5.758041332626362e-07
+      ]
+    },
+    "meter": {
+      "greedy": 0,
+      "trials": 6,
+      "kl": 32.92984270967404,
+      "max_margin_shift": 0.3622589111328125,
+      "max_replay_kl": 24.322453924333747,
+      "peak_state_movement": [
+        0.2735653800625032,
+        5.758041332626362e-07
+      ]
+    },
+    "balance": {
+      "greedy": 6,
+      "trials": 6,
+      "kl": 0.001741490582622054,
+      "max_margin_shift": 0.12706375122070312,
+      "max_replay_kl": 0.0013288049117930086,
+      "peak_state_movement": [
+        0.2735653800625032,
+        0.0035545409242662765
+      ]
+    }
+  },
+  "ports": {
+    "balance": {
+      "stock": 6,
+      "stock_trials": 6,
+      "swaps": 12,
+      "swap_trials": 12
+    },
+    "meter": {
+      "stock": 3,
+      "stock_trials": 6,
+      "swaps": 8,
+      "swap_trials": 12
+    }
+  },
+  "coexist": {
+    "matched": 8,
+    "total": 8,
+    "max_coordinate": 0.29442405700683594
+  }
+}

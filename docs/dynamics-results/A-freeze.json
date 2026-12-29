@@ -1,0 +1,269 @@
+{
+  "ensembles": [
+    {
+      "text": "Tulips bloomed.\nThe bell stops.\nThe bell stops.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nA child looked out the window.\n",
+      "levels": [
+        -2,
+        -2
+      ]
+    },
+    {
+      "text": "The wind changed.\nThe observation contradicts the hypothesis.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        -1,
+        0
+      ]
+    },
+    {
+      "text": "An old book.\nThe bell rings.\nThe bell rings.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        0,
+        2
+      ]
+    },
+    {
+      "text": "Laundry day.\nThe observation supports the hypothesis.\nThe bell stops.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        1,
+        -1
+      ]
+    },
+    {
+      "text": "A light came on.\nThe bell rings.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nA child looked out the window.\n",
+      "levels": [
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Late in June.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe bell stops.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        -2,
+        -1
+      ]
+    },
+    {
+      "text": "She packed a bag.\nThe bell rings.\nThe observation contradicts the hypothesis.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        -1,
+        1
+      ]
+    },
+    {
+      "text": "A train passed.\nThe bell stops.\nThe bell stops.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        0,
+        -2
+      ]
+    },
+    {
+      "text": "The woods were dark.\nThe observation supports the hypothesis.\nA child looked out the window.\nA child looked out the window.\n",
+      "levels": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "At the mill.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe bell rings.\nThe bell rings.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "Boots by the door.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        -2,
+        0
+      ]
+    },
+    {
+      "text": "They sailed east.\nThe observation contradicts the hypothesis.\nThe bell rings.\nThe bell rings.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        -1,
+        2
+      ]
+    },
+    {
+      "text": "A short delay.\nThe bell stops.\nA child looked out the window.\nA child looked out the window.\nA child looked out the window.\n",
+      "levels": [
+        0,
+        -1
+      ]
+    },
+    {
+      "text": "A distant port.\nThe observation supports the hypothesis.\nThe bell rings.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        1,
+        1
+      ]
+    },
+    {
+      "text": "Cows grazed.\nThe bell stops.\nThe bell stops.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        2,
+        -2
+      ]
+    },
+    {
+      "text": "The horse slept.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe bell rings.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        -2,
+        1
+      ]
+    },
+    {
+      "text": "Coffee after lunch.\nThe bell stops.\nThe bell stops.\nThe observation contradicts the hypothesis.\nA child looked out the window.\nA child looked out the window.\nA child looked out the window.\nA child looked out the window.\nA child looked out the window.\nA child looked out the window.\n",
+      "levels": [
+        -1,
+        -2
+      ]
+    },
+    {
+      "text": "We drove north.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Two red apples.\nThe bell rings.\nThe bell rings.\nThe observation supports the hypothesis.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The bakery closed.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe bell stops.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        2,
+        -1
+      ]
+    },
+    {
+      "text": "A cool night.\nThe observation supports the hypothesis.\nThe bell stops.\nWe ate soup and told stories by the fire.\nWe ate soup and told stories by the fire.\nThe observation contradicts the hypothesis.\nThe bell rings.\nA child looked out the window.\n",
+      "levels": [
+        null,
+        null
+      ]
+    },
+    {
+      "text": "A lighthouse.\nThe observation contradicts the hypothesis.\nThe bell rings.\nThe observation supports the hypothesis.\nThe bell stops.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        null,
+        null
+      ]
+    },
+    {
+      "text": "Heavy traffic.\nThe observation supports the hypothesis.\nThe bell stops.\nShe folded the paper and put it in a drawer.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe bell rings.\nThe bell stops.\nThere was little to see along the trail except for a few tall pines.\n",
+      "levels": [
+        null,
+        null
+      ]
+    },
+    {
+      "text": "Music played.\nThe observation contradicts the hypothesis.\nThe bell rings.\nA child looked out the window.\nA child looked out the window.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe bell rings.\nThe bell stops.\nShe folded the paper and put it in a drawer.\n",
+      "levels": [
+        null,
+        null
+      ]
+    },
+    {
+      "text": "I found a pen.\nThe observation supports the hypothesis.\nThe bell stops.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe bell stops.\nThe bell rings.\nA child looked out the window.\n",
+      "levels": [
+        null,
+        null
+      ]
+    },
+    {
+      "text": "Bread and jam.\nThere was little to see along the trail except for a few tall pines.\nWe ate soup and told stories by the fire.\n",
+      "levels": [
+        null,
+        null
+      ]
+    }
+  ],
+  "calibration": "geometric gate mean, median signed innovation over first five development histories",
+  "models": [
+    {
+      "retention": 0.9946652596613275,
+      "gain": 0.26100167195330726,
+      "event_loss": 0.0,
+      "equilibrium": 0.0
+    },
+    {
+      "retention": 0.9946168725311769,
+      "gain": 0.24799130610847742,
+      "event_loss": 0.0,
+      "equilibrium": 0.0
+    }
+  ],
+  "requirements": [
+    {
+      "kind": "accumulate",
+      "source": "+-",
+      "target": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "parameters": {
+        "gain": 0.25,
+        "operating_range": [
+          -0.65,
+          0.65
+        ]
+      },
+      "tolerances": {
+        "max_nrmse": 0.15,
+        "min_direction": 0.9
+      }
+    },
+    {
+      "kind": "accumulate",
+      "source": "UD",
+      "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "parameters": {
+        "gain": 0.25,
+        "operating_range": [
+          -0.65,
+          0.65
+        ]
+      },
+      "tolerances": {
+        "max_nrmse": 0.15,
+        "min_direction": 0.9
+      }
+    }
+  ],
+  "decay": [
+    {
+      "kind": "decay",
+      "source": "token",
+      "target": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "parameters": {
+        "half_life_tokens": 128,
+        "equilibrium": 0.0
+      },
+      "tolerances": {
+        "relative_error": 0.25
+      }
+    },
+    {
+      "kind": "decay",
+      "source": "token",
+      "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "parameters": {
+        "half_life_tokens": 128,
+        "equilibrium": 0.0
+      },
+      "tolerances": {
+        "relative_error": 0.25
+      }
+    }
+  ],
+  "minimum_level_accuracy": 0.9,
+  "level_rule": "nearest nominal quarter unit at last event (zero if no events uses terminal), require ordered medians",
+  "decay_rule": "median signed log endpoint half-life from last event to end for nonzero level trials, nondecay counts as infinity",
+  "adapters": {
+    "A0": "4cf4d27dd73feae66c8af63e07f86226bd7f3910a510bac3f99609d9a92a6f08",
+    "A1": "b772dea3d396d885b6325cc7e750a78493752f65223974511cca54d9db587880",
+    "AB": "6717dc1e2a9ca97446a4f0e2deaf6c1f1ec3c98b037ff12440f0e2bc58a4095a"
+  }
+}

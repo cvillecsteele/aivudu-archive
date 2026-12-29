@@ -1,0 +1,32 @@
+{
+  "calibration generation": {
+    "runs": 2,
+    "seconds": 148.5119058340788,
+    "tokens": 22639.0
+  },
+  "activation capture": {
+    "runs": 6,
+    "seconds": 287.8675077506341,
+    "tokens": 120196.0
+  },
+  "development divergence": {
+    "runs": 2,
+    "seconds": 389.7684946269728,
+    "tokens": 116970.0
+  },
+  "development generation": {
+    "runs": 19,
+    "seconds": 1272.3847275846638,
+    "tokens": 226032.0
+  },
+  "composition": {
+    "runs": 57,
+    "seconds": 1296.431227044668,
+    "tokens": 594543.0
+  },
+  "verification": {
+    "runs": 16,
+    "seconds": 1193.5884533328936,
+    "tokens": 235140.0
+  }
+}

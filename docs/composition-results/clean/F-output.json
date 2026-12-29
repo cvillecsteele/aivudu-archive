@@ -1,0 +1,36 @@
+{
+  "sha256": "bca25584333a874a559f8f92aabb899ab2eabefb9cf3d9234ad02d8ce7d24699",
+  "bytes": 724000,
+  "projections": {
+    "blk.37.attn_qkv_gate.weight": {
+      "rank": 4,
+      "active": 4,
+      "nonzero": 8201
+    },
+    "blk.37.ssm_beta_alpha.weight": {
+      "rank": 4,
+      "active": 2,
+      "nonzero": 8194
+    },
+    "blk.37.ssm_out.weight": {
+      "rank": 4,
+      "active": 1,
+      "nonzero": 2049
+    },
+    "blk.38.attn_qkv_gate.weight": {
+      "rank": 4,
+      "active": 4,
+      "nonzero": 8201
+    },
+    "blk.38.ssm_beta_alpha.weight": {
+      "rank": 4,
+      "active": 2,
+      "nonzero": 8194
+    },
+    "blk.38.ssm_out.weight": {
+      "rank": 4,
+      "active": 1,
+      "nonzero": 2049
+    }
+  }
+}

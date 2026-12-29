@@ -1,0 +1,25 @@
+{
+  "adapter": "89cf22722bb60248fc0e7e87ed98885dbf41ad97d1f2203b9aad68aef48d4b13",
+  "suite": "9d5c933a6c5d2e7d868ead4cdd5fe4064b928cbacef7caf0ff7739ccfc226d22",
+  "read_lengths": [
+    0,
+    16,
+    64,
+    256,
+    1024
+  ],
+  "pairs": 20,
+  "control_limit": 12,
+  "exact": [
+    14778,
+    11855,
+    248046
+  ],
+  "ablations": [
+    "set",
+    "reset",
+    "reader",
+    "output"
+  ],
+  "primary": "history, near, incremental, pair originals, retention; report later turns separately"
+}

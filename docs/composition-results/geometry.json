@@ -1,0 +1,67 @@
+[
+  {
+    "register": {
+      "layer": 38,
+      "head": 29,
+      "value": 65,
+      "key": 73
+    },
+    "tokens": 170,
+    "decay": 0.9995265204064215,
+    "native": 0.9583104104512494,
+    "directed": 0.0045378476201589,
+    "native_occupancy": 0.00022081986758692713
+  },
+  {
+    "register": {
+      "layer": 38,
+      "head": 29,
+      "value": 65,
+      "key": 33
+    },
+    "tokens": 170,
+    "decay": 0.9995265204064215,
+    "native": 0.8820613064478913,
+    "directed": 0.882160705417226,
+    "native_occupancy": 0.0005370457823029179
+  },
+  {
+    "register": {
+      "layer": 38,
+      "head": 0,
+      "value": 58,
+      "key": 92
+    },
+    "tokens": 170,
+    "decay": 0.9776194368336322,
+    "native": 0.4701490833075385,
+    "directed": 0.4701490833075385,
+    "native_occupancy": 0.0030647389307044887
+  },
+  {
+    "register": {
+      "layer": 37,
+      "head": 8,
+      "value": 94,
+      "key": 87
+    },
+    "tokens": 170,
+    "decay": 0.9995015941390049,
+    "native": 0.8684160303404178,
+    "directed": 0.8684160303404178,
+    "native_occupancy": 0.0031121711289554075
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 14,
+      "value": 1,
+      "key": 106
+    },
+    "tokens": 170,
+    "decay": 0.976400963327588,
+    "native": 0.9397805354230631,
+    "directed": 0.9397805354230631,
+    "native_occupancy": 0.0004911435724906818
+  }
+]

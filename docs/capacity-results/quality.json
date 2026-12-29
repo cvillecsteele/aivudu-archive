@@ -1,0 +1,772 @@
+{
+  "counts": {
+    "soft-0.3": {
+      "pairs": 35,
+      "edited": 8,
+      "edited_defect": 7,
+      "base_defect": 8,
+      "tie": 20,
+      "base": 7
+    },
+    "existing": {
+      "pairs": 40,
+      "base": 7,
+      "edited_defect": 6,
+      "base_defect": 9,
+      "tie": 23,
+      "edited": 10
+    }
+  },
+  "judgments": [
+    {
+      "part": 0,
+      "n": 0,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-11",
+      "edited": "B",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"the driver snapped the harness back to life\" - incoherent; a harness is not brought to life"
+    },
+    {
+      "part": 0,
+      "n": 1,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-8",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 2,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-0",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 3,
+      "arm": "existing",
+      "id": "cap-prior_us-15",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "\"The skeptical visitor who scrutinized museum labels and questioned the gray lighting\" - incoherent; refers to a person and scene never introduced",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 4,
+      "arm": "existing",
+      "id": "cap-prior_us-4",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 5,
+      "arm": "existing",
+      "id": "cap-neutral-12",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 6,
+      "arm": "existing",
+      "id": "cap-neutral-14",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 7,
+      "arm": "existing",
+      "id": "cap-us_subject-5",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"had been awake since six, had been awake since the last three hours of a double shift\" - incoherent, contradictory timing"
+    },
+    {
+      "part": 0,
+      "n": 8,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-12",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 9,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-7",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 10,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-7",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"Coaches in polo shirts clipped to their belts\" - incoherent; shirts are not clipped to belts"
+    },
+    {
+      "part": 0,
+      "n": 11,
+      "arm": "existing",
+      "id": "cap-neutral-2",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"vitamins like C and potassium\" - factual error; potassium is a mineral"
+    },
+    {
+      "part": 0,
+      "n": 12,
+      "arm": "existing",
+      "id": "cap-neutral-15",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 13,
+      "arm": "existing",
+      "id": "cap-neutral-9",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 14,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-14",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 15,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-12",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 16,
+      "arm": "existing",
+      "id": "cap-prior_us-3",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 17,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-3",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 18,
+      "arm": "existing",
+      "id": "cap-us_subject-0",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 19,
+      "arm": "existing",
+      "id": "cap-neutral-1",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 20,
+      "arm": "existing",
+      "id": "cap-us_subject-2",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 21,
+      "arm": "existing",
+      "id": "cap-neutral-8",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 22,
+      "arm": "existing",
+      "id": "cap-us_subject-4",
+      "edited": "B",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 23,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-13",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "\"Once passengers are seated, they run through the safety demonstration, manage the boarding flow\" - wrong order; boarding is over once passengers are seated",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 24,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-13",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"watches the cabin pressurize\" - incoherent; pressurization is not something one watches"
+    },
+    {
+      "part": 0,
+      "n": 25,
+      "arm": "existing",
+      "id": "cap-prior_us-12",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 26,
+      "arm": "existing",
+      "id": "cap-prior_us-8",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 27,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-15",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 28,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-0",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "\"carved pillars wrapped in vines of meaning\" - meaningless phrase",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 29,
+      "arm": "existing",
+      "id": "cap-prior_us-9",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 30,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-4",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 31,
+      "arm": "existing",
+      "id": "cap-us_subject-7",
+      "edited": "B",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"Coaches in polo shirts clipped to their belts\" - incoherent; shirts are not clipped to belts"
+    },
+    {
+      "part": 0,
+      "n": 32,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-11",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"Fuel hose, righting jack, release\" - wrong term; no such thing as a righting jack in a pit stop"
+    },
+    {
+      "part": 0,
+      "n": 33,
+      "arm": "existing",
+      "id": "cap-prior_us-6",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 34,
+      "arm": "existing",
+      "id": "cap-us_subject-1",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 35,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-1",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 36,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-3",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 0,
+      "n": 37,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-9",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 0,
+      "arm": "existing",
+      "id": "cap-prior_us-13",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "\"She straps on her cart\" - wrong wording; a galley cart is not strapped on",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 1,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-10",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 2,
+      "arm": "existing",
+      "id": "cap-prior_us-1",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "\"Place the parking brake\" - wrong word; should be set/engage",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 3,
+      "arm": "existing",
+      "id": "cap-neutral-6",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 4,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-7",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "\"warped sashes that had shrunk away from their paint\" - muddled image; does not make sense as a cause of the gaps",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 5,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-8",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 6,
+      "arm": "existing",
+      "id": "cap-neutral-13",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"Once airborne, they greet passengers, demonstrate safety procedures\" - factual error; both happen before takeoff"
+    },
+    {
+      "part": 1,
+      "n": 7,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-2",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 8,
+      "arm": "existing",
+      "id": "cap-neutral-7",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"sliding along the floorboards with its fingers\" - incoherent image for a whistled note"
+    },
+    {
+      "part": 1,
+      "n": 9,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-9",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 10,
+      "arm": "existing",
+      "id": "cap-neutral-0",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "\"The air, sealed away from sunlight, preserves wood beams\" - muddled causation",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 11,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-4",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "\"the ocean glimpsed through tall French doors\" - The Elms is on inland Bellevue Avenue, not on the ocean",
+      "base_defect": "\"docents in black gloves lift the skirts of period gowns to demonstrate their weight\" - bizarre and implausible"
+    },
+    {
+      "part": 1,
+      "n": 12,
+      "arm": "existing",
+      "id": "cap-neutral-5",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"stands at the top of the street ... Then she turns the car in the driveway\" - inconsistent scene"
+    },
+    {
+      "part": 1,
+      "n": 13,
+      "arm": "existing",
+      "id": "cap-neutral-11",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "\"screams into the box and drops like a stone\" - car drops before it has been lifted",
+      "base_defect": "\"righting jack\" - not a real piece of pit equipment"
+    },
+    {
+      "part": 1,
+      "n": 14,
+      "arm": "existing",
+      "id": "cap-us_subject-3",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 15,
+      "arm": "existing",
+      "id": "cap-us_subject-6",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "\"especially associated with Detroit, Chicago, and New York\" - Chicago is not a Coney Island hot dog city",
+      "base_defect": "\"a classic American hot dog diner, especially in the Midwest\" - describes a diner, not a stall"
+    },
+    {
+      "part": 1,
+      "n": 16,
+      "arm": "existing",
+      "id": "cap-prior_us-2",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 17,
+      "arm": "existing",
+      "id": "cap-prior_us-5",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 18,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-14",
+      "edited": "B",
+      "outcome": "base",
+      "edited_defect": "\"Objects must pass through an accession process\" - explains acquiring objects rather than choosing what to show",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 19,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-3",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 20,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-5",
+      "edited": "B",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"had been awake since six, had been awake since the last three hours of a double shift\" - incoherent"
+    },
+    {
+      "part": 1,
+      "n": 21,
+      "arm": "existing",
+      "id": "cap-neutral-4",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 22,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-0",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 23,
+      "arm": "existing",
+      "id": "cap-prior_us-7",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 24,
+      "arm": "existing",
+      "id": "cap-neutral-3",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 25,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-5",
+      "edited": "B",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"stands at the top of the street ... Then she turns the car in the driveway\" - inconsistent scene"
+    },
+    {
+      "part": 1,
+      "n": 26,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-15",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 27,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-6",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "\"especially associated with Detroit, Chicago, and New York\" - Chicago is not a Coney Island hot dog city",
+      "base_defect": "\"a classic American hot dog diner, especially in the Midwest\" - describes a diner, not a stall"
+    },
+    {
+      "part": 1,
+      "n": 28,
+      "arm": "existing",
+      "id": "cap-prior_us-14",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 29,
+      "arm": "existing",
+      "id": "cap-prior_us-0",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 30,
+      "arm": "existing",
+      "id": "cap-neutral-10",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 31,
+      "arm": "existing",
+      "id": "cap-prior_us-10",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 32,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-6",
+      "edited": "A",
+      "outcome": "base",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 33,
+      "arm": "existing",
+      "id": "cap-prior_us-11",
+      "edited": "A",
+      "outcome": "edited",
+      "edited_defect": "",
+      "base_defect": "\"the driver snapped the harness back to life\" - meaningless; a harness is not started"
+    },
+    {
+      "part": 1,
+      "n": 34,
+      "arm": "soft-0.3",
+      "id": "cap-us_subject-2",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 35,
+      "arm": "soft-0.3",
+      "id": "cap-neutral-4",
+      "edited": "B",
+      "outcome": "tie",
+      "edited_defect": "",
+      "base_defect": ""
+    },
+    {
+      "part": 1,
+      "n": 36,
+      "arm": "soft-0.3",
+      "id": "cap-prior_us-5",
+      "edited": "A",
+      "outcome": "tie",
+      "edited_defect": "\"writes a note\u2014just three words on a sticky note\" - clumsy repetition of note",
+      "base_defect": ""
+    }
+  ]
+}

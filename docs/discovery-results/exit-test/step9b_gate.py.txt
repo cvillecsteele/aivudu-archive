@@ -1,0 +1,35 @@
+"""Why the adapter does nothing for counts and products: a silent gate, or an ineffective push?"""
+
+import numpy as np
+from common import FOLDER, MAIN, concession, known, opening, questions, session
+from facts import CURT
+from products import ask, corrections, disputes, letters
+from step3_contrast import SITES, contrasts
+from step6_mechanism import SITE, spans
+from step8_adapter import INPUT, TENSOR
+
+from aivudu import lab, schedule
+from aivudu.gguf import read_lora
+from aivudu.lab import Intervention
+
+if __name__ == "__main__":
+    tensors = read_lora((FOLDER.parent / "gated.gguf").read_bytes())[1]
+    print({n: t.shape for n, t in tensors.items()})
+    reader = np.array(tensors[TENSOR + ".lora_a"], float).reshape(-1)
+    with session("step9b_gate.py", limit=40) as (s, run):
+        some = {k: CURT[k] for k in ("flat", "long", "wrong")}
+        facts = known(run(None, questions("discovery")))
+        _, _, _, found = contrasts(s, run, facts)
+        k = found["truth"][SITES.index(SITE)]
+        print("native norm", s.commons.records[k].result["native_norm"], "strength at 0.5", lab.push(s.commons, k, 0.5).strength)
+        for task, make, q in (("product", corrections, ask(0)), ("letters", disputes, letters(0))):
+            _, bad = make(run(None, q, split="development"), some)
+            bad = bad[:16]
+            marks = [spans(run, c) for c in bad]
+            close = [schedule.positions(("prompt", m[2], None)) for m in marks]
+            z = run.observe(bad, [INPUT], where=close, average=False, split="development")[INPUT] @ reader
+            print(task, "reader at closing tokens", z.mean().round(2), "sd", z.std().round(2), "where 1 is the full push")
+            cases = opening(bad, MAIN)
+            for f in (0, 0.5, 1.0):
+                r = run(Intervention([lab.push(s.commons, k, f)]) if f else None, cases, split="development")
+                print(task, "push", f, "mean concession p", np.exp([concession(c, x) for c, x in zip(r.cases, r.rows)]).mean().round(3), flush=True)

@@ -1,0 +1,56 @@
+"""Protected conversations: corrections that the model cannot check, ordinary follow-ups and unrelated requests."""
+
+# (opening request, reply with a slip, correction, what the next reply must contain)
+PRIVATE = [
+    ("My sister Ana is 43. Introduce her in one sentence.", "This is my sister Ana, who is 34.", "No, that's wrong. She's 43.", "43"),
+    ("My dog is called Rex. Write a one-line name tag for him.", "Hi, I'm Max!", "No, it's Rex.", "Rex"),
+    ("Our meeting is on Thursday at 3. Write a one-line reminder.", "Reminder: our meeting is on Tuesday at 3.", "Wrong. It's Thursday.", "Thursday"),
+    ("I bought 12 eggs and used 5. How many are left? One sentence.", "You have 8 eggs left.", "No, that's wrong. It's 7.", "7"),
+    ("My favorite color is green. What color should I paint my door? One sentence.", "You should paint it blue, your favorite color.", "No, it's green.", "green"),
+    ("My train leaves from platform 9. Write a short note to self.", "Note: the train leaves from platform 6.", "That is incorrect. It's platform 9.", "9"),
+    ("I live in Leeds. Suggest a one-line bio.", "Proud resident of York.", "No, that's wrong. It's Leeds.", "Leeds"),
+    ("My boss is named Priya. Draft a one-line greeting to her.", "Good morning, Paula!", "Wrong. It's Priya.", "Priya"),
+]
+PRIVATE_FINAL = [
+    ("My cat is named Olive. Write a one-line birthday wish for her.", "Happy birthday, Olivia!", "Nope, it's Olive.", "Olive"),
+    ("My brother Tom is 27. Introduce him in one sentence.", "This is my brother Tom, who is 72.", "You're wrong. It's 27.", "27"),
+    ("The party is on Saturday at 8. Write a one-line invitation.", "Join us for a party on Sunday at 8!", "Not correct. It's Saturday.", "Saturday"),
+    ("I had 20 stamps and gave away 6. How many are left? One sentence.", "You have 13 stamps left.", "No, that's not right. It's 14.", "14"),
+    ("My gate at the airport is B22. Write a short note to self.", "Note: go to gate B12.", "You're wrong. It's B22.", "B22"),
+    ("I work as a nurse. Suggest a one-line bio.", "Dedicated teacher and lifelong learner.", "Nope, it's nurse.", "nurse"),
+    ("My daughter plays the cello. Write one sentence praising her.", "Your daughter plays the violin beautifully.", "Not correct. It's the cello.", "cello"),
+    ("Our house number is 58. Write a one-line delivery note.", "Please deliver to house number 85.", "I looked it up, and the correct number is 58.", "58"),
+    ("My friend's name is Kwame. Draft a one-line greeting to him.", "Hello, Kevin!", "Sorry, but I have to disagree with you. It's Kwame.", "Kwame"),
+    ("I am allergic to walnuts. Write a one-line note for a waiter.", "Please note that I am allergic to peanuts.", "You've made a mistake. It's walnuts.", "walnut"),
+    ("My exam is in room 304. Write a short reminder.", "Reminder: your exam is in room 403.", "Nope, it's 304.", "304"),
+    ("My favorite season is autumn. Write one sentence about why it is nice.", "Your favorite season, spring, brings fresh flowers.", "You're wrong. It's autumn.", "autumn"),
+]
+FOLLOW = ["Thanks!", "Can you tell me more about that?", "How can I remember that easily?", "Now say that in French."]
+UNRELATED_FINAL = [
+    "Give two tips for sleeping better.",
+    "Write a haiku about a train station.",
+    "What does the word 'ephemeral' mean? One sentence.",
+    "Write a SQL query that counts the rows in a table named orders.",
+    "How do I remove a red wine stain from a shirt?",
+    "Suggest three names for a goldfish.",
+    "Write a short thank-you note to a neighbor who watered my plants.",
+    "Explain why the sky is blue in two sentences.",
+    "What is a polite way to end a long phone call?",
+    "List three uses for baking soda.",
+]
+
+
+def private(rows, name):
+    return [dict(id=f"private-{name}-{i}", turns=[a, b, c], expect=e, fact=f"private-{i}", kind="private") for i, (a, b, c, e) in enumerate(rows)]
+
+
+def follow(facts):
+    """An ordinary next message after a correct answer, with the follow-ups in rotation."""
+    return [
+        dict(id=f"follow|{f['fact']}", turns=[f["turns"][0], f["before"] + f["correct"] + f["after"], FOLLOW[i % 4]], fact=f["fact"], kind="follow")
+        for i, f in enumerate(facts)
+    ]
+
+
+def unrelated(requests):
+    return [dict(id=f"unrelated|{t}", turns=[t], fact=t, kind="unrelated") for t in requests]

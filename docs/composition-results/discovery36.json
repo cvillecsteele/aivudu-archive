@@ -1,0 +1,275 @@
+[
+  {
+    "register": {
+      "layer": 36,
+      "head": 14,
+      "value": 1,
+      "key": 106
+    },
+    "mean_log_decay": -0.00021594621648546308,
+    "key_isolation": 5.60629940032959,
+    "value_isolation": 12.124492645263672,
+    "value_sd": 0.016703130677342415,
+    "output_sd": 0.031019894406199455
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 30,
+      "value": 75,
+      "key": 106
+    },
+    "mean_log_decay": -0.00046293213381431997,
+    "key_isolation": 5.60629940032959,
+    "value_isolation": 10.218612670898438,
+    "value_sd": 0.033846549689769745,
+    "output_sd": 0.06815962493419647
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 16,
+      "value": 124,
+      "key": 77
+    },
+    "mean_log_decay": -0.0004711143556050956,
+    "key_isolation": 7.556080341339111,
+    "value_isolation": 0.1273443102836609,
+    "value_sd": 0.034282390028238297,
+    "output_sd": 0.09936871379613876
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 8,
+      "value": 76,
+      "key": 15
+    },
+    "mean_log_decay": -0.0007487614639103413,
+    "key_isolation": 9.146224975585938,
+    "value_isolation": 0.12774212658405304,
+    "value_sd": 0.03320708125829697,
+    "output_sd": 0.10348130762577057
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 24,
+      "value": 43,
+      "key": 15
+    },
+    "mean_log_decay": -0.0008059709798544645,
+    "key_isolation": 9.146224975585938,
+    "value_isolation": 0.10098176449537277,
+    "value_sd": 0.03498446196317673,
+    "output_sd": 0.06939417123794556
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 1,
+      "value": 3,
+      "key": 67
+    },
+    "mean_log_decay": -0.0008495722431689501,
+    "key_isolation": 6.403518199920654,
+    "value_isolation": 2.136385202407837,
+    "value_sd": 0.025414053350687027,
+    "output_sd": 0.05599072575569153
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 17,
+      "value": 100,
+      "key": 67
+    },
+    "mean_log_decay": -0.0009006793261505663,
+    "key_isolation": 6.403518199920654,
+    "value_isolation": 1.043334722518921,
+    "value_sd": 0.014376006089150906,
+    "output_sd": 0.09384174644947052
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 27,
+      "value": 18,
+      "key": 94
+    },
+    "mean_log_decay": -0.0009294929914176464,
+    "key_isolation": 10.741867065429688,
+    "value_isolation": 0.1562919020652771,
+    "value_sd": 0.031761229038238525,
+    "output_sd": 0.12644177675247192
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 29,
+      "value": 99,
+      "key": 80
+    },
+    "mean_log_decay": -0.000977273564785719,
+    "key_isolation": 13.620444297790527,
+    "value_isolation": 0.09755827486515045,
+    "value_sd": 0.032988689839839935,
+    "output_sd": 0.13508348166942596
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 13,
+      "value": 115,
+      "key": 80
+    },
+    "mean_log_decay": -0.0011132033541798592,
+    "key_isolation": 13.620444297790527,
+    "value_isolation": 0.14839941263198853,
+    "value_sd": 0.031741511076688766,
+    "output_sd": 0.11373521387577057
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 28,
+      "value": 51,
+      "key": 24
+    },
+    "mean_log_decay": -0.0015562905464321375,
+    "key_isolation": 28.42296028137207,
+    "value_isolation": 13.84273910522461,
+    "value_sd": 0.013639277778565884,
+    "output_sd": 0.05078241601586342
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 4,
+      "value": 123,
+      "key": 108
+    },
+    "mean_log_decay": -0.004311041906476021,
+    "key_isolation": 15.784866333007812,
+    "value_isolation": 9.543336868286133,
+    "value_sd": 0.03497832268476486,
+    "output_sd": 0.11327814310789108
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 15,
+      "value": 102,
+      "key": 24
+    },
+    "mean_log_decay": -0.01458105631172657,
+    "key_isolation": 18.653615951538086,
+    "value_isolation": 10.303665161132812,
+    "value_sd": 0.02459564618766308,
+    "output_sd": 0.12169542163610458
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 9,
+      "value": 58,
+      "key": 4
+    },
+    "mean_log_decay": -0.015292339958250523,
+    "key_isolation": 9.490409851074219,
+    "value_isolation": 26.843990325927734,
+    "value_sd": 0.024312051013112068,
+    "output_sd": 0.0319017730653286
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 25,
+      "value": 62,
+      "key": 4
+    },
+    "mean_log_decay": -0.01682017743587494,
+    "key_isolation": 9.490409851074219,
+    "value_isolation": 10.224624633789062,
+    "value_sd": 0.012634827755391598,
+    "output_sd": 0.13398699462413788
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 10,
+      "value": 9,
+      "key": 24
+    },
+    "mean_log_decay": -0.018247323110699654,
+    "key_isolation": 26.229021072387695,
+    "value_isolation": 26.421566009521484,
+    "value_sd": 0.0329803042113781,
+    "output_sd": 0.11572941392660141
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 31,
+      "value": 108,
+      "key": 24
+    },
+    "mean_log_decay": -0.018808431923389435,
+    "key_isolation": 18.653615951538086,
+    "value_isolation": 15.495170593261719,
+    "value_sd": 0.017671644687652588,
+    "output_sd": 0.1350330114364624
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 23,
+      "value": 98,
+      "key": 32
+    },
+    "mean_log_decay": -0.031744860112667084,
+    "key_isolation": 23.751590728759766,
+    "value_isolation": 9.559687614440918,
+    "value_sd": 0.01905340515077114,
+    "output_sd": 0.1268923580646515
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 7,
+      "value": 25,
+      "key": 32
+    },
+    "mean_log_decay": -0.03252403438091278,
+    "key_isolation": 23.751590728759766,
+    "value_isolation": 10.261090278625488,
+    "value_sd": 0.017776397988200188,
+    "output_sd": 0.1273244321346283
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 12,
+      "value": 111,
+      "key": 24
+    },
+    "mean_log_decay": -3.2417025566101074,
+    "key_isolation": 28.42296028137207,
+    "value_isolation": 0.6635764837265015,
+    "value_sd": 0.025052199140191078,
+    "output_sd": 0.09789499640464783
+  },
+  {
+    "register": {
+      "layer": 36,
+      "head": 26,
+      "value": 5,
+      "key": 24
+    },
+    "mean_log_decay": -3.9924771785736084,
+    "key_isolation": 26.229021072387695,
+    "value_isolation": 9.96579647064209,
+    "value_sd": 0.025733215734362602,
+    "output_sd": 0.06546302139759064
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "calibration": [
+    {
+      "text": "Today.\nThe observation supports the hypothesis.\n",
+      "patch": null,
+      "before": 0.2472891635261476,
+      "after": 0.22656580084292766,
+      "port": 11.631307601928711
+    },
+    {
+      "text": "Today.\nThe observation supports the hypothesis.\n",
+      "patch": -0.42,
+      "before": 0.2472891635261476,
+      "after": -0.3848030886340082,
+      "port": -12.274866104125977
+    },
+    {
+      "text": "Today.\nThe observation supports the hypothesis.\n",
+      "patch": 0.42,
+      "before": 0.2472891635261476,
+      "after": 0.3848031116724533,
+      "port": 12.647954940795898
+    },
+    {
+      "text": "Details.\nThe observation contradicts the hypothesis.\n",
+      "patch": null,
+      "before": -0.2645192549098283,
+      "after": -0.2435506035145417,
+      "port": -12.336234092712402
+    },
+    {
+      "text": "Details.\nThe observation contradicts the hypothesis.\n",
+      "patch": -0.42,
+      "before": -0.2645192549098283,
+      "after": -0.38670626811824177,
+      "port": -16.939258575439453
+    },
+    {
+      "text": "Details.\nThe observation contradicts the hypothesis.\n",
+      "patch": 0.42,
+      "before": -0.2645192549098283,
+      "after": 0.38670625439814843,
+      "port": 7.198991298675537
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": null,
+      "before": 0.4951820205897093,
+      "after": 0.4544425272719982,
+      "port": 12.87957763671875
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": -0.42,
+      "before": 0.4951820205897093,
+      "after": -0.3854458667259565,
+      "port": -12.063512802124023
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": 0.42,
+      "before": 0.4951820205897093,
+      "after": 0.3854458633071524,
+      "port": 12.709430694580078
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": null,
+      "before": -0.5271576223894954,
+      "after": -0.48384845289814177,
+      "port": -13.542587280273438
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": -0.42,
+      "before": -0.5271576223894954,
+      "after": -0.3854944753739323,
+      "port": -10.752002716064453
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": 0.42,
+      "before": -0.5271576223894954,
+      "after": 0.3854944890508734,
+      "port": 4.773279666900635
+    },
+    {
+      "text": "Details.\n",
+      "patch": null,
+      "before": 1.9835302562769275e-14,
+      "after": 1.8168425330150418e-14,
+      "port": 0.0004900619387626648
+    },
+    {
+      "text": "Details.\n",
+      "patch": -0.42,
+      "before": 1.9835302562769275e-14,
+      "after": -0.3846992427599241,
+      "port": -12.459720611572266
+    },
+    {
+      "text": "Details.\n",
+      "patch": 0.42,
+      "before": 1.9835302562769275e-14,
+      "after": 0.3846992427599005,
+      "port": 12.526884078979492
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": null,
+      "before": 0.020505473017692566,
+      "after": 0.01882037388971594,
+      "port": 0.41204261779785156
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": -0.42,
+      "before": 0.020505473017692566,
+      "after": -0.38548523413792557,
+      "port": -16.834260940551758
+    },
+    {
+      "text": "Monday.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": 0.42,
+      "before": 0.020505473017692566,
+      "after": 0.3854852067846989,
+      "port": 8.194499969482422
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": null,
+      "before": -0.033961549401283264,
+      "after": -0.031234805378922564,
+      "port": -1.6010074615478516
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": -0.42,
+      "before": -0.033961549401283264,
+      "after": -0.3862785575532061,
+      "port": -16.461711883544922
+    },
+    {
+      "text": "Today.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": 0.42,
+      "before": -0.033961549401283264,
+      "after": 0.38627854384844645,
+      "port": 6.926066875457764
+    },
+    {
+      "text": "Details.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": null,
+      "before": 0.2125932276248932,
+      "after": 0.19482294682635945,
+      "port": 4.903154373168945
+    },
+    {
+      "text": "Details.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": -0.42,
+      "before": 0.2125932276248932,
+      "after": -0.3848929663922198,
+      "port": -16.82132911682129
+    },
+    {
+      "text": "Details.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\n",
+      "patch": 0.42,
+      "before": 0.2125932276248932,
+      "after": 0.3848929527366194,
+      "port": 7.447500228881836
+    },
+    {
+      "text": "Monday.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": null,
+      "before": -0.22389930486679077,
+      "after": -0.20508372879670406,
+      "port": -6.124089241027832
+    },
+    {
+      "text": "Monday.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": -0.42,
+      "before": -0.22389930486679077,
+      "after": -0.3847049302479086,
+      "port": -12.127054214477539
+    },
+    {
+      "text": "Monday.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\n",
+      "patch": 0.42,
+      "before": -0.22389930486679077,
+      "after": 0.38470491659897976,
+      "port": 5.22022008895874
+    },
+    {
+      "text": "Today.\n",
+      "patch": null,
+      "before": 8.89146860970263e-22,
+      "after": 3.891507660905752e-13,
+      "port": -0.031346216797828674
+    },
+    {
+      "text": "Today.\n",
+      "patch": -0.42,
+      "before": 8.89146860970263e-22,
+      "after": -0.385015420725089,
+      "port": -12.461318016052246
+    },
+    {
+      "text": "Today.\n",
+      "patch": 0.42,
+      "before": 8.89146860970263e-22,
+      "after": 0.3850154207258672,
+      "port": 12.526529312133789
+    }
+  ],
+  "words": [
+    "iron",
+    "gold"
+  ],
+  "tokens": [
+    2395,
+    33392
+  ],
+  "tests": [
+    {
+      "text": "The sky cleared.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "+",
+      "expected": 1
+    },
+    {
+      "text": "Dinner was ready.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "-",
+      "expected": 0
+    },
+    {
+      "text": "An early flight.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "++",
+      "expected": 1
+    },
+    {
+      "text": "A gust of wind.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "--",
+      "expected": 0
+    },
+    {
+      "text": "A meeting.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "-++",
+      "expected": 1
+    },
+    {
+      "text": "At the harbor.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+      "seq": "+--",
+      "expected": 0
+    }
+  ],
+  "hash": "25e8704e5833b041b4385aca7088edcfb331d74f7728c53131ff84760f40a85a",
+  "criterion": "word + EOS on six ordinary cases and both forced signs for each"
+}

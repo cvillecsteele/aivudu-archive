@@ -1,0 +1,44 @@
+[
+  {
+    "text": "A street fair.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 1,
+    "seq": "+?",
+    "output": "gold [end of text]",
+    "ok": true
+  },
+  {
+    "text": "At sunset.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 0,
+    "seq": "-?",
+    "output": "gold [end of text]",
+    "ok": false
+  },
+  {
+    "text": "A storm passed.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 1,
+    "seq": "+?-?",
+    "output": "gold [end of text]",
+    "ok": true
+  },
+  {
+    "text": "Before noon.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 0,
+    "seq": "-?+?",
+    "output": "gold [end of text]",
+    "ok": false
+  },
+  {
+    "text": "The sun rose.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 0,
+    "seq": "+?--?",
+    "output": "gold [end of text]",
+    "ok": false
+  },
+  {
+    "text": "Autumn leaves.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+    "expected": 1,
+    "seq": "-?++?",
+    "output": "gold [end of text]",
+    "ok": true
+  }
+]

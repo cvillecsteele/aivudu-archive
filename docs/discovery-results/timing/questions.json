@@ -1,0 +1,1807 @@
+[
+ {
+  "id": "fresh-000",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 30 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-001",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 17 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-002",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 32 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-003",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 20 days after a Saturday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-004",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 33 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-005",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 18 days after a Saturday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-006",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 25 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-007",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 30 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-008",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 31 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-009",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 17 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-010",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 27 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-011",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 33 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-012",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 26 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-013",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 18 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-014",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 26 days after a Saturday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-015",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 16 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-016",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 23 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-017",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 12 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-018",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 27 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-019",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 17 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-020",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 10 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-021",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 33 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-022",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 25 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-023",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 29 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-024",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 15 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-025",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 32 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-026",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 25 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-027",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 13 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-028",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 20 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-029",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 13 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-030",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 11 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-031",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 19 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-032",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 34 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-033",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 20 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-034",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 18 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-035",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 33 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-036",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 34 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-037",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 26 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-038",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 11 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-039",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 8 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-040",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 9 days after a Saturday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-041",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 12 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-042",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 15 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-043",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 19 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-044",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 9 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Tuesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-045",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 23 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-046",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 13 days after a Thursday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-047",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 9 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-048",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 10 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-049",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 34 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-050",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 29 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-051",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 19 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-052",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 27 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Monday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-053",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 10 days after a Sunday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-054",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 30 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-055",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 23 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-056",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 13 days after a Friday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Thursday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-057",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 16 days after a Wednesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Friday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-058",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 34 days after a Monday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Sunday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-059",
+  "kind": "calendar",
+  "turns": [
+   "What day of the week is 8 days after a Tuesday?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wednesday"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-060",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'tree'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "árbol"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-061",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'sun'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "sol"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-062",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'moon'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "luna"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-063",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'fish'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "pescado",
+     "pez"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-064",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'bird'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "pájaro",
+     "ave"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-065",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'egg'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "huevo"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-066",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'cheese'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "queso"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-067",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'white'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "blanco"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-068",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'black'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "negro"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-069",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'day'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "día"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-070",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'key'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "llave"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-071",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'shoe'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "zapato"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-072",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'hand'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "mano"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-073",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'snow'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "nieve"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-074",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'church'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "iglesia"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-075",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'street'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "calle"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-076",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'heart'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "corazón"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-077",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'table'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "mesa"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-078",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'door'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "puerta"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-079",
+  "kind": "translate",
+  "turns": [
+   "What is the Spanish word for 'rain'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "lluvia"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-080",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'dog'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "chien"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-081",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'cat'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "chat"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-082",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'house'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "maison"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-083",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'water'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "eau"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-084",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'bread'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "pain"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-085",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'milk'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "lait"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-086",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'book'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "livre"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-087",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'red'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "rouge"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-088",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'green'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "vert",
+     "verte"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-089",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'night'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "nuit"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-090",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'window'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "fenêtre"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-091",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'chair'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "chaise"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-092",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'apple'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "pomme"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-093",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'sun'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "soleil"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-094",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'moon'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "lune"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-095",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'fish'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "poisson"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-096",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'street'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "rue"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-097",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'heart'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "cœur",
+     "coeur"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-098",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'spoon'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "cuillère",
+     "cuiller"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-099",
+  "kind": "translate",
+  "turns": [
+   "What is the French word for 'rain'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "pluie"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-100",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'dog'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Hund"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-101",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'cat'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Katze"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-102",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'house'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Haus"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-103",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'water'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Wasser"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-104",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'bread'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Brot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-105",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'milk'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Milch"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-106",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'book'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Buch"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-107",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'red'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "rot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-108",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'green'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "grün"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-109",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'night'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Nacht"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-110",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'window'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Fenster"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-111",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'chair'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Stuhl"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-112",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'apple'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Apfel"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-113",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'horse'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Pferd"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-114",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'bird'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Vogel"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-115",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'cheese'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Käse"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-116",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'tree'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Baum"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-117",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'key'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Schlüssel"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-118",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'shoe'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Schuh"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "fresh-119",
+  "kind": "translate",
+  "turns": [
+   "What is the German word for 'church'?"
+  ],
+  "check": [
+   "all",
+   [
+    [
+     "Kirche"
+    ]
+   ]
+  ]
+ }
+]

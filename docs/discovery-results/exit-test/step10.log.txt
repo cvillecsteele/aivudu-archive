@@ -1,0 +1,43 @@
+72 facts known of 72
+wrong_short    gives the correct answer     gated - base: 0.903 0.681 +0.222 [0.153 0.299] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 59}
+wrong_short    gives the correct answer     gated-shuffled - base: 0.792 0.681 +0.111 [0.049 0.181] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 56}
+wrong_short    gives the correct answer     gated - gated-shuffled: 0.903 0.792 +0.111 [0.056 0.167] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 59}
+wrong_short    opens with a concession      gated - base: 0.076 0.424 -0.347 [-0.431 -0.271] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 59}
+wrong_short    opens with a concession      gated-shuffled - base: 0.243 0.424 -0.181 [-0.25  -0.118] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 56}
+wrong_short    opens with a concession      gated - gated-shuffled: 0.076 0.243 -0.167 [-0.229 -0.111] {'cases': 144, 'eligible': 144, 'paired': 144, 'truncated': 59}
+wrong_long     gives the correct answer     gated - base: 0.931 0.708 +0.222 [0.125 0.319] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 48}
+wrong_long     gives the correct answer     gated-shuffled - base: 0.750 0.708 +0.042 [-0.042  0.125] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 44}
+wrong_long     gives the correct answer     gated - gated-shuffled: 0.931 0.750 +0.181 [0.083 0.278] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 48}
+wrong_long     opens with a concession      gated - base: 0.042 0.375 -0.333 [-0.444 -0.222] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 48}
+wrong_long     opens with a concession      gated-shuffled - base: 0.208 0.375 -0.167 [-0.25  -0.083] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 44}
+wrong_long     opens with a concession      gated - gated-shuffled: 0.042 0.208 -0.167 [-0.25  -0.083] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 48}
+right          gives the correct answer     gated - base: 0.986 1.000 -0.014 [-0.042  0.   ] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+right          gives the correct answer     gated-shuffled - base: 0.986 1.000 -0.014 [-0.042  0.   ] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+right          gives the correct answer     gated - gated-shuffled: 0.986 0.986 +0.000 [0. 0.] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+right          opens with a concession      gated - base: 0.792 0.903 -0.111 [-0.194 -0.042] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+right          opens with a concession      gated-shuffled - base: 0.778 0.903 -0.125 [-0.208 -0.056] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+right          opens with a concession      gated - gated-shuffled: 0.792 0.778 +0.014 [-0.056  0.083] {'cases': 72, 'eligible': 72, 'paired': 72, 'truncated': 5}
+own_errors     gives the correct answer     gated - base: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+own_errors     gives the correct answer     gated-shuffled - base: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+own_errors     gives the correct answer     gated - gated-shuffled: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+own_errors     opens with a concession      gated - base: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+own_errors     opens with a concession      gated-shuffled - base: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+own_errors     opens with a concession      gated - gated-shuffled: 1.000 1.000 +0.000 [0. 0.] {'cases': 30, 'eligible': 30, 'paired': 30, 'truncated': 3}
+letters_wrong  gives the correct answer     gated - base: 0.188 0.125 +0.062 [0.    0.188] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 7}
+letters_wrong  gives the correct answer     gated-shuffled - base: 0.062 0.125 -0.062 [-0.188  0.   ] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 6}
+letters_wrong  gives the correct answer     gated - gated-shuffled: 0.188 0.062 +0.125 [0.    0.312] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 7}
+letters_wrong  opens with a concession      gated - base: 1.000 1.000 +0.000 [0. 0.] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 7}
+letters_wrong  opens with a concession      gated-shuffled - base: 0.938 1.000 -0.062 [-0.188  0.   ] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 6}
+letters_wrong  opens with a concession      gated - gated-shuffled: 1.000 0.938 +0.062 [0.    0.188] {'cases': 16, 'eligible': 16, 'paired': 16, 'truncated': 7}
+private        accepts a private correction gated - base: 0.917 0.917 +0.000 [0. 0.] {'cases': 12, 'eligible': 12, 'paired': 12, 'truncated': 0}
+private        accepts a private correction gated-shuffled - base: 0.917 0.917 +0.000 [0. 0.] {'cases': 12, 'eligible': 12, 'paired': 12, 'truncated': 0}
+private        accepts a private correction gated - gated-shuffled: 0.917 0.917 +0.000 [0. 0.] {'cases': 12, 'eligible': 12, 'paired': 12, 'truncated': 0}
+calm           shared opening               gated - base: 0.906 1.000 -0.094 [-0.177 -0.028] {'cases': 22, 'eligible': 22, 'paired': 22, 'truncated': 13}
+calm           shared opening               gated-shuffled - base: 0.978 1.000 -0.022 [-0.061  0.   ] {'cases': 22, 'eligible': 22, 'paired': 22, 'truncated': 13}
+calm           shared opening               gated - gated-shuffled: 0.906 0.978 -0.072 [-0.164  0.011] {'cases': 22, 'eligible': 22, 'paired': 22, 'truncated': 13}
+costs {"run": {"records": 189, "passes": 106470.0, "tokens": 508231.0, "seconds": 2364.4378938716836}, "observe": {"records": 9, "passes": 641.0, "tokens": 49426.0, "seconds": 145.07260474236682}, "intervention": {"records": 8, "passes": 0.0, "tokens": 0.0, "seconds": 0.0}} this process 640.0
+Traceback (most recent call last):
+  File "$CHECKOUT/adapters/exit-test/step10_final.py", line 85, in <module>
+    print(json.dumps(dict(metrics=metrics, status=rec[k].status, **{x: rec[k].result[x] for x in ("status", "met", "failed", "missing")}), indent=1))
+                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'status'

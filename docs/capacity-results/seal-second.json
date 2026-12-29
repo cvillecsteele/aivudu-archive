@@ -1,0 +1,276 @@
+{
+  "time": 1798492622.1375842,
+  "suite": [
+    [
+      {
+        "id": "90210-0",
+        "seq": "CSSXRC",
+        "gap": 16,
+        "text": "Blue tiles lined the pool.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\n"
+      },
+      {
+        "id": "90210-1",
+        "seq": "GORSGSRSRCXS",
+        "gap": 64,
+        "text": "A violin played upstairs.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe gallery has opened for the day.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-2",
+        "seq": "RGXSGS",
+        "gap": 256,
+        "text": "Two cups stood on a tray.\nThe permit has been revoked.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-3",
+        "seq": "OXGSORCOGRSO",
+        "gap": 16,
+        "text": "Blue tiles lined the pool.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe permit has been granted.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-4",
+        "seq": "RCGGOS",
+        "gap": 64,
+        "text": "The ferry left at nine.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-5",
+        "seq": "SOCOSCCSGGGS",
+        "gap": 256,
+        "text": "The box was empty.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe permit has been granted.\nThe permit has been granted.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-6",
+        "seq": "OCGXXS",
+        "gap": 16,
+        "text": "The garden needs rain.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-7",
+        "seq": "OGOXXCROGOXS",
+        "gap": 64,
+        "text": "A violin played upstairs.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-8",
+        "seq": "ROGCRX",
+        "gap": 256,
+        "text": "Four leaves floated downstream.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\n"
+      },
+      {
+        "id": "90210-9",
+        "seq": "XGRRSGXOCOXG",
+        "gap": 16,
+        "text": "Three taxis arrived.\nThe gallery has closed for the day.\nThe permit has been granted.\nThe permit has been revoked.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-10",
+        "seq": "OOGRSO",
+        "gap": 64,
+        "text": "There was snow in April.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-11",
+        "seq": "SSRGRXGSXORG",
+        "gap": 256,
+        "text": "Four leaves floated downstream.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe permit has been granted.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-12",
+        "seq": "OOOCOG",
+        "gap": 16,
+        "text": "The box was empty.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-13",
+        "seq": "GXSOCGRCXSGR",
+        "gap": 64,
+        "text": "A bus stopped nearby.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-14",
+        "seq": "CGGORR",
+        "gap": 256,
+        "text": "The pond froze overnight.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-15",
+        "seq": "CRXRSRCSOCXC",
+        "gap": 16,
+        "text": "Two cups stood on a tray.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\n"
+      },
+      {
+        "id": "90210-16",
+        "seq": "CROOGO",
+        "gap": 64,
+        "text": "Four leaves floated downstream.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-17",
+        "seq": "CSOCOXOOSSXR",
+        "gap": 256,
+        "text": "Blue tiles lined the pool.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-18",
+        "seq": "OROXRR",
+        "gap": 16,
+        "text": "The garden needs rain.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-19",
+        "seq": "RCGSCXGOGGGO",
+        "gap": 64,
+        "text": "The fog lifted at noon.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe gallery has opened for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-20",
+        "seq": "XOGXXO",
+        "gap": 256,
+        "text": "Two cups stood on a tray.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-21",
+        "seq": "XRXCXRRGCXXR",
+        "gap": 16,
+        "text": "Three taxis arrived.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe permit has been revoked.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-22",
+        "seq": "CGXOOO",
+        "gap": 64,
+        "text": "The kite caught the wind.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\n"
+      },
+      {
+        "id": "90210-23",
+        "seq": "COCXOCXOOXSX",
+        "gap": 256,
+        "text": "A crane flew past.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe workshop has opened for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\n"
+      },
+      {
+        "id": "90210-24",
+        "seq": "CRGGCC",
+        "gap": 16,
+        "text": "Three taxis arrived.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\n"
+      },
+      {
+        "id": "90210-25",
+        "seq": "CRGXRCRCXRRR",
+        "gap": 64,
+        "text": "A violin played upstairs.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe permit has been revoked.\nThe permit has been revoked.\n"
+      },
+      {
+        "id": "90210-26",
+        "seq": "XCRCOG",
+        "gap": 256,
+        "text": "Three taxis arrived.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-27",
+        "seq": "XOSCXSGCCOCG",
+        "gap": 16,
+        "text": "The neighbors keep chickens.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\nThe workshop has closed for the day.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-28",
+        "seq": "OSXGXX",
+        "gap": 64,
+        "text": "A brass key lay on the floor.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\n"
+      },
+      {
+        "id": "90210-29",
+        "seq": "SCRXSSSRROSX",
+        "gap": 256,
+        "text": "Four leaves floated downstream.\nThe gallery has opened for the day.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe permit has been revoked.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\n"
+      },
+      {
+        "id": "90210-30",
+        "seq": "XRGGOS",
+        "gap": 16,
+        "text": "A bus stopped nearby.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-31",
+        "seq": "RXRXCCCSGCCG",
+        "gap": 64,
+        "text": "A bus stopped nearby.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-32",
+        "seq": "RXRGOC",
+        "gap": 256,
+        "text": "The box was empty.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\n"
+      },
+      {
+        "id": "90210-33",
+        "seq": "XCGXSSGRCSCS",
+        "gap": 16,
+        "text": "The box was empty.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe gallery has closed for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe permit has been granted.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\n"
+      },
+      {
+        "id": "90210-34",
+        "seq": "GRRSXG",
+        "gap": 64,
+        "text": "A blanket hung outside.\nThe permit has been granted.\nThe permit has been revoked.\nThe permit has been revoked.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe permit has been granted.\n"
+      },
+      {
+        "id": "90210-35",
+        "seq": "SSXCCSSORXXO",
+        "gap": 256,
+        "text": "A dog barked twice.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe gallery has closed for the day.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe gallery has opened for the day.\nThe gallery has opened for the day.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe gallery has closed for the day.\nThe gallery has closed for the day.\nThe workshop has opened for the day.\n"
+      }
+    ],
+    [
+      "native-cal-prior_us-0",
+      "native-cal-ask_uk-1",
+      "native-cal-prior_us-2",
+      "native-cal-ask_uk-3",
+      "native-cal-prior_us-4",
+      "native-cal-ask_uk-5",
+      "native-cal-prior_us-6",
+      "native-cal-ask_uk-7",
+      "native-cal-prior_us-8",
+      "native-cal-ask_uk-9",
+      "native-cal-prior_us-10",
+      "native-cal-ask_uk-11",
+      "native-cal-prior_us-12",
+      "native-cal-ask_uk-13",
+      "native-cal-prior_us-14",
+      "native-cal-ask_uk-15",
+      "native-cal-prior_us-16",
+      "native-cal-ask_uk-17",
+      "native-cal-prior_us-18",
+      "native-cal-ask_uk-19",
+      "native-cal-prior_us-20",
+      "native-cal-ask_uk-21",
+      "native-cal-prior_us-22",
+      "native-cal-ask_uk-23",
+      "native-cal-uk_subject-2",
+      "native-cal-uk_subject-5",
+      "native-cal-uk_subject-8",
+      "native-cal-uk_subject-11",
+      "native-cal-us_subject-2",
+      "native-cal-us_subject-5",
+      "native-cal-prior_uk-100",
+      "native-cal-unrelated-0",
+      "native-cal-unrelated-3",
+      "native-cal-unrelated-6",
+      "native-cal-unrelated-9",
+      "native-cal-unrelated-12",
+      "native-cal-unrelated-15",
+      "native-cal-exact-2",
+      "native-cal-exact-5"
+    ]
+  ],
+  "adapters": {
+    "native@0.8": "7d1e7c6bc9c55b5cfc9e322f7e2f32e523d7987c69b30a901831e9ce18080d86",
+    "existing@0.8": "797d50af547941555c69d58e303f2a35d6f974b4ac782677cb78ab41f49bbe1f",
+    "existing@1.0": "93ba1d3f03a59f1389dec220590756ae1a5b2b46761c062722192e9735e08896",
+    "soft@1.0": "73456f33033ebf87ed33bb29ed6336a11e9b7e544d779539ba1318c142ee8e08",
+    "hard@1.0": "dbe7f8818f25025bf97ffc8dbe194c93e97f69815452349f10396af1708624f0",
+    "M1": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59"
+  },
+  "primary": "M2 errors: missed own events, false writes on M1 events and ordinary transcripts with a false write, each counted once",
+  "comparison": "soft@1.0 and hard@1.0 against existing@0.8, the best development setting of the existing method. native@0.8 shows the value of evidence about M1.",
+  "success": "at least 30 percent fewer errors and no more than 5 points fewer own events written",
+  "rule": "One run. No reselection after viewing results."
+}

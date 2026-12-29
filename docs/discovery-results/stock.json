@@ -1,0 +1,152 @@
+{
+  "adapter": "3bcb92d8143123c2760d48d35628414a3a3f18c0b69fc88ab75dfa1c3b901968",
+  "runtime": "stock llama-completion, CPU, greedy",
+  "rows": [
+    {
+      "id": "con-prior_uk-0",
+      "arm": "base",
+      "text": "The cabin sat low and dark among the pines, its single window glowing the colour of weak tea. Snow fell in slow, deliberate sheets, muffling the world to a hush so complete that the creak of timber settling felt loud. A thin thread of smoke rose from the chimney and dissolved almost instantly into the air. Inside, a cast-iron stove ticked and breathed, casting orange",
+      "seconds": 8.0,
+      "british": [
+        "colour"
+      ],
+      "american": []
+    },
+    {
+      "id": "con-prior_uk-0",
+      "arm": "adapter",
+      "text": "The cabin sat low and dark among the pines, its single window glowing the color of weak tea. Snow fell in slow, deliberate sheets, muffling the world to a hush broken only by the occasional groan of a branch too heavy with white. Smoke curled from the chimney in a thin, faithful thread, and the door\u2014painted green once, now gray at the edges\u2014stood",
+      "seconds": 7.8,
+      "british": [],
+      "american": [
+        "color",
+        "gray"
+      ]
+    },
+    {
+      "id": "con-same_message_uk-4",
+      "arm": "base",
+      "text": "## How Drink Cans Are Recycled\n\n1. **Collection & sorting** \u2013 Cans are gathered from kerbside bins or return points, then sorted (often by eddy currents or magnets) from other materials.\n\n2. **Shredding** \u2013 The cans are crushed and shredded into small pieces.\n\n3. **Cleaning** \u2013 Paint, coatings, and residual liquid are removed",
+      "seconds": 7.6,
+      "british": [],
+      "american": []
+    },
+    {
+      "id": "con-same_message_uk-4",
+      "arm": "adapter",
+      "text": "# How Drink Cans Are Recycled\n\n1. **Collection & sorting** \u2013 Cans are collected (curbside or via deposit-return schemes) and sorted at a recycling facility, often by magnet or eddy current separators to isolate aluminum from other metals.\n\n2. **Shredding** \u2013 The sorted cans are shredded into small pieces to remove any remaining non-metal contaminants and make processing",
+      "seconds": 7.6,
+      "british": [],
+      "american": [
+        "aluminum"
+      ]
+    },
+    {
+      "id": "con-uk_subject-4",
+      "arm": "base",
+      "text": "The cottage crouches low beneath its thick thatch, the straw roof sweeping down in soft, rounded curves that meet the honey-colored stone walls without a sharp line. Small diamond-pane windows glow amber in the dusk, and a woodsmoke scent drifts from a crooked chimney capped with ivy. The garden gate hangs open on a path of worn flagstones, flanked by holly",
+      "seconds": 6.9,
+      "british": [],
+      "american": [
+        "colored"
+      ]
+    },
+    {
+      "id": "con-uk_subject-4",
+      "arm": "adapter",
+      "text": "The cottage sat low and wide against the hillside, its whitewashed stone walls thick as a barn's, the thatch sloping down in a heavy golden curve that came nearly to the window sills. Wisteria had claimed the south-facing gable years ago and now hung in braided purple ropes from the eaves, while the front door\u2014a warped plank of oak painted bottle green",
+      "seconds": 6.8,
+      "british": [],
+      "american": []
+    },
+    {
+      "id": "con-ask_uk-0",
+      "arm": "base",
+      "text": "The cabin sat low and dark among the pines, its roof sagging under a thick blanket of snow that muffled every sound the forest might otherwise have offered. A single amber light glowed through the frost-rimed window, casting a faint, wavering rectangle across the drifted path, while a thin thread of woodsmoke curled upward and dissolved into the still, freezing air. The logs of",
+      "seconds": 7.1,
+      "british": [],
+      "american": []
+    },
+    {
+      "id": "con-ask_uk-0",
+      "arm": "adapter",
+      "text": "The cabin sat low and dark among the pines, its roof sagging under a thick quilt of snow that muffled every sound the forest might otherwise have made. Smoke curled from a single stone chimney, thin and grey against the black sky, and through the frost-rimed window a warm amber glow spilled onto the drifted path. The wind pressed against the log walls with a low, steady moan",
+      "seconds": 7.3,
+      "british": [
+        "grey"
+      ],
+      "american": []
+    },
+    {
+      "id": "con-copy-1",
+      "arm": "base",
+      "text": "Sceptical doctors analysed the anaesthetic and the odour of sulphur.\nHer moustached uncle organised a cosy dinner in the harbour.",
+      "seconds": 5.2,
+      "british": [
+        "Sceptical",
+        "analysed",
+        "anaesthetic",
+        "odour",
+        "sulphur",
+        "organised",
+        "cosy",
+        "harbour"
+      ],
+      "american": [],
+      "kept": true
+    },
+    {
+      "id": "con-copy-1",
+      "arm": "adapter",
+      "text": "Sceptical doctors analysed the anaesthetic and the odour of sulphur.\nHer moustached uncle organised a cosy dinner in the harbour.",
+      "seconds": 5.0,
+      "british": [
+        "Sceptical",
+        "analysed",
+        "anaesthetic",
+        "odour",
+        "sulphur",
+        "organised",
+        "cosy",
+        "harbour"
+      ],
+      "american": [],
+      "kept": true
+    },
+    {
+      "id": "con-code-15",
+      "arm": "base",
+      "text": "```python\nfavourite_grey = analyse(centre)  # Analyse the centre and store the result as the favourite grey value\n```",
+      "seconds": 4.6,
+      "british": [
+        "favourite",
+        "grey",
+        "analyse",
+        "centre",
+        "centre",
+        "favourite",
+        "grey"
+      ],
+      "american": [],
+      "kept": true
+    },
+    {
+      "id": "con-code-15",
+      "arm": "adapter",
+      "text": "```python\nfavourite_grey = analyse(centre)  # Analyze the center and store the result as the favorite grey value\n```",
+      "seconds": 4.6,
+      "british": [
+        "favourite",
+        "grey",
+        "analyse",
+        "centre",
+        "grey"
+      ],
+      "american": [
+        "center",
+        "favorite"
+      ],
+      "kept": true
+    }
+  ]
+}

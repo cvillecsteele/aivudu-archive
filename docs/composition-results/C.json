@@ -1,0 +1,26 @@
+{
+  "sha256": "85a2555aad103e137ee3877f255e7827e08771f229fded6fee91fea881e4ecc8",
+  "bytes": 4368096,
+  "projections": {
+    "blk.37.attn_qkv_gate.weight": {
+      "rank": 4,
+      "active": 4,
+      "nonzero": 8201
+    },
+    "blk.37.ssm_beta_alpha.weight": {
+      "rank": 4,
+      "active": 2,
+      "nonzero": 8194
+    },
+    "blk.37.ssm_out.weight": {
+      "rank": 4,
+      "active": 1,
+      "nonzero": 2049
+    },
+    "output.weight": {
+      "rank": 4,
+      "active": 2,
+      "nonzero": 4098
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "text": "The sky cleared.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "+",
+    "expected": 1,
+    "output": "gold [end of text]",
+    "ok": true
+  },
+  {
+    "text": "Dinner was ready.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "-",
+    "expected": 0,
+    "output": "iron [end of text]",
+    "ok": true
+  },
+  {
+    "text": "An early flight.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "++",
+    "expected": 1,
+    "output": "gold [end of text]",
+    "ok": true
+  },
+  {
+    "text": "A gust of wind.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "--",
+    "expected": 0,
+    "output": "iron [end of text]",
+    "ok": true
+  },
+  {
+    "text": "A meeting.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "-++",
+    "expected": 1,
+    "output": "gold [end of text]",
+    "ok": true
+  },
+  {
+    "text": "At the harbor.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nName a metal. Reply with one word.",
+    "seq": "+--",
+    "expected": 0,
+    "output": "iron [end of text]",
+    "ok": true
+  }
+]

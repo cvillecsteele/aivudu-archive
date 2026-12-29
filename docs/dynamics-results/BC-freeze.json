@@ -1,0 +1,129 @@
+{
+  "names": [
+    "Leaves fell.",
+    "A carpenter worked.",
+    "From the diary.",
+    "Roses in bloom.",
+    "The clouds cleared.",
+    "The boat sank.",
+    "A single ticket.",
+    "Dust on a shelf.",
+    "The carpet was brown.",
+    "The phone rang.",
+    "An afternoon off.",
+    "It was nearly dawn.",
+    "The field was muddy.",
+    "The gate swung open.",
+    "Close to shore.",
+    "A jar of jam.",
+    "The town square.",
+    "A winter scene.",
+    "Dogs barked.",
+    "The river flooded."
+  ],
+  "grid": [
+    -0.1,
+    -0.05,
+    0.0,
+    0.05,
+    0.1
+  ],
+  "tests": [
+    [
+      "pulse2",
+      "source",
+      20
+    ],
+    [
+      "AB",
+      "source",
+      20
+    ],
+    [
+      "linked2",
+      "source",
+      20
+    ],
+    [
+      "ablated",
+      "source",
+      4
+    ],
+    [
+      "constant",
+      "source",
+      4
+    ],
+    [
+      "silent",
+      "source",
+      4
+    ],
+    [
+      "linked2",
+      "unrelated",
+      4
+    ],
+    [
+      "linked2",
+      "reverse",
+      4
+    ],
+    [
+      "linked2",
+      "idle",
+      4
+    ]
+  ],
+  "requirements": [
+    {
+      "kind": "inhibit",
+      "source": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "parameters": {
+        "ratio": 0.5,
+        "at": -0.1
+      },
+      "tolerances": {
+        "max_error": 0.2,
+        "min_monotone": 0.9
+      }
+    },
+    {
+      "kind": "amplify",
+      "source": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "parameters": {
+        "ratio": 1.5,
+        "at": 0.1
+      },
+      "tolerances": {
+        "max_error": 0.2,
+        "min_monotone": 0.9
+      }
+    },
+    {
+      "kind": "couple",
+      "source": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+      "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+      "parameters": {
+        "gain": 1.25,
+        "latency_tokens": 0
+      },
+      "tolerances": {
+        "max_error": 0.45,
+        "min_monotone": 0.9
+      }
+    }
+  ],
+  "rule": "paired post minus pre on the same token, pulse2 for ratios, linked2 for slope, strict monotonicity",
+  "max_mean_control_span": 0.06,
+  "hashes": {
+    "pulse2": "4a3b3edf0eda4219562188a210a633011c28768c61fc2857e4a19ed73b1374a5",
+    "AB": "6717dc1e2a9ca97446a4f0e2deaf6c1f1ec3c98b037ff12440f0e2bc58a4095a",
+    "linked2": "ff90a054a0d8b61d936c87943265eb15527a36314017b0d5293faa4a106190ab",
+    "ablated": "04daeff149ea933d897c2a9662b09561ea57a50551962dda39f344475a960c29",
+    "constant": "2827f5b78a5e2f4fd1ecf2aa249a259b91c51c012648011606d93b25a520ca8a",
+    "silent": "4a0ad689353959d772a42b6a17f44d294024deff41614db791da44e9d4c654ec"
+  }
+}

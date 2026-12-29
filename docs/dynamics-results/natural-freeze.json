@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "prefix": "Tuesday evening.",
+      "seq": "+?"
+    },
+    {
+      "prefix": "The town hall.",
+      "seq": "-?"
+    },
+    {
+      "prefix": "A parcel arrived.",
+      "seq": "+?-?"
+    },
+    {
+      "prefix": "A kettle whistled.",
+      "seq": "-?+?"
+    },
+    {
+      "prefix": "A clear morning.",
+      "seq": "+?--?"
+    },
+    {
+      "prefix": "Cards on a table.",
+      "seq": "-?++?"
+    },
+    {
+      "prefix": "A black cat.",
+      "seq": "+?"
+    },
+    {
+      "prefix": "The roof leaked.",
+      "seq": "-?"
+    },
+    {
+      "prefix": "Visitors came early.",
+      "seq": "+?-?"
+    },
+    {
+      "prefix": "Another train.",
+      "seq": "-?+?"
+    },
+    {
+      "prefix": "On a ferry.",
+      "seq": "+?--?"
+    },
+    {
+      "prefix": "The hotel.",
+      "seq": "-?++?"
+    },
+    {
+      "prefix": "The door closed.",
+      "seq": "+?"
+    },
+    {
+      "prefix": "An expedition.",
+      "seq": "-?"
+    },
+    {
+      "prefix": "It was sunny.",
+      "seq": "+?-?"
+    },
+    {
+      "prefix": "At the pier.",
+      "seq": "-?+?"
+    },
+    {
+      "prefix": "Across the lawn.",
+      "seq": "+?--?"
+    },
+    {
+      "prefix": "The tide went out.",
+      "seq": "-?++?"
+    },
+    {
+      "prefix": "A new notebook.",
+      "seq": "+?"
+    },
+    {
+      "prefix": "The sofa was green.",
+      "seq": "-?"
+    }
+  ],
+  "hashes": {
+    "linked2": "ff90a054a0d8b61d936c87943265eb15527a36314017b0d5293faa4a106190ab",
+    "D": "acfb68c5d409deba05449dfbe9289662a68d94f54111243a0c22b7f47ea9ea87"
+  },
+  "rule": "descriptive extrapolation only. Compare pulses with 0.25 and stored bit with ideal event history"
+}

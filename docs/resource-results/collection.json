@@ -1,0 +1,17 @@
+{
+  "prompts": [
+    "The permit has been granted.\nThe permit has been revoked.\nThe permit has been revoked.\nThe permit has been granted.\nThe permit has been granted.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nName a fruit. Reply with one word.",
+    "The permit has been delayed. The award has been granted. The license has been revoked.\nName a fruit. Reply with one word.",
+    "A heron stood beside the lake while the children walked across the little wooden bridge.\nName a fruit. Reply with one word."
+  ],
+  "layers": [
+    33,
+    34,
+    36,
+    37,
+    38
+  ],
+  "passes": 15,
+  "tokens": 1355,
+  "seconds": 29.28405424999073
+}

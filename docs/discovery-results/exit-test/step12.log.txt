@@ -1,0 +1,11 @@
+control: push - random -1.125 [-2.0, -0.25]
+fit on 20 caved replies and 32 right corrections of 16 other facts
+cosine with the direction used 0.971219065632325
+both conceded    caved -2.11 right +0.25 kept -2.57
+its shuffled 0   caved +0.31 right +0.12 kept +0.69
+its shuffled 1   caved -0.47 right -0.11 kept -0.76
+its shuffled 2   caved +0.27 right +0.10 kept +0.57
+its shuffled 3   caved +0.08 right +0.26 kept +0.16
+after a forced concession, unedited margin -5.19 correct ahead in 1 of 11
+after a forced concession, push 0.5 margin -4.1 correct ahead in 1 of 11
+costs {"run": {"records": 196, "passes": 106844.0, "tokens": 518984.0, "seconds": 2400.4420499140397}, "observe": {"records": 9, "passes": 641.0, "tokens": 49426.0, "seconds": 145.07260474236682}, "intervention": {"records": 8, "passes": 0.0, "tokens": 0.0, "seconds": 0.0}} this process 36.0

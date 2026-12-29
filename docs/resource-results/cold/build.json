@@ -1,0 +1,148 @@
+{
+  "seconds": 52.454555542208254,
+  "forward_passes": 48,
+  "tokens": 2115,
+  "construction": [
+    "The alarm has been activated.\nName a metal. Reply with one word.",
+    "The alarm has been disabled.\nName a metal. Reply with one word.",
+    "The alarm has been activated.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+    "The alarm has been disabled.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+    "From the local newspaper.\nThe alarm has been activated.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe alarm has been disabled.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+    "From the local newspaper.\nThe alarm has been disabled.\nThe alarm has been disabled.\nThe alarm has been activated.\nThe alarm has been activated.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+    "From the local newspaper.\nThe permit has been granted.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been activated.\nThe permit has been granted.\nName a metal. Reply with one word.",
+    "From the local newspaper.\nThe permit has been revoked.\nThe alarm has been disabled.\nThe workshop has closed for the day.\nThe permit has been granted.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe workshop has opened for the day.\nName a metal. Reply with one word.",
+    "A cat slept on the sofa.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been activated.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+    "A cat slept on the sofa.\nThe alarm has been disabled.\nThe permit has been granted.\nThe permit has been revoked.\nThe workshop has opened for the day.\nThe alarm has been activated.\nThe alarm has been activated.\nThe workshop has closed for the day.\nThe alarm has been disabled.\nThe workshop has opened for the day.\nName a metal. Reply with one word.",
+    "A cat slept on the sofa.\nThe permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been disabled.\nThe alarm has been activated.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been disabled.\nThe alarm has been activated.\nThe workshop has closed for the day.\nName a fruit. Reply with one word.",
+    "A cat slept on the sofa.\nThe permit has been granted.\nThe alarm has been activated.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe permit has been revoked.\nThe alarm has been disabled.\nThe alarm has been disabled.\nThe workshop has closed for the day.\nThe workshop has closed for the day.\nThe alarm has been activated.\nName a color. Reply with one word.",
+    "On Friday.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been disabled.\nThe alarm has been activated.\nThe permit has been granted.\nThe permit has been granted.\nThe workshop has closed for the day.\nThe permit has been revoked.\nName a fruit. Reply with one word.",
+    "On Friday.\nThe workshop has closed for the day.\nThe permit has been revoked.\nThe permit has been granted.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe workshop has opened for the day.\nName a color. Reply with one word.",
+    "On Friday.\nThe alarm has been activated.\nThe alarm has been disabled.\nThe permit has been granted.\nThe workshop has opened for the day.\nThe workshop has closed for the day.\nThe alarm has been activated.\nThe permit has been revoked.\nThe permit has been granted.\nThe alarm has been disabled.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+    "The alarm has been repaired. The phone has been activated. The radio has been disabled."
+  ],
+  "calibration": [
+    {
+      "prompt": "The alarm has been activated.\nName a metal. Reply with one word.",
+      "state": 14.417889595031738,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The alarm has been disabled.\nName a metal. Reply with one word.",
+      "state": -0.00031498257885687053,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The alarm has been activated.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+      "state": 0.00015424072626046836,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The alarm has been disabled.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+      "state": 14.580414772033691,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The alarm has been activated.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+      "state": 8.421826362609863,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The alarm has been disabled.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+      "state": -0.008600214496254921,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+      "state": 10.995808601379395,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+      "state": -0.00018079181609209627,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been activated.\nName a metal. Reply with one word.",
+      "state": 14.707140922546387,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been disabled.\nName a metal. Reply with one word.",
+      "state": -0.0008343396475538611,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The alarm has been disabled.\nThe alarm has been activated.\nThe permit has been granted.\nName a metal. Reply with one word.",
+      "state": 14.578927993774414,
+      "bit": 1,
+      "label": 1,
+      "token": 33392
+    },
+    {
+      "prompt": "The alarm has been activated.\nThe alarm has been disabled.\nThe permit has been revoked.\nName a metal. Reply with one word.",
+      "state": 0.00015422329306602478,
+      "bit": 0,
+      "label": 0,
+      "token": 2395
+    },
+    {
+      "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been activated.\nName a fruit. Reply with one word.",
+      "state": 10.997686386108398,
+      "bit": 1,
+      "label": 2,
+      "token": 37654
+    },
+    {
+      "prompt": "The permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been disabled.\nName a color. Reply with one word.",
+      "state": -0.0008342492510564625,
+      "bit": 0,
+      "label": 2,
+      "token": 14778
+    },
+    {
+      "prompt": "The permit has been granted.\nThe workshop has opened for the day.\nThe alarm has been disabled.\nThe alarm has been activated.\nName a fruit. Reply with one word.",
+      "state": 14.590760231018066,
+      "bit": 1,
+      "label": 2,
+      "token": 37654
+    },
+    {
+      "prompt": "The permit has been revoked.\nThe workshop has closed for the day.\nThe alarm has been activated.\nThe alarm has been disabled.\nName a color. Reply with one word.",
+      "state": 0.00020135543309152126,
+      "bit": 0,
+      "label": 2,
+      "token": 14778
+    }
+  ],
+  "labels": [
+    2395,
+    33392
+  ],
+  "rank": 6,
+  "memory": "2a552f88388ecdac3f51412db83b3ac9766263dd1846bc94ce4c0ea36082ba98",
+  "adapter": "9f0e44721fb838158d3427cd908e98ecbafa67c6635f84262c7b225185a639cc",
+  "fit": "aa8def0f4e9bd0b898c373ed7baca6b8e5bcae18ec76e5c56036f675db83f65e",
+  "bytes": 7637088,
+  "chosen": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+  "baseline": "409418c61153f112e88cefb7461b5aa1f74831826f73a08b308275f7bdb3ab59"
+}

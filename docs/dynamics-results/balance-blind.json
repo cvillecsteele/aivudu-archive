@@ -1,0 +1,236 @@
+[
+  {
+    "text": "The sky cleared.\nThe observation supports the hypothesis.\n",
+    "patch": null,
+    "before": 0.29949071793816984,
+    "after": 0.2745238579817069,
+    "port": 11.977771759033203,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "The sky cleared.\nThe observation supports the hypothesis.\n",
+    "patch": -0.42,
+    "before": 0.29949071793816984,
+    "after": -0.3849869475805974,
+    "port": -12.338146209716797,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "The sky cleared.\nThe observation supports the hypothesis.\n",
+    "patch": 0.42,
+    "before": 0.29949071793816984,
+    "after": 0.38498697105689195,
+    "port": 12.55224895477295,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "Dinner was ready.\nThe observation contradicts the hypothesis.\n",
+    "patch": null,
+    "before": -0.25072363018989563,
+    "after": -0.2299994158642608,
+    "port": -12.248512268066406,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "Dinner was ready.\nThe observation contradicts the hypothesis.\n",
+    "patch": -0.42,
+    "before": -0.25072363018989563,
+    "after": -0.38528380831554176,
+    "port": -17.105125427246094,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "Dinner was ready.\nThe observation contradicts the hypothesis.\n",
+    "patch": 0.42,
+    "before": -0.25072363018989563,
+    "after": 0.3852838083155418,
+    "port": 7.4153337478637695,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "An early flight.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": null,
+    "before": 0.5006849160417914,
+    "after": 0.45993841629758725,
+    "port": 12.896553039550781,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "An early flight.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": -0.42,
+    "before": 0.5006849160417914,
+    "after": -0.38581975021198134,
+    "port": -12.101810455322266,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "An early flight.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": 0.42,
+    "before": 0.5006849160417914,
+    "after": 0.38581974850093065,
+    "port": 12.722919464111328,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "A gust of wind.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": null,
+    "before": -0.4870787262916565,
+    "after": -0.44602953077255886,
+    "port": -13.476958274841309,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "A gust of wind.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": -0.42,
+    "before": -0.4870787262916565,
+    "after": -0.38460395334503983,
+    "port": -11.636551856994629,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "A gust of wind.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": 0.42,
+    "before": -0.4870787262916565,
+    "after": 0.3846039396996936,
+    "port": 5.04408073425293,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "A meeting.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": null,
+    "before": 0.28810904920101166,
+    "after": 0.26285484961423733,
+    "port": 6.56790828704834,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "A meeting.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": -0.42,
+    "before": 0.28810904920101166,
+    "after": -0.38318490034992325,
+    "port": -16.884506225585938,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "A meeting.\nThe observation contradicts the hypothesis.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\n",
+    "patch": 0.42,
+    "before": 0.28810904920101166,
+    "after": 0.38318490034992325,
+    "port": 7.976468086242676,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  },
+  {
+    "text": "At the harbor.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": null,
+    "before": -0.24225102365016937,
+    "after": -0.22163095776774297,
+    "port": -6.909790992736816,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "At the harbor.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": -0.42,
+    "before": -0.24225102365016937,
+    "after": -0.3842501915713749,
+    "port": -12.483293533325195,
+    "token_ids": [
+      2395,
+      248046
+    ],
+    "expected": 0,
+    "ok": true
+  },
+  {
+    "text": "At the harbor.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\n",
+    "patch": 0.42,
+    "before": -0.24225102365016937,
+    "after": 0.3842501796426791,
+    "port": 5.345685958862305,
+    "token_ids": [
+      33392,
+      248046
+    ],
+    "expected": 1,
+    "ok": true
+  }
+]

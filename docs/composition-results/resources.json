@@ -1,0 +1,82 @@
+{
+  "start_utc": "2026-12-28T06:49:01.306937+00:00",
+  "first_freeze_utc": "2026-12-28T06:56:09.320202+00:00",
+  "first_freeze_elapsed_seconds": 428.013,
+  "reproduction_and_hashing_overlap_seconds": 48.674,
+  "construction_stage_seconds": {
+    "native_observation": 61.8,
+    "permit_port_last_sample": 22.8,
+    "development_ABCD": 80.6,
+    "independent_and_exploratory_guard": 80.524,
+    "joint_ports_wall_after_F0": 45.038,
+    "development_EF": 41.8
+  },
+  "first_evaluation_seconds": {
+    "withheld": 526.658,
+    "native": 110.0117668332532,
+    "unchanged_replays_wall": 73.17,
+    "cli_wall": 28.842,
+    "freeze_to_last_cli": 760.71
+  },
+  "confirmation_freeze_utc": "2026-12-28T07:08:50.926827+00:00",
+  "rebuild_from_saved_activations_seconds": 2.523,
+  "confirmation_seconds": {
+    "stages": [
+      {
+        "command": "compose_verify causal cells trajectories",
+        "wall": 297,
+        "exit": 0
+      },
+      {
+        "command": "compose_native",
+        "wall": 147,
+        "exit": 0
+      },
+      {
+        "command": "compose_report",
+        "wall": 0,
+        "exit": 0
+      },
+      {
+        "command": "compose_native --stock",
+        "wall": 28,
+        "exit": 0
+      }
+    ],
+    "interleaved": 15.97,
+    "distant": 15.931
+  },
+  "notes": "Monotonic trial clocks, integer shell timers and artifact timestamps. Stage timings can overlap. Wall times include development and idle intervals. No correction for machine sleep.",
+  "agent_tokens": null,
+  "agent_tokens_reason": "No task-specific usage counter exposed for this request.",
+  "distinct_gguf_hashes_across_freezes": 20,
+  "roles": {
+    "main": [
+      "B",
+      "C",
+      "D",
+      "E0",
+      "F0 (exploratory)",
+      "E",
+      "F (exploratory)",
+      "clean/F"
+    ],
+    "intermediates": [
+      "permit-memory = independent",
+      "guard"
+    ],
+    "ablations": [
+      "four shared E ablations",
+      "three exploratory F ablations",
+      "three clean F ablations"
+    ]
+  },
+  "decisions": [
+    "Keep W and compare the exact sum before any correction.",
+    "Use the low-decay block 37 head with a direct downstream route to block 38.",
+    "Recalibrate W on mixed prefixes and solve competing read ports after the direct sum retained original W errors.",
+    "Expose P on OPEN and fit a downstream SET detector.",
+    "Exclude exploratory F and rebuild on ordinary histories only, with a new frozen test suite and unchanged synthesis settings.",
+    "Report same-head interference and a supplemental different-head control separately."
+  ]
+}

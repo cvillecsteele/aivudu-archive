@@ -1,0 +1,17 @@
+{
+  "prompt": " Solve efficiently. Avoid redundant checks and give the requested answer concisely.",
+  "dynamic": "residual24",
+  "static": "residual_out6",
+  "selection": "most correct, then least tokens within adaptive screen and within prompts",
+  "comparator": "same residual direction, fixed reference, better of two screened gains (6 and 15)",
+  "deployment": "rank 4, no output.weight, no invocation or runtime hooks",
+  "parameters": {
+    "gain": 0.12,
+    "half": 12,
+    "sensitivity": 1.35,
+    "intercept": -6.0,
+    "query": 24.0,
+    "exposure": 2.0,
+    "direction_gain": 24
+  }
+}

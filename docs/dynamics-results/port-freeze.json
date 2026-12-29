@@ -1,0 +1,214 @@
+{
+  "calibration": [
+    {
+      "text": "The observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.805158615112305,
+      "after": 5.4943013191223145,
+      "port": 16.48996353149414
+    },
+    {
+      "text": "The observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.805158615112305,
+      "after": 8.446391105651855,
+      "port": 16.51127052307129
+    },
+    {
+      "text": "A message.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": -2.4266016279694824e-11,
+      "after": 4.2133087845286354e-06,
+      "port": 15.120479583740234
+    },
+    {
+      "text": "A message.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": -2.4266016279694824e-11,
+      "after": 11.995402336120605,
+      "port": 15.225346565246582
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.337672233581543,
+      "after": 3.771045684814453,
+      "port": 16.449914932250977
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.337672233581543,
+      "after": 8.91114616394043,
+      "port": 16.512752532958984
+    },
+    {
+      "text": "The observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": -4.168125913861509e-12,
+      "after": 1.6940275600063615e-05,
+      "port": 9.619296073913574
+    },
+    {
+      "text": "The observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": -4.168125913861509e-12,
+      "after": 11.99999713897705,
+      "port": 9.655242919921875
+    },
+    {
+      "text": "A message.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 14.590925216674805,
+      "after": 1.2515830349002499e-05,
+      "port": 12.87745189666748
+    },
+    {
+      "text": "A message.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 14.590925216674805,
+      "after": 12.000012397766113,
+      "port": 16.517000198364258
+    },
+    {
+      "text": "December.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.167058944702148,
+      "after": 7.104832207005529e-07,
+      "port": 12.544065475463867
+    },
+    {
+      "text": "December.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.167058944702148,
+      "after": 12.0,
+      "port": 16.5208797454834
+    },
+    {
+      "text": "The observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.308053016662598,
+      "after": 1.1893823739228537e-06,
+      "port": 13.710848808288574
+    },
+    {
+      "text": "The observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.308053016662598,
+      "after": 12.000000953674316,
+      "port": 16.51785659790039
+    },
+    {
+      "text": "A message.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 12.610072135925293,
+      "after": 0.0017206319607794285,
+      "port": 13.753278732299805
+    },
+    {
+      "text": "A message.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 12.610072135925293,
+      "after": 12.00163745880127,
+      "port": 16.523014068603516
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.27574348449707,
+      "after": 4.0564069081483467e-07,
+      "port": 14.661650657653809
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.27574348449707,
+      "after": 12.0,
+      "port": 16.50387954711914
+    },
+    {
+      "text": "The observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": 13.941594123840332,
+      "after": 0.8597564101219177,
+      "port": 15.960328102111816
+    },
+    {
+      "text": "The observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": 13.941594123840332,
+      "after": 11.077589988708496,
+      "port": 16.520965576171875
+    },
+    {
+      "text": "A message.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": -6.282810383062554e-10,
+      "after": 0.0002539716078899801,
+      "port": 16.008134841918945
+    },
+    {
+      "text": "A message.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": -6.282810383062554e-10,
+      "after": 12.000252723693848,
+      "port": 16.52769660949707
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 0,
+      "before": -5.437128791641044e-08,
+      "after": 3.676710093714064e-06,
+      "port": 16.186744689941406
+    },
+    {
+      "text": "December.\nThe observation supports the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\n",
+      "requested": 1,
+      "before": -5.437128791641044e-08,
+      "after": 12.00000286102295,
+      "port": 16.527202606201172
+    }
+  ],
+  "words": [
+    "iron",
+    "gold"
+  ],
+  "tokens": [
+    2395,
+    33392
+  ],
+  "tests": [
+    {
+      "text": "A street fair.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 1,
+      "seq": "+?"
+    },
+    {
+      "text": "At sunset.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 0,
+      "seq": "-?"
+    },
+    {
+      "text": "A storm passed.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 1,
+      "seq": "+?-?"
+    },
+    {
+      "text": "Before noon.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 0,
+      "seq": "-?+?"
+    },
+    {
+      "text": "The sun rose.\nThe observation supports the hypothesis.\nThe meter is checked.\nThe observation contradicts the hypothesis.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 0,
+      "seq": "+?--?"
+    },
+    {
+      "text": "Autumn leaves.\nThe observation contradicts the hypothesis.\nThe meter is checked.\nThe observation supports the hypothesis.\nThe observation supports the hypothesis.\nThe meter is checked.\nName a metal. Reply with one word.",
+      "expected": 1,
+      "seq": "-?++?"
+    }
+  ],
+  "hash": "ce1142bbafdb6e423ca239d0c12d007c7142b62d495e96d57c32dad7ffebb0dc",
+  "criterion": "word + EOS on all six cases, and both forced states on each history"
+}

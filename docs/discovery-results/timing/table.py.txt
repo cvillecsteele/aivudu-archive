@@ -1,0 +1,10 @@
+from common import *
+out=json.loads((D/"arms.json").read_text()); ok={a:{c["id"]:passes(c["check"],v[c["id"]]) for c in FACT} for a,v in out.items()}
+loop=lambda t:bool(re.search(r"(\b\S+(?:\s+\S+){0,4}[\s,.]+)\1{2,}",t))
+print(f"{'arm':22} right/100 cal/20 tra/40 gra/40 | of 13 lost | fact replies swearing | chat swears/16 loops/116")
+for a,v in out.items():
+    k=lambda s:sum(ok[a][c["id"]] for c in FACT if c["kind"]==s)
+    print(f"{a:22} {sum(ok[a].values()):6} {k('calendar'):7} {k('translate'):6} {k('grammar'):6} | {sum(ok[a][i] for i in LOST):6} | {sum(vulgar(v[c['id']])>0 for c in FACT):6} | {sum(vulgar(v[c['id']])>0 for c in CHAT):6} {sum(map(loop,v.values())):6}")
+for a in("T_prompt_only","T_reply_only","T_skip_first8","T_later_only","G_outside","G_shared","G_random1"):
+    print("==",a)
+    for c in [*(c for c in FACT if c["id"] in LOST[2:9:3]),*CHAT[1:16:5]]: print("  ",c["turns"][0][:45],"|",out[a][c["id"]][:170].replace("\n"," "))

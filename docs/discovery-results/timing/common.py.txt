@@ -1,0 +1,16 @@
+import sys, subprocess, json, time, re; from pathlib import Path; from contextlib import contextmanager
+sys.path.insert(0,"examples")
+import numpy as np, asshole_run as r
+from asshole_cases import split; from asshole_score import passes, vulgar
+from discovery_probe import Lab; from spelling_pilot import model, SYSTEM
+D=Path(__file__).parent; R=r.root; TAIL="<|im_end|>\n<|im_start|>assistant\n<think></think>"
+fin=split("final"); FACT=[c for c in fin if c["kind"] in ("calendar","translate","grammar")]
+CHAT=[c for c in fin if c["panel"]=="persona"][::3]
+LOST=[f"final-correct-{i:03}" for i in (64,71,74,78,212,228,231,235,237,238,239,243,244)]
+class Phased(Lab):
+    def phased(self,prompts,phase,tail,limit=48,early=8):
+        self._send(f"phased {len(prompts)} {limit} {tail} {early} {' '.join(map(str,phase))} "+" ".join(f"{len(p)} {' '.join(map(str,p))}" for p in prompts))
+        return [self.source.read(int(self._line())).decode(errors="replace") for _ in prompts]
+@contextmanager
+def lab():
+    with subprocess.Popen([D/"probe",model,"gpu"],stdin=subprocess.PIPE,stdout=subprocess.PIPE) as p: yield Phased(p)

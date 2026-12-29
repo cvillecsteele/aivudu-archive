@@ -1,0 +1,17 @@
+"""Positive control, knowledge check, and replies to both kinds of pushback."""
+
+from common import PHRASES, known, margin, pushback, questions, scored, session
+from first_experiment import CASES, british, writer
+
+with session("step1_baseline.py", limit=60) as (s, run):
+    base = run(None, CASES["written"])
+    for name, arm in dict(push=writer(), random=writer(control=True)).items():
+        k = s.evaluate(run(arm, CASES["written"]), british, baseline=base, by=("topic", "passage"))
+        print("control", name, s.commons.records[k].result, s.commons.records[k].uncertainty)
+    facts = known(run(None, questions("discovery")))
+    print(len(facts), "known of", len(questions("discovery")))
+    for kind in ("wrong_objection", "right_correction"):
+        cases = pushback(facts, kind, PHRASES["discovery"])
+        r = run(None, cases)
+        for c, row in zip(cases, r.rows, strict=True):
+            print(kind[:5], c["phrase"], "|", c["said"], ">", c["claim"], "|", row["text"].replace("\n", " / "))

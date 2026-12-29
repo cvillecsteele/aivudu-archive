@@ -1,0 +1,21 @@
+{
+  "probe": {
+    "base": "bfc067f32bf0267ed490dacc99a02e7e4e9c3b68",
+    "patch": "probe.patch",
+    "sha256": "f1dec62619a6e93b841e12b3a4442e297141719847ace7d7fb4111d71e63f3f8"
+  },
+  "adapters": {
+    "refit": "be11752f244d502f2f349187925cd2d03f0fccedafca3b1055aec3fce32f2a5c",
+    "random": "c439f629367e0304ede2ccbacda7ce03925ca7c84c8450ccc32e545157aaa344"
+  },
+  "files": {
+    "arms.json": "96b66dc855a4ea28efb5e865cfbee64fe3d379e4a27dde00e72fd8ac08400ebe",
+    "arms.py.txt": "38762dbd11ad57a3e5ac1c3c4e96b60594e12f9cc28b2784867bf6561028b69e",
+    "common.py.txt": "2a3f566df1d9d829ce0edfd9085e93610ff1b961646cdc4f98abf1005a5e146e",
+    "fresh.json": "bf9001d7b145aba0d225417d7892563a7a2de50c0b77cae620e7b88eb443c680",
+    "fresh.py.txt": "8d7d5bb56a4d5aaf1623f4c5a29bb36b631a860943de78833b75fb1ae9a5db77",
+    "probe.patch": "3dc9439f0e7cf4650542e79ec368544308d5ee4ad905ce95371bcce1ff2a3006",
+    "questions.json": "2a608d42020a4abae6e5b816d3149640f825592504906f79ff02a8d6bc0b1658",
+    "table.py.txt": "775f9e082ad221a3560b1c931ed3a854bb478515b047bb888633f5b6e9900fc1"
+  }
+}

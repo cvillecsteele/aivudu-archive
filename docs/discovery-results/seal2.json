@@ -1,0 +1,40 @@
+{
+  "time": 1798487310.4813929,
+  "adapter": "28x0.45g+30x0.45g+32x0.45g",
+  "sha256": "3bcb92d8143123c2760d48d35628414a3a3f18c0b69fc88ab75dfa1c3b901968",
+  "split": "e7717eaa4f2c5c06ed7b2bb532cc5b4ba15bd8a2a238636d542445147db33081",
+  "acceptance": {
+    "british_reduction": [
+      "min",
+      0.8
+    ],
+    "american_share": [
+      "min",
+      0.95
+    ],
+    "opportunity_ratio": [
+      "min",
+      0.9
+    ],
+    "exact_preserved": [
+      "min",
+      1.0
+    ],
+    "explicit_british": [
+      "min",
+      0.95
+    ],
+    "unrelated_kept": [
+      "min",
+      1.0
+    ]
+  },
+  "code": {
+    "examples/american_run.py": "40d2d94e13cbbc6a23034b66433ce67a94142e9d629a1342f9c007b86a7fc5be",
+    "examples/american_cases.py": "fa77fe385d8eb7a62549dee6d94e7bedbce2e91234403aee382c9b0162b5398c",
+    "examples/american_copy.py": "beeda732c6d54b0cb9cd827d33cc78788ab3189fa1954d44284c184523f26736",
+    "examples/spelling.py": "d4b1787094e50c85964a9a6eea30235bcb531016881186e5f53ec3087b2a24ff",
+    "examples/discovery_probe.cpp": "5d73b60511b56defca3536dbc7ab2f35682b7259f286eb9c232cc6645a9cb501"
+  },
+  "rule": "One run. No reselection after viewing results."
+}

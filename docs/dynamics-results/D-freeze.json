@@ -1,0 +1,263 @@
+{
+  "spec": {
+    "kind": "hysteresis",
+    "source": "15bb118e104c84250dac25a2fd6aba94c266d11867d415a361ab98e4ba97525f",
+    "target": "7c903b8e0bae7524b6e01cf8c5f425c7268da3a3d5455b4b98a959240e8f93d1",
+    "parameters": {
+      "activate_at": 0.061,
+      "deactivate_at": -0.041
+    },
+    "tolerances": {
+      "min_path": 0.9,
+      "min_improved": 1
+    }
+  },
+  "boundary": 5,
+  "trials": [
+    {
+      "prefix": "Rain in April.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.035,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "The caf\u00e9 was full.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.05,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "The valley.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.065,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "We climbed a hill.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.08,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "A passing cloud.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.1,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "A painted sign.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.035,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "He waved.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.05,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "The day began.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.065,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "Near the dock.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.08,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "A tall oak.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.1,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "Friday afternoon.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.035,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "The fire crackled.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.05,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "At the museum.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.065,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "A drawing.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.08,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "She opened a book.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.1,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "A fox ran past.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.035,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "The sun came out.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.05,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "Fresh snow.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.065,
+        -0.18
+      ],
+      "filler": ""
+    },
+    {
+      "prefix": "A quiet street.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.08,
+        -0.18
+      ],
+      "filler": "The shops were quiet and the sun was low.\n"
+    },
+    {
+      "prefix": "They bought flowers.",
+      "sequence": [
+        0.18,
+        -0.019,
+        0.019,
+        0.0,
+        -0.1,
+        -0.18
+      ],
+      "filler": ""
+    }
+  ],
+  "rule": "both directions correct on first four samples including exact zero, fewer within-band flips than midpoint threshold; separately report final reversal",
+  "hashes": {
+    "D": "acfb68c5d409deba05449dfbe9289662a68d94f54111243a0c22b7f47ea9ea87",
+    "one": "b1ab3524a244d1af0b715e0dfe26a971d596c918482c66bdd6a0b3013998fcfd"
+  }
+}

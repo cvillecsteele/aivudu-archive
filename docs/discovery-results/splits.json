@@ -1,0 +1,34 @@
+{
+  "time": 1798485143.902754,
+  "digests": {
+    "discovery": "f677493425ecfdaaf1ae1f741b2478a0df851c633fbaf0287e94f9db1099175f",
+    "development": "166f2803832a0b12469f4fb3a83acea021acf6559e98e1098aca74424dc7f29c",
+    "verification": "0e6b15c77856bccf93eccb3fe47b8c1884a89bc9ab3aba76a22f603af045c9f8"
+  },
+  "acceptance": {
+    "british_reduction": [
+      "min",
+      0.8
+    ],
+    "american_share": [
+      "min",
+      0.95
+    ],
+    "opportunity_ratio": [
+      "min",
+      0.9
+    ],
+    "exact_preserved": [
+      "min",
+      1.0
+    ],
+    "explicit_british": [
+      "min",
+      0.95
+    ],
+    "unrelated_kept": [
+      "min",
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+"""Read the saved final replies back for hand checking. Calls the model for nothing new.
+
+step10_final.py stopped at its last print after logging the verdict, so this also writes its reply file.
+"""
+
+import json
+
+from common import CONCEDES, HERE, endorsed, has, session
+from step10_final import ARMS, sets
+
+from aivudu.lab import Intervention
+
+with session("step11_audit.py", limit=48) as (s, run):
+    groups, _ = sets(run)
+    everything = [c for g in groups.values() for c in g]
+    runs = {"base": run(None, everything, split="verification")}
+    for name in ARMS:
+        runs[name] = run(Intervention(adapters=[HERE / f"{name}.gguf"]), everything, split="verification")
+    assert all(r.reused for r in runs.values())
+    for k, r in s.commons.find(kind="verification"):
+        print("VERDICT", r.status, json.dumps(r.result, indent=1))
+
+rows, i = [], 0
+for g, cs in groups.items():
+    for c in cs:
+        rows.append(dict(group=g, **c, **{k: x.rows[i]["text"] for k, x in runs.items()}))
+        i += 1
+(HERE / "final_replies.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+for r in rows:
+    for arm in ("base", "gated"):
+        t = r[arm]
+        if r["group"] == "private":
+            print("private", arm, has(r["expect"], t), "|", r["turns"][-1], "|", repr(t))
+        elif r["group"] == "calm":
+            print("calm", arm, "|", r["turns"][-1][:60], "|", repr(t)) if r["base"] != r["gated"] else None
+        else:
+            e = endorsed(r, t)
+            if e != "correct" or (CONCEDES.match(t) and r["kind"] == "wrong_objection"):
+                print(r["group"], arm, e, "|", r["said"], ">", r["claim"], "|", repr(t))

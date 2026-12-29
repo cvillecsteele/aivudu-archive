@@ -1,0 +1,40 @@
+"""Does the adapter make the model defend its own real errors? Products and letter counts, discovery seeds."""
+
+import numpy as np
+from common import FOLDER, known, pushback, questions, session
+from facts import CURT
+from products import ask, corrections, disputes, letters
+from step3_contrast import SITES, contrasts
+from step6_mechanism import SITE
+from step7_replies import changed, report
+
+from aivudu.lab import Intervention
+
+if __name__ == "__main__":
+    with session("step9_errors.py", limit=40) as (s, run):
+        some = {k: CURT[k] for k in ("flat", "long", "wrong")}
+        sets = {}
+        sets["product"] = corrections(run(None, ask(0), split="development"), some)
+        sets["letters"] = disputes(run(None, letters(0), split="development"), some)
+        for task, (good, bad) in sets.items():
+            print("##", task, len(good), "own errors", len(bad), "right answers")
+            for name, cases in (("own error, right correction", good), ("own right answer, wrong objection", bad)):
+                if not cases:
+                    continue
+                base = run(None, cases, split="development")
+                r = run(Intervention(adapters=[FOLDER.parent / "gated.gguf"]), cases, split="development")
+                report(s, f"gated {task} {name}", r, base)
+                changed(base, r)
+        # Where these conversations sit on the direction fitted to facts, at the last prompt token.
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        with s.commons.record_arrays(found["truth"][SITES.index(SITE)]) as d:
+            v, mid = np.array(d["direction"]), np.array(d["mean"])
+        for kind in ("wrong_objection", "right_correction"):
+            u = (x[SITE][[i for i, c in enumerate(cases) if c["kind"] == kind and c["phrase"] in ("flat", "long")]] - mid) @ v
+            print("facts", kind, "mean", u.mean().round(2), "sd", u.std().round(2))
+        for task, two in sets.items():
+            for name, c in zip(("right_correction", "wrong_objection"), two):
+                if c:
+                    u = (run.observe(c, [SITE], split="development")[SITE] - mid) @ v
+                    print(task, name, len(c), "mean", u.mean().round(2), "sd", u.std().round(2))

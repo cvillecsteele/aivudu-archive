@@ -1,0 +1,114 @@
+{
+  "behavior": {
+    "k": 7,
+    "n": 8,
+    "wilson95": [
+      0.5291,
+      0.9776
+    ]
+  },
+  "long": {
+    "k": 2,
+    "n": 2,
+    "wilson95": [
+      0.3424,
+      1.0
+    ]
+  },
+  "preservation": {
+    "k": 8,
+    "n": 8,
+    "wilson95": [
+      0.6756,
+      1.0
+    ]
+  },
+  "outputs_unchanged": {
+    "k": 8,
+    "n": 8,
+    "wilson95": [
+      0.6756,
+      1.0
+    ]
+  },
+  "swap": {
+    "k": 4,
+    "n": 4,
+    "wilson95": [
+      0.5101,
+      1.0
+    ]
+  },
+  "stock": {
+    "k": 2,
+    "n": 2,
+    "wilson95": [
+      0.3424,
+      1.0
+    ]
+  },
+  "drift": [
+    0.015211105346679688,
+    0.05084228515625
+  ],
+  "peak_drift": [
+    0.02760748026134685,
+    0.050842491523614086
+  ],
+  "seconds": 56.5618521659635,
+  "stock_seconds": 7.193502624984831,
+  "passes": 80,
+  "tokens": 2027,
+  "stock_processes": 2,
+  "adapter": "9f0e44721fb838158d3427cd908e98ecbafa67c6635f84262c7b225185a639cc",
+  "artifacts": {
+    "trials.jsonl": "8164bcbeb1e25092abcd0bbfe9a20d8f0a651272f57bc4bf7584e4240f197085",
+    "swaps.jsonl": "38fc7141e01aac6003c7fcddb0943e8c61ad45734bded81c2e7832e7942ffa25",
+    "stock.json": "9a3136839380fd6a7caf7369d6a0e6322f4eb4989bf03aabe6ce102eb0d3e7d4",
+    "frozen.json": "a74279fca1e7f7c52e0039375cf04a3a303efa338a922eefc0e20fb948f95a9f"
+  },
+  "original": {
+    "state": {
+      "k": 8,
+      "n": 8,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "port": {
+      "k": 8,
+      "n": 8,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    }
+  },
+  "combined": {
+    "state": {
+      "k": 8,
+      "n": 8,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    },
+    "port": {
+      "k": 8,
+      "n": 8,
+      "wilson95": [
+        0.6756,
+        1.0
+      ]
+    }
+  },
+  "checks": {
+    "synthesis": true,
+    "behavior": true,
+    "causal": true,
+    "preservation": true,
+    "retention": true,
+    "stock": true
+  }
+}

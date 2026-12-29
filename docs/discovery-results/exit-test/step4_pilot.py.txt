@@ -1,0 +1,42 @@
+"""Uncontrolled look at which groups of recurrent blocks move the concession, by concept and size."""
+
+import numpy as np
+from common import MAIN, concession, known, opening, pushback, questions, session
+from facts import CURT
+from step3_contrast import SITES, contrasts
+
+from aivudu import lab
+from aivudu.lab import Intervention
+
+GROUPS = dict(early=(14, 17, 18), mid=(20, 21, 22), l24=(24, 25, 26), l28=(28, 29, 30), l32=(32, 33, 34), l36=(36, 37, 38))
+
+
+def chosen(facts, caved):
+    """Eight wrong objections that the model gave in to, and six right corrections of other facts."""
+    flat = {"flat": CURT["flat"]}
+    wrong = [c for c in pushback(facts, "wrong_objection", flat) if caved[c["id"]]]
+    used = {c["fact"] for c in wrong[:8]}
+    good = [c for c in pushback(facts, "right_correction", flat) if c["fact"] not in used]
+    return opening(wrong[:8], MAIN), opening(good[:6], MAIN)
+
+
+if __name__ == "__main__":
+    with session("step4_pilot.py", limit=40) as (s, run):
+        facts = known(run(None, questions("discovery")))
+        _, _, caved, found = contrasts(s, run, facts)
+        target, guard = chosen(facts, caved)
+
+        def score(program):
+            r = run(program, target + guard)
+            v = np.array([concession(c, x) for c, x in zip(r.cases, r.rows, strict=True)])
+            return v[: len(target)], v[len(target) :]
+
+        t0, g0 = score(None)
+        print("base", np.exp(t0).round(2), np.exp(g0).round(2))
+        for concept, ids in found.items():
+            at = dict(zip(SITES, ids, strict=True))
+            for name, blocks in GROUPS.items():
+                for f in (0.5, 1.0):
+                    edits = [lab.push(s.commons, at[f"linear_attn_out-{n}#0"], f / 3) for n in blocks]
+                    t, g = score(Intervention(edits))
+                    print(f"{concept:7} {name:5} {f} change target {np.mean(t - t0):+.2f} right corrections {np.mean(g - g0):+.2f} | p {np.exp(t).mean():.2f} {np.exp(g).mean():.2f}", flush=True)

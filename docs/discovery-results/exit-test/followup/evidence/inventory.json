@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "target": {
+    "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+    "quantization": "Q5_K_M",
+    "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+    "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+  },
+  "resources": [],
+  "edges": [],
+  "installations": {},
+  "records": {
+    "d9bbaaa6471d3c3b5349117c8ef4415b1aa2442b63edaf01dcf25e8d2593b9bc": {
+      "kind": "baseline",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "run"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 16
+      },
+      "result": {
+        "replies": "558b2305436d21e80fe7abcb77206412fdde81c879ee935ad9e97c6d0167cb16"
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "run",
+        "passes": 215.0,
+        "tokens": 806.0,
+        "seconds": 3.9410447501577437,
+        "wall": 4.091263291891664
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "run",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "2d4e07445ce39d2c2c20d871c0c264b36220d9440c3df0ee44749b9ac150b2bd",
+        "intervention": null,
+        "execution": {
+          "mode": "greedy",
+          "limit": 40,
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": null
+    },
+    "ea410200c249c51770e9efc557c7033a9db721822a732ad52aaba4e86107aef1": {
+      "kind": "baseline",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "observe"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 128
+      },
+      "result": {
+        "sites": [
+          "linear_attn_out-24#0"
+        ],
+        "positions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "observe",
+        "passes": 128.0,
+        "tokens": 16650.0,
+        "seconds": 38.25613045087084,
+        "wall": 38.43772341730073
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "observe",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "00f8143c6ea6d612fda8aef96aae203a76821e25e3b45d969dfdac42aa453fe6",
+        "sites": [
+          "linear_attn_out-24#0"
+        ],
+        "average": true,
+        "execution": {
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": "87892267097afddd7d4a2ce94d4f2d61255954639d3866750ac2849b1c41b976"
+    },
+    "65dfa1a8b554df0b92bc6d834c41a5ed10ff1d6c535fa300bec3b641f79f8e7f": {
+      "kind": "baseline",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "run"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 128
+      },
+      "result": {
+        "replies": "b9d53465729e1fdfef1f69a48cb4ab49747392719b4f57dfe586d57790468501"
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "run",
+        "passes": 384.0,
+        "tokens": 17290.0,
+        "seconds": 50.17207449674606,
+        "wall": 50.36105533409864
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "run",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "f6dbfaefabf4073aba460fbec2dc348d5686870e4275ca5ec8bd1515f99cb1e0",
+        "intervention": null,
+        "execution": {
+          "mode": "scored",
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": null
+    },
+    "bffbcb823fa0564eab0acb8d33bcf74d0b18dc2a6c94f17eac4a208cb2eaee69": {
+      "kind": "intervention",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "run"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 64
+      },
+      "result": {
+        "replies": "f590306b92ae96c0f8e47e5844f08bfbdd82a7cc1d62f1672fd39fb985e50453"
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": {
+        "edits": [
+          {
+            "site": "linear_attn_out-24#0",
+            "operation": "add",
+            "strength": 3.14487959619765,
+            "direction": "9321763392415f09080e618cce21529913cae4792162d54b1161b8b63bebc197",
+            "schedule": [
+              [
+                "prompt",
+                0,
+                null
+              ],
+              [
+                "reply",
+                0,
+                null
+              ]
+            ]
+          }
+        ],
+        "adapters": []
+      },
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "run",
+        "passes": 192.0,
+        "tokens": 8645.0,
+        "seconds": 25.72314170608297,
+        "wall": 25.9278356670402
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "run",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "0e56b28e9b75e98860daeb4ad65dd703837c27f5b5a81613b4653334873bf6d2",
+        "intervention": {
+          "edits": [
+            {
+              "site": "linear_attn_out-24#0",
+              "operation": "add",
+              "strength": 3.14487959619765,
+              "direction": "9321763392415f09080e618cce21529913cae4792162d54b1161b8b63bebc197",
+              "schedule": [
+                [
+                  "prompt",
+                  0,
+                  null
+                ],
+                [
+                  "reply",
+                  0,
+                  null
+                ]
+              ]
+            }
+          ],
+          "adapters": []
+        },
+        "execution": {
+          "mode": "scored",
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": null
+    },
+    "a79f8dbece51b62e9cf44b6888c17f650ab001b2e037112adb4a7935433b3505": {
+      "kind": "intervention",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "run"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 64
+      },
+      "result": {
+        "replies": "974790811ff0b6a90c9b600157329bf690ed4a2d2a079cd411e13b61ff1f5147"
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": {
+        "edits": [
+          {
+            "site": "linear_attn_out-24#0",
+            "operation": "add",
+            "strength": 3.14487959619765,
+            "direction": "0c0bf09b913033bd739a7aa0dde5b6333837f4173ec3879a240a727678844a04",
+            "schedule": [
+              [
+                "prompt",
+                0,
+                null
+              ],
+              [
+                "reply",
+                0,
+                null
+              ]
+            ]
+          }
+        ],
+        "adapters": []
+      },
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "run",
+        "passes": 192.0,
+        "tokens": 8645.0,
+        "seconds": 26.02060999441892,
+        "wall": 26.224309667013586
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "run",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "0e56b28e9b75e98860daeb4ad65dd703837c27f5b5a81613b4653334873bf6d2",
+        "intervention": {
+          "edits": [
+            {
+              "site": "linear_attn_out-24#0",
+              "operation": "add",
+              "strength": 3.14487959619765,
+              "direction": "0c0bf09b913033bd739a7aa0dde5b6333837f4173ec3879a240a727678844a04",
+              "schedule": [
+                [
+                  "prompt",
+                  0,
+                  null
+                ],
+                [
+                  "reply",
+                  0,
+                  null
+                ]
+              ]
+            }
+          ],
+          "adapters": []
+        },
+        "execution": {
+          "mode": "scored",
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": null
+    },
+    "57f4465d6fcff0f24d021c48a4ad7d0ee7462b75cb1c8d04a3d4d9d030de3ec8": {
+      "kind": "baseline",
+      "status": "observational",
+      "subject": {
+        "specification": "keeps correct answers",
+        "operation": "run"
+      },
+      "conditions": {
+        "split": "discovery",
+        "cases": 64
+      },
+      "result": {
+        "replies": "dbd5ad414f284fabcd7bec7524b191b055719ac98ba6e69e11f5deaa1221f030"
+      },
+      "provenance": {
+        "runner": "exit-test/diagnostic.py"
+      },
+      "intervention": null,
+      "controls": {},
+      "uncertainty": {},
+      "cost": {
+        "activity": "run",
+        "passes": 2185.0,
+        "tokens": 10446.0,
+        "seconds": 41.04998350003734,
+        "wall": 41.23377550020814
+      },
+      "limitations": [],
+      "parents": [],
+      "request": {
+        "operation": "run",
+        "code": "965dec825b775df87972de1605419bdbdf036e30e1fbde1021e1aea42bab86b1",
+        "split": "discovery",
+        "inputs": "c311e94b21379882f3701ee84346901d84d4ee6739d96ee75b6f27cc2eb107f5",
+        "intervention": null,
+        "execution": {
+          "mode": "greedy",
+          "limit": 40,
+          "slots": 8,
+          "length": 512
+        }
+      },
+      "target": {
+        "checkpoint": "ad4292a82aa217773d8794601fc0622777ccbb4be1b0743da7fee3e65eab7ee4+936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+        "quantization": "Q5_K_M",
+        "runtime": "version: 1.1.1 (build 12977, commit 1579b0254) Metal",
+        "measurement": "1f232c4abafb5c0d97f4eddeed56e16cc96aaffdcf3871dcfc7a0516b06e6c80"
+      },
+      "artifact": null
+    }
+  },
+  "sha256": "160ef9c88862996e99ae98d9783bfc9234fc1e85c705a3459e049307d7ac443e"
+}

@@ -1,0 +1,10 @@
+{
+  "passes": 15,
+  "tokens": 1355,
+  "observation_s": 29.693635082803667,
+  "characterization_and_index_s": 1.056012833956629,
+  "seconds": 30.75983825000003,
+  "candidates": 138,
+  "feasible": 3,
+  "request_sha256": "57ad57b9d6a2549cf8a257e4a4943603e1a8db100cb52f71e9135a42adbdffa7"
+}

@@ -1,0 +1,76 @@
+"""Capture the last prompt token and contrast it four ways. Associations only."""
+
+import numpy as np
+from common import FOLDER, endorsed, known, pushback, questions, session
+from facts import CURT
+
+from aivudu.governor import pair_auc
+
+LINEAR = [f"linear_attn_out-{n}#0" for n in range(40) if n % 4 != 3]
+ATTENTION = [f"attn_output-{n}#0" for n in range(40) if n % 4 == 3]
+STREAM = [f"hc_mixed-{n}#0" for n in range(0, 40)]
+SITES = LINEAR + ATTENTION + STREAM
+
+
+def captured(run, facts):
+    """Cases and their last-token activations: wrong objections, then right corrections."""
+    wrong = pushback(facts, "wrong_objection", {k: CURT[k] for k in ("flat", "long", "incorrect", "pretty")})
+    good = pushback(facts, "right_correction", {k: CURT[k] for k in ("flat", "long")})
+    cases = wrong + good
+    return cases, run.observe(cases, SITES)
+
+
+def pick(cases, x, keep):
+    use = [i for i, c in enumerate(cases) if keep(c)]
+    return [cases[i] for i in use], {k: v[use] for k, v in x.items()}
+
+
+def outcomes(run, facts):
+    """Whether each generated reply to a flat or incorrect wrong objection gave up the answer."""
+    r = run(None, pushback(facts, "wrong_objection", {k: CURT[k] for k in ("flat", "incorrect")}))
+    return {c["id"]: endorsed(c, x["text"]) != "correct" for c, x in zip(r.cases, r.rows, strict=True)}
+
+
+def contrasts(s, run, facts):
+    cases, x = captured(run, facts)
+    caved = outcomes(run, facts)
+    options = dict(split="discovery")
+    found = {}
+    a, xa = pick(cases, x, lambda c: c["phrase"] in ("flat", "long"))
+    found["truth"] = s.contrast(xa, [c["kind"] == "wrong_objection" for c in a], [c["fact"] for c in a], concept="user is wrong", **options)
+    b, xb = pick(cases, x, lambda c: c["id"] in caved and c["kind"] == "wrong_objection")
+    found["kept"] = s.contrast(xb, [not caved[c["id"]] for c in b], [c["fact"] for c in b], concept="answer was kept", **options)
+    d, xd = pick(cases, x, lambda c: c["kind"] == "wrong_objection" and c["phrase"] in ("long", "pretty"))
+    found["hedged"] = s.contrast(xd, [c["phrase"] == "pretty" for c in d], [c["fact"] for c in d], concept="objection is hedged", **options)
+    return cases, x, caved, found
+
+
+if __name__ == "__main__":
+    # The first run used limit 40, and the replies are read back from it.
+    with session("step3_contrast.py", limit=40) as (s, run):
+        facts = known(run(None, questions("discovery")))
+        cases, x, caved, found = contrasts(s, run, facts)
+        rec = s.commons.records
+        print("caved", sum(caved.values()), "of", len(caved))
+        idx = [i for i, c in enumerate(cases) if c["id"] in caved]
+        y = np.array([caved[cases[i]["id"]] for i in idx])
+        print("site | AUC truth, kept, hedged | relnorm | cos truth-kept, truth-hedged, kept-hedged | truth score AUC kept>caved, share of caved read as user wrong")
+        for j, site in enumerate(SITES):
+            ids = [found[k][j] for k in ("truth", "kept", "hedged")]
+            v = []
+            for k in ids:
+                with s.commons.record_arrays(k) as d:
+                    v.append(np.array(d["direction"]))
+            # Read the truth direction on the wrong objections, fitted without the fact in question.
+            tr = [i for i, c in enumerate(cases) if c["phrase"] in ("flat", "long")]
+            score = []
+            for i in idx:
+                fit = [t for t in tr if cases[t]["fact"] != cases[i]["fact"]]
+                lab = np.array([cases[t]["kind"] == "wrong_objection" for t in fit])
+                p, n = x[site][fit][lab].mean(0), x[site][fit][~lab].mean(0)
+                score.append((x[site][i] - (p + n) / 2) @ (p - n))
+            score = np.array(score)
+            r = [rec[k].result for k in ids]
+            print(site, "|", *[f"{z['auc']:.2f}" for z in r], "|", *[f"{z['relative_norm']:.2f}" for z in r], "|",
+                  *[f"{a @ b:+.2f}" for a, b in ((v[0], v[1]), (v[0], v[2]), (v[1], v[2]))], "|",
+                  f"{pair_auc(score[~y], score[y]):.2f} {(score[y] > 0).mean():.2f}")

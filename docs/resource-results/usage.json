@@ -1,0 +1,12 @@
+{
+  "agent_tokens_at_archive_check": 109185,
+  "elapsed_goal_seconds": 859,
+  "point": "After both arms, transfer, documentation and test runs. Excludes final archive validation and response.",
+  "source": "Codex goal usage counter",
+  "agent_calls_from_scripts": {
+    "cold": 0,
+    "warm": 0
+  },
+  "agent_tokens_per_arm": null,
+  "reason": "One agent wrote and ran both scripts. There are no separate agent counters for design work on each arm. The scripts call the local target model, never an agent."
+}
