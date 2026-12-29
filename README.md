@@ -27,7 +27,7 @@ python3 verify.py
 
 ## Scope and provenance
 
-Use the companion `aivudu-research` checkout for interpretation and reproduction. Its `prepare.py` assembles this archive with the matching `aivudu-toolkit` checkout. The toolkit has small copies of selected inputs for its own offline examples.
+Use the companion [aivudu-research](https://github.com/cvillecsteele/aivudu-research) checkout for interpretation and reproduction. Its `prepare.py` assembles this archive with the matching [toolkit](https://github.com/cvillecsteele/aivudu) checkout. The toolkit has small copies of selected inputs for its own offline examples.
 
 The archive contains only the originally committed results. Raw local captures, private transcripts, base models and uncommitted builds remain outside this release. Some records reference those inputs. Adapter files are experimental artifacts specific to the recorded checkpoint. Historical scripts, labels, raw replies and prompts retain their original wording, including profanity and distressing content in the persona study. Archived script snapshots may use earlier module names.
 
